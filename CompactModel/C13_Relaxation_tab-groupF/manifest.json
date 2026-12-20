@@ -1,0 +1,58 @@
+{
+  "case_id": "C13",
+  "latex_label": "tab:groupF",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true
+  },
+  "manuscript_claims_revised": {
+    "transient overshoot above 0.6 near tau = 1": false,
+    "printed centre ratios reproduced to 3 decimals": false,
+    "centre ratio equals 0.600 at tau = 5 (3 decimals)": true
+  },
+  "runs": [
+    {
+      "run_id": "f0",
+      "stop_reason": "completed",
+      "steps_done": 655360,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 21.904740622,
+      "ksp_iterations_total": 655360
+    },
+    {
+      "run_id": "f0.3",
+      "stop_reason": "completed",
+      "steps_done": 655360,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 22.218917004,
+      "ksp_iterations_total": 655360
+    },
+    {
+      "run_id": "f1",
+      "stop_reason": "completed",
+      "steps_done": 655360,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 21.461323027,
+      "ksp_iterations_total": 655360
+    }
+  ],
+  "command": "python3 C13_Relaxation_tab-groupF/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "1a42a13f2693b2635ed692c1e033165e64da3dd08b1ad4d1932c5b11e642b1aa",
+  "output_sha256": {
+    "data/groupF_revised_production.csv": "05d97fdc0fc15f9b718baf1d008bd2474b38e4dc8acfc0205ac063007eef835e",
+    "data/groupF_revised_smoke.csv": "0e7627d61fc5d273cfc46eda267f4c03ba90acb502813b1b6885033e5ec6b76d",
+    "tables/tab_groupF_revised_production.csv": "4550a168652e57cce462b36684c0826fb0dbe618a2e731a03432492fa228c345",
+    "tables/tab_groupF_revised_production.tex": "e67692c7404dc0fa503ecd8390f093380f14177a98fe0ce4b8528db3f14d1593",
+    "tables/tab_groupF_revised_smoke.csv": "c8a39777ea4c02f23869dcead2fb2412db10a6eb822ed1895d91e6d17b3f5776",
+    "tables/tab_groupF_revised_smoke.tex": "647a35a9008914df7576a5fb5cc95de9249469e9214fafdd7b20db7568397984"
+  },
+  "generated_unix": 1791654132.1931968
+}

@@ -1,0 +1,240 @@
+case_id,folder,latex_label,item,kind,status,detail,command
+C01,C01_MMS_tab-mms-P1,tab:mms_P1,case verdict,case,PASS,,python3 C01_MMS_tab-mms-P1/run.py --profile production
+C01,C01_MMS_tab-mms-P1,tab:mms_P1,all_runs_completed,numerical check,PASS,,python3 C01_MMS_tab-mms-P1/run.py --profile production
+C01,C01_MMS_tab-mms-P1,tab:mms_P1,observed_L2_orders_gt_1.9,numerical check,PASS,,python3 C01_MMS_tab-mms-P1/run.py --profile production
+C01,C01_MMS_tab-mms-P1,tab:mms_P1,"second-order convergence for Psi, U, V (p ~ 2 from N = 16)",manuscript claim,SUPPORTED,evaluated on the revised model,python3 C01_MMS_tab-mms-P1/run.py --profile production
+C01,C01_MMS_tab-mms-P1,tab:mms_P1,printed L2 errors reproduced (rel. diff < 1%),manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C01_MMS_tab-mms-P1/run.py --profile production
+C02,C02_MMS_tab-mms-P2,tab:mms_P2,case verdict,case,PASS,,python3 C02_MMS_tab-mms-P2/run.py --profile production
+C02,C02_MMS_tab-mms-P2,tab:mms_P2,all_runs_completed,numerical check,PASS,,python3 C02_MMS_tab-mms-P2/run.py --profile production
+C02,C02_MMS_tab-mms-P2,tab:mms_P2,observed_L2_orders_gt_1.9,numerical check,PASS,,python3 C02_MMS_tab-mms-P2/run.py --profile production
+C02,C02_MMS_tab-mms-P2,tab:mms_P2,"second-order convergence for Psi, U, V (p ~ 2 from N = 16)",manuscript claim,SUPPORTED,evaluated on the revised model,python3 C02_MMS_tab-mms-P2/run.py --profile production
+C02,C02_MMS_tab-mms-P2,tab:mms_P2,printed L2 errors reproduced (rel. diff < 1%),manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C02_MMS_tab-mms-P2/run.py --profile production
+C03,C03_MMS_tab-mms-P3,tab:mms_P3,case verdict,case,PASS,,python3 C03_MMS_tab-mms-P3/run.py --profile production
+C03,C03_MMS_tab-mms-P3,tab:mms_P3,all_runs_completed,numerical check,PASS,,python3 C03_MMS_tab-mms-P3/run.py --profile production
+C03,C03_MMS_tab-mms-P3,tab:mms_P3,observed_L2_orders_gt_1.9,numerical check,PASS,,python3 C03_MMS_tab-mms-P3/run.py --profile production
+C03,C03_MMS_tab-mms-P3,tab:mms_P3,"second-order convergence for Psi, U, V (p ~ 2 from N = 16)",manuscript claim,SUPPORTED,evaluated on the revised model,python3 C03_MMS_tab-mms-P3/run.py --profile production
+C03,C03_MMS_tab-mms-P3,tab:mms_P3,printed L2 errors reproduced (rel. diff < 1%),manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C03_MMS_tab-mms-P3/run.py --profile production
+C04,C04_Conservation_tab-mass-conservation-sec7,tab:mass_conservation (sec 7),case verdict,case,PASS,,python3 C04_Conservation_tab-mass-conservation-sec7/run.py --profile production
+C04,C04_Conservation_tab-mass-conservation-sec7,tab:mass_conservation (sec 7),all_runs_completed,numerical check,PASS,,python3 C04_Conservation_tab-mass-conservation-sec7/run.py --profile production
+C04,C04_Conservation_tab-mass-conservation-sec7,tab:mass_conservation (sec 7),mass_drift_within_steps_x_eps,numerical check,PASS,,python3 C04_Conservation_tab-mass-conservation-sec7/run.py --profile production
+C04,C04_Conservation_tab-mass-conservation-sec7,tab:mass_conservation (sec 7),per-step drift at most 0.3 eps_mach,manuscript claim,SUPPORTED,evaluated on the revised model,python3 C04_Conservation_tab-mass-conservation-sec7/run.py --profile production
+C04,C04_Conservation_tab-mass-conservation-sec7,tab:mass_conservation (sec 7),max drift grows with N (more steps),manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C04_Conservation_tab-mass-conservation-sec7/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,case verdict,case,PASS,,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,revised_all_thetas_completed,numerical check,PASS,,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,revised_mass_conserved,numerical check,PASS,,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,spectral_derived_stable_all_theta,numerical check,PASS,,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,legacy_plus_q_energy_increases_theta_half,numerical check,PASS,,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,legacy_plus_q_reproduces_divergence_theta_half,numerical check,PASS,,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,revised_energy_ratio_matches_2phi_over_3,numerical check,PASS,,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,"theta = 1/2 diverges (energy increase, overflow by tau ~ 0.01)",manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,theta = 1 is the only stable splitting,manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C05_Stability_theta/run.py --profile production
+C05,C05_Stability_theta,(text) stability theta != 1,reducing dtau by 4 delays (does not prevent) the divergence [legacy +q only],manuscript claim,SUPPORTED,evaluated on the revised model,python3 C05_Stability_theta/run.py --profile production
+C06,C06_MMS_tab-conv-A1,tab:conv_A1,case verdict,case,PASS,,python3 C06_MMS_tab-conv-A1/run.py --profile production
+C06,C06_MMS_tab-conv-A1,tab:conv_A1,all_runs_completed,numerical check,PASS,,python3 C06_MMS_tab-conv-A1/run.py --profile production
+C06,C06_MMS_tab-conv-A1,tab:conv_A1,observed_L2_orders_gt_1.9,numerical check,PASS,,python3 C06_MMS_tab-conv-A1/run.py --profile production
+C06,C06_MMS_tab-conv-A1,tab:conv_A1,"second-order convergence for Psi, U, V (p ~ 2 from N = 16)",manuscript claim,SUPPORTED,evaluated on the revised model,python3 C06_MMS_tab-conv-A1/run.py --profile production
+C06,C06_MMS_tab-conv-A1,tab:conv_A1,printed L2 errors reproduced (rel. diff < 1%),manuscript claim,SUPPORTED,evaluated on the revised model,python3 C06_MMS_tab-conv-A1/run.py --profile production
+C07,C07_MMS_tab-conv-A2,tab:conv_A2,case verdict,case,PASS,,python3 C07_MMS_tab-conv-A2/run.py --profile production
+C07,C07_MMS_tab-conv-A2,tab:conv_A2,all_runs_completed,numerical check,PASS,,python3 C07_MMS_tab-conv-A2/run.py --profile production
+C07,C07_MMS_tab-conv-A2,tab:conv_A2,observed_L2_orders_gt_1.9,numerical check,PASS,,python3 C07_MMS_tab-conv-A2/run.py --profile production
+C07,C07_MMS_tab-conv-A2,tab:conv_A2,"second-order convergence for Psi, U, V (p ~ 2 from N = 16)",manuscript claim,SUPPORTED,evaluated on the revised model,python3 C07_MMS_tab-conv-A2/run.py --profile production
+C07,C07_MMS_tab-conv-A2,tab:conv_A2,printed L2 errors reproduced (rel. diff < 1%),manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C07_MMS_tab-conv-A2/run.py --profile production
+C08,C08_Conservation_tab-mass-conservation-sec8,tab:mass_conservation (sec 8),case verdict,case,PASS,,python3 C08_Conservation_tab-mass-conservation-sec8/run.py --profile production
+C08,C08_Conservation_tab-mass-conservation-sec8,tab:mass_conservation (sec 8),all_runs_completed,numerical check,PASS,,python3 C08_Conservation_tab-mass-conservation-sec8/run.py --profile production
+C08,C08_Conservation_tab-mass-conservation-sec8,tab:mass_conservation (sec 8),mass_drift_within_steps_x_eps,numerical check,PASS,,python3 C08_Conservation_tab-mass-conservation-sec8/run.py --profile production
+C08,C08_Conservation_tab-mass-conservation-sec8,tab:mass_conservation (sec 8),per-step drift at or below O(eps_mach),manuscript claim,SUPPORTED,evaluated on the revised model,python3 C08_Conservation_tab-mass-conservation-sec8/run.py --profile production
+C09,C09_SecondMoment_tab-groupE,tab:groupE,case verdict,case,PASS,,python3 C09_SecondMoment_tab-groupE/run.py --profile production
+C09,C09_SecondMoment_tab-groupE,tab:groupE,all_runs_completed,numerical check,PASS,,python3 C09_SecondMoment_tab-groupE/run.py --profile production
+C09,C09_SecondMoment_tab-groupE,tab:groupE,variance_matches_identity_F3,numerical check,PASS,,python3 C09_SecondMoment_tab-groupE/run.py --profile production
+C09,C09_SecondMoment_tab-groupE,tab:groupE,agreement within 0.5% of sigma0^2 + 2(1-alpha) tau_f,manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C09_SecondMoment_tab-groupE/run.py --profile production
+C09,C09_SecondMoment_tab-groupE,tab:groupE,Psi spreads with D_eff = 1 - alpha independently of rho and exchange (rate at tau_f within 1% of 1-alpha),manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C09_SecondMoment_tab-groupE/run.py --profile production
+C10,C10_Variance_text-groupB,(text) Group B,case verdict,case,PASS,,python3 C10_Variance_text-groupB/run.py --profile production
+C10,C10_Variance_text-groupB,(text) Group B,all_runs_completed,numerical check,PASS,,python3 C10_Variance_text-groupB/run.py --profile production
+C10,C10_Variance_text-groupB,(text) Group B,sigma^2(0.1) decreases with alpha,manuscript claim,SUPPORTED,evaluated on the revised model,python3 C10_Variance_text-groupB/run.py --profile production
+C10,C10_Variance_text-groupB,(text) Group B,printed sigma^2(0.1) values reproduced to 3 decimals,manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C10_Variance_text-groupB/run.py --profile production
+C10,C10_Variance_text-groupB,(text) Group B,all cases converge to the uniform variance (1/12) by tau = 5,manuscript claim,SUPPORTED,evaluated on the revised model,python3 C10_Variance_text-groupB/run.py --profile production
+C11,C11_Partition_tab-groupC,tab:groupC,case verdict,case,PASS,,python3 C11_Partition_tab-groupC/run.py --profile production
+C11,C11_Partition_tab-groupC,tab:groupC,all_runs_completed,numerical check,PASS,,python3 C11_Partition_tab-groupC/run.py --profile production
+C11,C11_Partition_tab-groupC,tab:groupC,centre ratio equals alpha/(alpha+rho) to six significant figures,manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C11_Partition_tab-groupC/run.py --profile production
+C12,C12_ExchangeTime_tab-groupD,tab:groupD,case verdict,case,PASS,,python3 C12_ExchangeTime_tab-groupD/run.py --profile production
+C12,C12_ExchangeTime_tab-groupD,tab:groupD,all_runs_completed,numerical check,PASS,,python3 C12_ExchangeTime_tab-groupD/run.py --profile production
+C12,C12_ExchangeTime_tab-groupD,tab:groupD,t95_found_for_all_cases,numerical check,PASS,,python3 C12_ExchangeTime_tab-groupD/run.py --profile production
+C12,C12_ExchangeTime_tab-groupD,tab:groupD,t95 decreases monotonically as Lambda increases,manuscript claim,SUPPORTED,evaluated on the revised model,python3 C12_ExchangeTime_tab-groupD/run.py --profile production
+C12,C12_ExchangeTime_tab-groupD,tab:groupD,t95 proportional to tau_ex (t95*Lambda within +-20% of its mean),manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C12_ExchangeTime_tab-groupD/run.py --profile production
+C12,C12_ExchangeTime_tab-groupD,tab:groupD,D1 has not converged by tau = 5 (centre ratio < 0.4995),manuscript claim,SUPPORTED,evaluated on the revised model,python3 C12_ExchangeTime_tab-groupD/run.py --profile production
+C12,C12_ExchangeTime_tab-groupD,tab:groupD,printed t95 reproduced within 5%,manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C12_ExchangeTime_tab-groupD/run.py --profile production
+C13,C13_Relaxation_tab-groupF,tab:groupF,case verdict,case,PASS,,python3 C13_Relaxation_tab-groupF/run.py --profile production
+C13,C13_Relaxation_tab-groupF,tab:groupF,all_runs_completed,numerical check,PASS,,python3 C13_Relaxation_tab-groupF/run.py --profile production
+C13,C13_Relaxation_tab-groupF,tab:groupF,transient overshoot above 0.6 near tau = 1,manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C13_Relaxation_tab-groupF/run.py --profile production
+C13,C13_Relaxation_tab-groupF,tab:groupF,printed centre ratios reproduced to 3 decimals,manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C13_Relaxation_tab-groupF/run.py --profile production
+C13,C13_Relaxation_tab-groupF,tab:groupF,centre ratio equals 0.600 at tau = 5 (3 decimals),manuscript claim,SUPPORTED,evaluated on the revised model,python3 C13_Relaxation_tab-groupF/run.py --profile production
+C14,C14_Energy_tab-groupG,tab:groupG,case verdict,case,PASS,,python3 C14_Energy_tab-groupG/run.py --profile production
+C14,C14_Energy_tab-groupG,tab:groupG,all_runs_completed,numerical check,PASS,,python3 C14_Energy_tab-groupG/run.py --profile production
+C14,C14_Energy_tab-groupG,tab:groupG,mass_conserved,numerical check,PASS,,python3 C14_Energy_tab-groupG/run.py --profile production
+C14,C14_Energy_tab-groupG,tab:groupG,energy_ratio_matches_2phi_over_3,numerical check,PASS,,python3 C14_Energy_tab-groupG/run.py --profile production
+C14,C14_Energy_tab-groupG,tab:groupG,"G1, G2: zero steps with Delta F > 0 (strict, as printed)",manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C14_Energy_tab-groupG/run.py --profile production
+C14,C14_Energy_tab-groupG,tab:groupG,"G1, G2: zero steps with Delta F above the legacy round-off threshold 32 eps max(1,F0)",manuscript claim,SUPPORTED,evaluated on the revised model,python3 C14_Energy_tab-groupG/run.py --profile production
+C14,C14_Energy_tab-groupG,tab:groupG,"G1, G2: max energy increase at round-off level",manuscript claim,SUPPORTED,evaluated on the revised model,python3 C14_Energy_tab-groupG/run.py --profile production
+C14,C14_Energy_tab-groupG,tab:groupG,G3 (theta = 1/2) diverges,manuscript claim,NOT_SUPPORTED,evaluated on the revised model,python3 C14_Energy_tab-groupG/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,case verdict,case,PASS,,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,all_runs_completed,numerical check,PASS,,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,mass_conserved,numerical check,PASS,,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,second_moment_matches_identity_F3,numerical check,PASS,,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,mesh_time_independence,numerical check,PASS,,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,historical_legacy_reproduces_legacy_csv,numerical check,PASS,,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,q1_zero_cases_sign_independent,numerical check,PASS,,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,P2: eps_F(1-alpha) decreases as q1 decreases,manuscript claim,SUPPORTED,evaluated on the revised model,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,"positivity min Psi>0, min U>0, min V>=0 over all steps",manuscript claim,SUPPORTED,evaluated on the revised model,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,P3: variance identical across Lambda_c,manuscript claim,SUPPORTED,evaluated on the revised model,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,P3: centre ratio increases with Lambda_c,manuscript claim,SUPPORTED,evaluated on the revised model,python3 C15_Pulse_tab-pulse/run.py --profile production
+C15,C15_Pulse_tab-pulse,tab:pulse,Psi spreads with D_eff = 1-alpha (variance within 0.5% of Fick 1-alpha),manuscript claim,SUPPORTED,evaluated on the revised model,python3 C15_Pulse_tab-pulse/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,case verdict,case,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,narrow: all_runs_completed,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,narrow: mass_conserved,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,narrow: retained_mass_matches_exact_discrete_solution,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,narrow: early_second_moment_matches_identity_F3,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,narrow: mesh_time_independence,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,narrow: positivity_sign_of_V_matches_criterion,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,resolved: all_runs_completed,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,resolved: mass_conserved,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,resolved: retained_mass_matches_exact_discrete_solution,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,resolved: early_second_moment_matches_identity_F3,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,resolved: mesh_time_independence,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S01,S01_Sensitivity_phi,provisional fig:sens_phi,resolved: positivity_sign_of_V_matches_criterion,numerical check,PASS,,python3 S01_Sensitivity_phi/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,case verdict,case,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,narrow: all_runs_completed,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,narrow: mass_conserved,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,narrow: retained_mass_matches_exact_discrete_solution,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,narrow: early_second_moment_matches_identity_F3,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,narrow: mesh_time_independence,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,narrow: positivity_sign_of_V_matches_criterion,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,resolved: all_runs_completed,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,resolved: mass_conserved,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,resolved: retained_mass_matches_exact_discrete_solution,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,resolved: early_second_moment_matches_identity_F3,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,resolved: mesh_time_independence,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S02,S02_Sensitivity_sigma,provisional fig:sens_sigma,resolved: positivity_sign_of_V_matches_criterion,numerical check,PASS,,python3 S02_Sensitivity_sigma/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,case verdict,case,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,narrow: all_runs_completed,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,narrow: mass_conserved,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,narrow: retained_mass_matches_exact_discrete_solution,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,narrow: early_second_moment_matches_identity_F3,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,narrow: mesh_time_independence,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,narrow: positivity_sign_of_V_matches_criterion,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,narrow: complementary_pairs_share_C_D_Lambda,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,resolved: all_runs_completed,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,resolved: mass_conserved,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,resolved: retained_mass_matches_exact_discrete_solution,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,resolved: early_second_moment_matches_identity_F3,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,resolved: mesh_time_independence,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,resolved: positivity_sign_of_V_matches_criterion,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S03,S03_Sensitivity_theta,provisional fig:sens_theta,resolved: complementary_pairs_share_C_D_Lambda,numerical check,PASS,,python3 S03_Sensitivity_theta/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,case verdict,case,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,narrow: all_runs_completed,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,narrow: mass_conserved,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,narrow: retained_mass_matches_exact_discrete_solution,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,narrow: early_second_moment_matches_identity_F3,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,narrow: mesh_time_independence,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,narrow: positivity_sign_of_V_matches_criterion,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,narrow: homogeneous_decay_rate_equals_Lambda,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,resolved: all_runs_completed,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,resolved: mass_conserved,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,resolved: retained_mass_matches_exact_discrete_solution,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,resolved: early_second_moment_matches_identity_F3,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,resolved: mesh_time_independence,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S04,S04_Sensitivity_exchange_timescale,provisional fig:sens_exchange,resolved: positivity_sign_of_V_matches_criterion,numerical check,PASS,,python3 S04_Sensitivity_exchange_timescale/run.py --profile production
+S05,S05_Composite_sensitivity,provisional fig:sensitivity (main text),case verdict,case,PASS,,python3 S05_Composite_sensitivity/run.py --profile production
+S05,S05_Composite_sensitivity,provisional fig:sensitivity (main text),S01_Sensitivity_phi production manifest PASS,numerical check,PASS,,python3 S05_Composite_sensitivity/run.py --profile production
+S05,S05_Composite_sensitivity,provisional fig:sensitivity (main text),S02_Sensitivity_sigma production manifest PASS,numerical check,PASS,,python3 S05_Composite_sensitivity/run.py --profile production
+S05,S05_Composite_sensitivity,provisional fig:sensitivity (main text),S03_Sensitivity_theta production manifest PASS,numerical check,PASS,,python3 S05_Composite_sensitivity/run.py --profile production
+S05,S05_Composite_sensitivity,provisional fig:sensitivity (main text),S04_Sensitivity_exchange_timescale production manifest PASS,numerical check,PASS,,python3 S05_Composite_sensitivity/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),case verdict,case,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),C01_MMS_tab-mms-P1 production manifest PASS,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),C02_MMS_tab-mms-P2 production manifest PASS,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),C03_MMS_tab-mms-P3 production manifest PASS,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),C06_MMS_tab-conv-A1 production manifest PASS,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),C07_MMS_tab-conv-A2 production manifest PASS,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),C05_Stability_theta production manifest PASS,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),theta=0: F(tau_f)/F(0) = (2/3) phi within 1e-8,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),theta=0.25: F(tau_f)/F(0) = (2/3) phi within 1e-8,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),theta=0.5: F(tau_f)/F(0) = (2/3) phi within 1e-8,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),theta=0.75: F(tau_f)/F(0) = (2/3) phi within 1e-8,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),theta=1: F(tau_f)/F(0) = (2/3) phi within 1e-8,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+F01,F01_Verification,provisional fig:verification (main text),all MMS finest-pair orders > 1.99,numerical check,PASS,,python3 F01_Verification/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,case verdict,case,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,all_runs_completed,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,discrete_mass_balance_closes_with_boundary_fluxes,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.001 robin space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.001 robin time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.001 neumann space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.001 neumann time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.001 dirichlet space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.001 dirichlet time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.5 robin space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.5 robin time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.5 neumann space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.5 neumann time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.5 dirichlet space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.5 dirichlet time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.999 robin space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.999 robin time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.999 neumann space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.999 neumann time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.999 dirichlet space: orders > 1.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V01,V01_MMS_boundary_flux,verification: MMS_boundary_flux,theta=0.999 dirichlet time: orders > 0.9,numerical check,PASS,,python3 V01_MMS_boundary_flux/run.py --profile production
+V02,V02_Limit_D_small,verification: Limit_D_small,case verdict,case,PASS,,python3 V02_Limit_D_small/run.py --profile production
+V02,V02_Limit_D_small,verification: Limit_D_small,all_runs_completed,numerical check,PASS,,python3 V02_Limit_D_small/run.py --profile production
+V02,V02_Limit_D_small,verification: Limit_D_small,"modes match exact implicit-Euler evolution (all k, all eps)",numerical check,PASS,,python3 V02_Limit_D_small/run.py --profile production
+V02,V02_Limit_D_small,verification: Limit_D_small,"continuum mode error bounded uniformly in eps (< 1e-3, all k)",numerical check,PASS,,python3 V02_Limit_D_small/run.py --profile production
+V02,V02_Limit_D_small,verification: Limit_D_small,continuum mode error saturates as eps -> small (eps = 1e-6 vs 1e-8 within 2x),numerical check,PASS,,python3 V02_Limit_D_small/run.py --profile production
+V02,V02_Limit_D_small,verification: Limit_D_small,MMS spatial order > 1.9 at every eps,numerical check,PASS,,python3 V02_Limit_D_small/run.py --profile production
+V02,V02_Limit_D_small,verification: Limit_D_small,energy -> (2/3) phi at every eps,numerical check,PASS,,python3 V02_Limit_D_small/run.py --profile production
+V02,V02_Limit_D_small,verification: Limit_D_small,no energy growth beyond round-off,numerical check,PASS,,python3 V02_Limit_D_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,case verdict,case,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,all_runs_completed,numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=eps psi: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=eps v: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=eps u: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=0.5 psi: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=0.5 v: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=0.5 u: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=1-eps psi: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=1-eps v: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"A theta=1-eps u: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=eps psi: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=eps v: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=eps u: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=0.5 psi: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=0.5 v: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=0.5 u: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=1-eps psi: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=1-eps v: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V03,V03_Limit_sigma_small,verification: Limit_sigma_small,"B theta=1-eps u: slope in [0.9, 1.1] and monotone",numerical check,PASS,,python3 V03_Limit_sigma_small/run.py --profile production
+V04,V04_Limit_q_small,verification: Limit_q_small,case verdict,case,PASS,,python3 V04_Limit_q_small/run.py --profile production
+V04,V04_Limit_q_small,verification: Limit_q_small,all_runs_completed,numerical check,PASS,,python3 V04_Limit_q_small/run.py --profile production
+V04,V04_Limit_q_small,verification: Limit_q_small,mass conserved (steps x eps criterion),numerical check,PASS,,python3 V04_Limit_q_small/run.py --profile production
+V04,V04_Limit_q_small,verification: Limit_q_small,retained mass equals exact discrete solution,numerical check,PASS,,python3 V04_Limit_q_small/run.py --profile production
+V04,V04_Limit_q_small,verification: Limit_q_small,no NaN in V (auxiliary equation stable),numerical check,PASS,,python3 V04_Limit_q_small/run.py --profile production
+V04,V04_Limit_q_small,verification: Limit_q_small,q=-eps: distance to Fick(phi) is O(eps),numerical check,PASS,,python3 V04_Limit_q_small/run.py --profile production
+V04,V04_Limit_q_small,verification: Limit_q_small,q=+eps: distance to Fick(phi) is O(eps),numerical check,PASS,,python3 V04_Limit_q_small/run.py --profile production
+V05,V05_Limit_phi_extremes,verification: Limit_phi_extremes,case verdict,case,PASS,,python3 V05_Limit_phi_extremes/run.py --profile production
+V05,V05_Limit_phi_extremes,verification: Limit_phi_extremes,all_runs_completed,numerical check,PASS,,python3 V05_Limit_phi_extremes/run.py --profile production
+V05,V05_Limit_phi_extremes,verification: Limit_phi_extremes,mass conserved,numerical check,PASS,,python3 V05_Limit_phi_extremes/run.py --profile production
+V05,V05_Limit_phi_extremes,verification: Limit_phi_extremes,retained mass equals exact discrete solution,numerical check,PASS,,python3 V05_Limit_phi_extremes/run.py --profile production
+V05,V05_Limit_phi_extremes,verification: Limit_phi_extremes,early second moment matches F3 (walls >= 5 sigma),numerical check,PASS,,python3 V05_Limit_phi_extremes/run.py --profile production
+V05,V05_Limit_phi_extremes,verification: Limit_phi_extremes,sign of min V predicted by the positivity criterion,numerical check,PASS,,python3 V05_Limit_phi_extremes/run.py --profile production
+V05,V05_Limit_phi_extremes,verification: Limit_phi_extremes,phi = 1 - eps: distance to heat equation (D = 1) is O(eps),numerical check,PASS,,python3 V05_Limit_phi_extremes/run.py --profile production
+V06,V06_Limit_fast_exchange,verification: Limit_fast_exchange,case verdict,case,PASS,,python3 V06_Limit_fast_exchange/run.py --profile production
+V06,V06_Limit_fast_exchange,verification: Limit_fast_exchange,all_runs_completed,numerical check,PASS,,python3 V06_Limit_fast_exchange/run.py --profile production
+V06,V06_Limit_fast_exchange,verification: Limit_fast_exchange,mass conserved,numerical check,PASS,,python3 V06_Limit_fast_exchange/run.py --profile production
+V06,V06_Limit_fast_exchange,verification: Limit_fast_exchange,deviation from Fick(phi) is O(dtau_micro) (slope),numerical check,PASS,,python3 V06_Limit_fast_exchange/run.py --profile production
+V06,V06_Limit_fast_exchange,verification: Limit_fast_exchange,no oscillation (mode amplitude strictly decreasing),numerical check,PASS,,python3 V06_Limit_fast_exchange/run.py --profile production
+V06,V06_Limit_fast_exchange,verification: Limit_fast_exchange,operator condition number finite and moderate (< 1e8),numerical check,PASS,,python3 V06_Limit_fast_exchange/run.py --profile production
+V07,V07_Limit_theta_endpoints,verification: Limit_theta_endpoints,case verdict,case,PASS,,python3 V07_Limit_theta_endpoints/run.py --profile production
+V07,V07_Limit_theta_endpoints,verification: Limit_theta_endpoints,all_runs_completed,numerical check,PASS,,python3 V07_Limit_theta_endpoints/run.py --profile production
+V07,V07_Limit_theta_endpoints,verification: Limit_theta_endpoints,theta0 psi: difference O(eps),numerical check,PASS,,python3 V07_Limit_theta_endpoints/run.py --profile production
+V07,V07_Limit_theta_endpoints,verification: Limit_theta_endpoints,theta0 u: difference O(eps),numerical check,PASS,,python3 V07_Limit_theta_endpoints/run.py --profile production
+V07,V07_Limit_theta_endpoints,verification: Limit_theta_endpoints,theta0 v: difference O(eps),numerical check,PASS,,python3 V07_Limit_theta_endpoints/run.py --profile production
+V07,V07_Limit_theta_endpoints,verification: Limit_theta_endpoints,theta1 psi: difference O(eps),numerical check,PASS,,python3 V07_Limit_theta_endpoints/run.py --profile production
+V07,V07_Limit_theta_endpoints,verification: Limit_theta_endpoints,theta1 u: difference O(eps),numerical check,PASS,,python3 V07_Limit_theta_endpoints/run.py --profile production
+V07,V07_Limit_theta_endpoints,verification: Limit_theta_endpoints,theta1 v: difference O(eps),numerical check,PASS,,python3 V07_Limit_theta_endpoints/run.py --profile production

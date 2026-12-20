@@ -1,0 +1,62 @@
+# Phase E: models with N exchange rates, Eqs. (9)-(11). Walls without flux.
+difference_tolerance: 1.0e-11      # E1, E2: max over all steps of |u - u'| and |v - v'|
+mass_tolerance: 1.0e-12            # every run in time: max_n |mass(t_n) - mass(0)|; also no negative value
+order_tolerance: 0.1               # |order of the last pair - 1| <= this
+laplace_nodes: 32                  # Talbot contour, as in Phase C
+pulse: {center: 0.5, sigma: 0.12, mass: 1.0}   # Gaussian, scaled so that h sum = mass
+
+E1:                                # N = 1 against the fractional model, gamma = 1, coefficients of D1
+  sigma: 0.6
+  phi: 0.5
+  theta: 0.5
+  dtau_l: 0.01
+  N: 128
+  dt: 1.0e-4
+  t_end: 0.1
+
+E2:                                # three rates with equal b against one rate
+  D: 0.7
+  a: [0.2, 0.3, 0.5]
+  b: [1.0, 1.0, 1.0]
+  a_single: [1.0]
+  b_single: [1.0]
+  N: 128
+  dt: 1.0e-3
+  t_end: 1.0
+
+E3:                                # mobile fraction, mode m = 0, everything mobile at t = 0
+  b: [1.0, 0.1]
+  E3a: {a: [0.5, 0.5]}
+  E3b: {a: [0.3, 0.7]}             # also used by the planted errors (b swapped, second rate omitted)
+  times: [1.0, 10.0]
+  steps: [64, 128, 256, 512, 1024]
+  N: 8                             # uniform state: the number of cells does not enter
+  exact_tolerance: 1.0e-10         # |matrix exponential - Talbot inversion of Eq. (11)|
+
+E4:                                # Mittag-Leffler retention as a sum of exponentials
+  gamma: 0.7
+  b_min: 1.0e-6
+  b_max: 1.0e5
+  per_decade: [1, 2, 4]            # 11 r + 1 rates
+  checked_per_decade: [2, 4]       # r = 1 recorded only
+  t_min: 0.1
+  t_max: 1000.0
+  t_count: 41
+  relative_tolerance: 0.01
+
+E5:                                # p(b) ~ b^(nu-1) on [b_min, b_max]
+  nu: [0.7, 1.0, 1.5]
+  ka: 1.0
+  b_min: 1.0e-3
+  b_max: 10.0
+  per_decade: [8, 16]              # coarse, fine
+  capacity_tolerance: 1.0e-12      # relative, fine binning
+  t_min: 0.1
+  t_max: 1000.0
+  t_count: 41
+  mobile_change_tolerance: 1.0e-3  # Eq. (11), max relative change from coarse to fine
+  retention_tolerance: 0.01        # fine binning against the quadrature, max relative
+  quadrature_intervals: 20000      # Simpson rule in ln b
+  scheme_times: [1.0, 10.0]
+  steps: [256, 512, 1024]
+  N: 8

@@ -1,0 +1,31 @@
+# Phase A: the derivative of order 1 - gamma alone. Errors at t_end.
+# Values written as {c, g} mean c + g * gamma.
+gammas: [0.3, 0.5, 0.7, 0.9]
+steps: [512, 1024, 2048, 4096]
+t_end: 1.0
+order_tolerance: 0.1               # |order of the last pair - expected| <= this
+mittag_leffler_tolerance: 1.0e-20  # stop the power series when |term| < this
+
+A1:                                # D^(1-gamma) t^p by Grunwald-Letnikov, Eq. (3)
+  model: GL
+  powers:
+    - {p: 1.0,          expected_order: 1.0}
+    - {p: {c: 1, g: 1}, expected_order: 1.0}
+    - {p: 2.0,          expected_order: 1.0}
+
+A2:                                # the same by L1
+  model: L1
+  powers:
+    - {p: 1.0,          exact_tolerance: 1.0e-12}   # exact: error < tolerance at every n, no order
+    - {p: {c: 1, g: 1}, expected_order: {c: 1, g: 1}}
+    - {p: 2.0,          expected_order: {c: 1, g: 1}}
+
+A3:                                # y' = -D^(1-gamma) y, y(0) = y0, no correction
+  y0: 1.0
+  corrected: false
+  expected_order: {c: 0, g: 1}
+
+A4:                                # as A3 with y^0 -> y0 / (1 + dt^gamma)
+  y0: 1.0
+  corrected: true
+  expected_order: 1.0

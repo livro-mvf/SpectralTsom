@@ -1,0 +1,52 @@
+program: frac_phase_a
+commit: "94048d78b2fd5e0682424795a416f1b75df4ef38"
+compiler: "g++ 15.2.0"
+compiler_flags: " -O3 -DNDEBUG -O3"
+seed: none
+wall_time_s: 0.040650555999999997
+status: passed
+checks:
+  - {name: "A1 gamma=0.3 p=1 order", measured: 1.0000049781226519, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.5 p=1 order", measured: 0.99997797514975628, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.7 p=1 order", measured: 0.99995801851939892, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.9 p=1 order", measured: 0.99994510656843072, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.3 p=1.3 order", measured: 1.0000348256835283, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.5 p=1.5 order", measured: 0.99999978227284947, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.7 p=1.7 order", measured: 0.99997766514032127, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.9 p=1.9 order", measured: 0.99996947153725468, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.3 p=2 order", measured: 0.99997269928333354, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.5 p=2 order", measured: 0.99996330687302371, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.7 p=2 order", measured: 0.99996095978897237, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A1 gamma=0.9 p=2 order", measured: 0.9999656574046647, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A2 gamma=0.3 p=1 n=512 error", measured: 4.4408920985006262e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.3 p=1 n=1024 error", measured: 4.4408920985006262e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.3 p=1 n=2048 error", measured: 4.4408920985006262e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.3 p=1 n=4096 error", measured: 4.4408920985006262e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.5 p=1 n=512 error", measured: 2.2204460492503131e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.5 p=1 n=1024 error", measured: 0, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.5 p=1 n=2048 error", measured: 2.2204460492503131e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.5 p=1 n=4096 error", measured: 0, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.7 p=1 n=512 error", measured: 0, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.7 p=1 n=1024 error", measured: 2.2204460492503131e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.7 p=1 n=2048 error", measured: 0, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.7 p=1 n=4096 error", measured: 0, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.9 p=1 n=512 error", measured: 0, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.9 p=1 n=1024 error", measured: 2.2204460492503131e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.9 p=1 n=2048 error", measured: 2.2204460492503131e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.9 p=1 n=4096 error", measured: 2.2204460492503131e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "A2 gamma=0.3 p=1.3 order", measured: 1.3005535418606891, expected: 1.3, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A2 gamma=0.5 p=1.5 order", measured: 1.5000072139601259, expected: 1.5, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A2 gamma=0.7 p=1.7 order", measured: 1.6914318377422839, expected: 1.7, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A2 gamma=0.9 p=1.9 order", measured: 1.8512517644389059, expected: 1.8999999999999999, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A2 gamma=0.3 p=2 order", measured: 1.2997729761655448, expected: 1.3, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A2 gamma=0.5 p=2 order", measured: 1.4981214369028184, expected: 1.5, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A2 gamma=0.7 p=2 order", measured: 1.6886119719363819, expected: 1.7, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A2 gamma=0.9 p=2 order", measured: 1.849823610388299, expected: 1.8999999999999999, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A3 gamma=0.3 order", measured: 0.29975079286663114, expected: 0.29999999999999999, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A3 gamma=0.5 order", measured: 0.49854894652431359, expected: 0.5, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A3 gamma=0.7 order", measured: 0.69323864770849397, expected: 0.69999999999999996, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A3 gamma=0.9 order", measured: 0.87896985988999932, expected: 0.90000000000000002, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A4 gamma=0.3 order", measured: 0.99993949111434577, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A4 gamma=0.5 order", measured: 0.99993581032248746, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A4 gamma=0.7 order", measured: 0.99991996744105183, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "A4 gamma=0.9 order", measured: 0.99985353348052308, expected: 1, tolerance: 0.10000000000000001, passed: true}

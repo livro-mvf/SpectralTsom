@@ -1,0 +1,22 @@
+program: frac_phase_h_refine
+config_file: /home/jflavio/Programas/AnomalousDiffusion/fractional/cases/phaseH_refine/config.yaml
+input:
+  phase_h_config: ../phaseH/config.yaml
+  phase_h_results: ../../results/phaseH
+  threads: 0
+  step2:
+    random_starts: 100
+    starts_seed: 20261219
+    repeat_seed: 20261220
+    added_rate_a: 1.0e-6
+    redo_drop: 0.05
+  criteria:
+    repeat_max_relative_difference: 0.05
+    repeat_min_dg2: 2.0e-6
+    nested_max_ratio: 1.001
+    nested_min_dg2: 2.0e-6
+  planted:
+    generator: g0.7_ka1
+    H0: N=2
+    L: 2.5
+    quantity: X

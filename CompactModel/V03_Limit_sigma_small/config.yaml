@@ -1,0 +1,19 @@
+# V03 — Weak-exchange limit sigma = alpha + rho -> epsilon (never 0), phi = 0.5 fixed.
+# Protocol A: dtau_micro fixed (0.02) -> Lambda = sigma C / dtau -> 0. Limit: no exchange, D -> 1, R -> 0:
+#             U_t = U_xx (heat, D = 1), V frozen.
+# Protocol B: Lambda fixed (10) -> dtau_micro = sigma C / Lambda -> 0. Limit: p, q -> 1, R -> 0, D -> 1, i.e. the
+#             classical mobile-immobile model (MIM): U_t = U_xx - Lc U + Lr V, V_t = Lc U - Lr V, Lc = Lr = 5.
+# References use the same discretisation (N, dtau, implicit Euler, reflecting stencil): the error is O(eps) only.
+case_id: V03
+latex_label: "ESM: weak-exchange limit (TSOM -> MIM)"
+eps: [1.0e-2, 1.0e-3, 1.0e-4, 1.0e-6, 1.0e-8]
+phi: 0.5
+thetas: ["eps", 0.5, "1-eps"]
+protocol_A: {dtau_micro: 0.02}
+protocol_B: {Lambda: 10.0}
+ic: {sigma0: 0.12, v_fraction: 0.2}         # normalised Gaussian Psi0, V0 = 0.2 Psi0
+common: {C: 0.1024}
+profiles:
+  smoke: {N: 64, tau_final: 0.02}
+  production: {N: 256, tau_final: 0.05}
+acceptance: {slope_min: 0.9, slope_max: 1.1}

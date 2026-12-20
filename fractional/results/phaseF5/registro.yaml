@@ -1,0 +1,24 @@
+program: frac_phase_f5
+commit: "3a27993b42169c6a1ae5b23d5418dd93f9f4666a"
+compiler: "g++ 15.2.0"
+compiler_flags: " -O3 -DNDEBUG -O3"
+seed: 20261218
+threads: "24"
+tsom_commit: "a74b50d172eef97c37b2e0757d0d7cdd9c83c680"
+tsom_run: "/home/jflavio/Programas/AnomalousDiffusion/build-frac/fractional/tsom_v1-prefix/src/tsom_v1-build/tsom_run"
+phase_f_results: "results/phaseF"
+wall_time_s: 5.6107972650000004
+status: passed
+checks:
+  - {name: "F5a fit of m (a=0.323048 b=0.0863315 Df=1): tsom_run vs Eq. (12), max relative X", measured: 0.001243327310704978, expected: 0, tolerance: 0.0030000000000010001, passed: true}
+  - {name: "F5a fit of m (a=0.323048 b=0.0863315 Df=1): tsom_run vs Eq. (12), max relative m", measured: 0.00141113443442209, expected: 0, tolerance: 0.0030000000000010001, passed: true}
+  - {name: "F5a fit of m (a=0.323048 b=0.0863315 Df=1): lattice rule vs Eq. (12), max relative X", measured: 0.016192238997829733, expected: 0, tolerance: 0.020000000000001, passed: true}
+  - {name: "F5a fit of m (a=0.323048 b=0.0863315 Df=1): lattice rule vs Eq. (12), max relative m", measured: 0.01427288256188608, expected: 0, tolerance: 0.020000000000001, passed: true}
+  - {name: "F5a fit of m (a=0.323048 b=0.0863315 Df=1): planted V0 = 0 (theta = 0, h_l = 1) detected, max relative X or m", measured: 0.54454390746206704, expected: 0.020000000000001, tolerance: 0, passed: true}
+  - {name: "F5a fit of X (a=0.294846 b=0.103076 Df=0.88505): tsom_run vs Eq. (12), max relative X", measured: 0.0011322093211959539, expected: 0, tolerance: 0.0030000000000010001, passed: true}
+  - {name: "F5a fit of X (a=0.294846 b=0.103076 Df=0.88505): tsom_run vs Eq. (12), max relative m", measured: 0.0011639469671420599, expected: 0, tolerance: 0.0030000000000010001, passed: true}
+  - {name: "F5a fit of X (a=0.294846 b=0.103076 Df=0.88505): lattice rule vs Eq. (12), max relative X", measured: 0.014763484227469537, expected: 0, tolerance: 0.020000000000001, passed: true}
+  - {name: "F5a fit of X (a=0.294846 b=0.103076 Df=0.88505): lattice rule vs Eq. (12), max relative m", measured: 0.011769817506077307, expected: 0, tolerance: 0.020000000000001, passed: true}
+  - {name: "F5a fit of X (a=0.294846 b=0.103076 Df=0.88505): planted V0 = 0 (theta = 0, h_l = 1) detected, max relative X or m", measured: 0.48713919024074359, expected: 0.020000000000001, tolerance: 0, passed: true}
+  - {name: "F5c particles, generator a: max |z| of the mean of x^4 vs 12 D^2 <A2>", measured: 1.3515142057857972, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "F5c particles, generator b: max |z| of the mean of x^4 vs 12 D^2 <A2>", measured: 1.7857368631392494, expected: 0, tolerance: 4.5, passed: true}

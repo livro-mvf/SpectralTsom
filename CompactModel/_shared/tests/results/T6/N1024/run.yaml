@@ -1,0 +1,27 @@
+run_id: moment
+model:
+  alpha: 0.3
+  rho: 0.4
+  theta: 0.5
+  lambda: 10.0
+mesh:
+  N: 1024
+  length: 1.0
+time:
+  dtau_solver: 9.765625e-08
+  steps: 40960
+initial_condition:
+  file: ic.csv
+boundary:
+  west:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+  east:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+output:
+  snapshot_times: []
+  diag_stride: 40
+  dump_operator: false

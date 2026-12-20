@@ -1,0 +1,68 @@
+{
+  "case_id": "C12",
+  "latex_label": "tab:groupD",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "t95_found_for_all_cases": true
+  },
+  "manuscript_claims_revised": {
+    "t95 decreases monotonically as Lambda increases": true,
+    "t95 proportional to tau_ex (t95*Lambda within +-20% of its mean)": false,
+    "D1 has not converged by tau = 5 (centre ratio < 0.4995)": true,
+    "printed t95 reproduced within 5%": false
+  },
+  "runs": [
+    {
+      "run_id": "D1",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 43.795363571,
+      "ksp_iterations_total": 1310720
+    },
+    {
+      "run_id": "D2",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 41.321238831,
+      "ksp_iterations_total": 1310720
+    },
+    {
+      "run_id": "D3",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 33.924319144,
+      "ksp_iterations_total": 1310720
+    },
+    {
+      "run_id": "D4",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 33.727506721,
+      "ksp_iterations_total": 1310720
+    }
+  ],
+  "command": "python3 C12_ExchangeTime_tab-groupD/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "ed8a67c300b1512573123c1c67d93839d9778f3b9c66b5ac4cd0ae3f6cb8fb82",
+  "output_sha256": {
+    "data/groupD_revised_production.csv": "23dce78f42bde0a75cfe62862d41d783f278813366ea6ec89a4585025f145f48",
+    "data/groupD_revised_smoke.csv": "32fc1b7d1255c9ec288d9c0a6d6acfd83cfff271a8687aaa80bb00546791c10f",
+    "tables/tab_groupD_revised_production.csv": "7e637427e8c9a6235494f001df7a11ee1da99fc5f5d246bee823f3bfd042a5bb",
+    "tables/tab_groupD_revised_production.tex": "fe711e0468a8bbb70db7b5af47b910218f4ff52068a064c05caa1d18cda18e10",
+    "tables/tab_groupD_revised_smoke.csv": "4157196d6eb8ce64744d922db805f9f7abb1ce546bca04f9d7d6690f84f670c1",
+    "tables/tab_groupD_revised_smoke.tex": "0f7d24991467d34b3cdb9ffb2313bd1390c4e33dae0f6c4195b01ba4eac0115a"
+  },
+  "generated_unix": 1791654131.9685168
+}

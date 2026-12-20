@@ -1,0 +1,32 @@
+# S03 — Operator-ordering parameter theta varied with sigma, phi, dtau_micro fixed and the same physical initial state (U0 = Psi0, V0 = 0); M_theta,0 = (1 - alpha theta) Psi0 depends on theta. Complementary pairs share C, D, Lambda.
+# Base point (registered before production): sigma = 0.6, phi = 0.5, theta = 0.5, dtau_micro = 0.01 -> alpha = rho = 0.3, C = 0.85, D = 0.745, Lambda = 51.
+# Common setup: normalised Gaussian (sigma0 = 0.04, centred), V0 = 0 (fully mobile), no-flux M_xi = 0,
+# dtau_solver = C h^2 (independent of dtau_micro). Independence: most demanding value at 2N.
+case_id: S03
+latex_label: provisional fig:sens_theta
+study: theta
+values: [0.0, 0.25, 0.5, 0.75, 1.0]
+base: {sigma: 0.6, phi: 0.5, theta: 0.5, dtau_micro: 0.01, beta: 1.0}
+common: {sigma0: 0.04, C: 0.1024}
+profiles:
+  smoke:
+    N: 128
+    tau_final: 0.05
+    snapshots: [0.005, 0.05]
+    diag_log_points: 200
+    independence: {N: 256, tau: 0.05, value: 0.0}
+  production:
+    N: 512
+    tau_final: 0.5
+    snapshots: [0.005, 0.05, 0.5]
+    diag_log_points: 400
+    independence: {N: 1024, tau: 0.05, value: 0.0}
+acceptance: {early_F3_rel: 0.001, independence_rel: 0.01}
+complementary_pairs: true
+
+# Added 2026-10-10 after the production run: V < 0 appears whenever sigma0^2 < dtau_micro (1-theta)(1-alpha theta)/C_theta
+# (20/20 runs). 'narrow' keeps the registered sigma0 = 0.04; 'resolved' (sigma0 = 0.12) satisfies the criterion for
+# all values except S04 dtau_micro = 0.05 (threshold 0.025).
+ic_variants:
+  - {name: narrow, sigma0: 0.04}
+  - {name: resolved, sigma0: 0.12}

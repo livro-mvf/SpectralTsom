@@ -1,0 +1,673 @@
+program: frac_phase_c
+commit: "94048d78b2fd5e0682424795a416f1b75df4ef38"
+compiler: "g++ 15.2.0"
+compiler_flags: " -O3 -DNDEBUG -O3"
+seed: none
+wall_time_s: 10.814956634
+status: passed
+checks:
+  - {name: "C1 Laplace inversion gamma=0.3 t=0.01 lambda=0 |M - M_check|", measured: 5.9097171600797083e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=0 t=0.01 order u", measured: 0.99975053425795468, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=0 t=0.01 order v", measured: 0.99975048924717924, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=0.1 lambda=0 |M - M_check|", measured: 5.4911630797960242e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=0 t=0.1 order u", measured: 0.99975629372450558, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=0 t=0.1 order v", measured: 0.99975629919575504, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=1 lambda=0 |M - M_check|", measured: 5.1569859493838521e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=0 t=1 order u", measured: 0.99969959059754032, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=0 t=1 order v", measured: 0.99969958997285902, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=0.01 lambda=6.90864 |M - M_check|", measured: 5.659916979539048e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=1 t=0.01 order u", measured: 0.99987112999108285, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=1 t=0.01 order v", measured: 0.99977236883031551, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=0.1 lambda=6.90864 |M - M_check|", measured: 4.730660307927792e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=1 t=0.1 order u", measured: 0.99949789005998246, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=1 t=0.1 order v", measured: 0.99952379258539792, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=1 lambda=6.90864 |M - M_check|", measured: 2.9118027433661098e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=1 t=1 order u", measured: 1.0085696492204879, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=1 t=1 order v", measured: 0.99915260574098197, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.1103565823495956e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=2 t=0.01 order u", measured: 0.99975336268948145, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=2 t=0.01 order v", measured: 0.99969391607275015, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=0.1 lambda=27.6335 |M - M_check|", measured: 4.2513215170458807e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=2 t=0.1 order u", measured: 1.0001992408346236, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=2 t=0.1 order v", measured: 1.0016270361576223, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=1 lambda=27.6335 |M - M_check|", measured: 1.0007183341535775e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=2 t=1 order u", measured: 1.0022248258420625, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=2 t=1 order v", measured: 1.0004650809868256, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=0.01 lambda=110.517 |M - M_check|", measured: 5.2496895719400527e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=4 t=0.01 order u", measured: 0.9993926878229662, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=4 t=0.01 order v", measured: 0.99943620228334418, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=0.1 lambda=110.517 |M - M_check|", measured: 1.9902954067826939e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=4 t=0.1 order u", measured: 1.025865662834766, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=4 t=0.1 order v", measured: 1.0003946985959582, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.3 t=1 lambda=110.517 |M - M_check|", measured: 3.1961217865556814e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.3 m=4 t=1 order u", measured: 1.0017276806262452, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.3 m=4 t=1 order v", measured: 1.0003807024141209, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=0.01 lambda=0 |M - M_check|", measured: 5.6121773894801663e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=0 t=0.01 order u", measured: 0.99973066052946191, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=0 t=0.01 order v", measured: 0.99973065749360346, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=0.1 lambda=0 |M - M_check|", measured: 5.829781102306697e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=0 t=0.1 order u", measured: 0.99969370845453365, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=0 t=0.1 order v", measured: 0.99969366922606262, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=1 lambda=0 |M - M_check|", measured: 5.2169379927136106e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=0 t=1 order u", measured: 0.99989053161638819, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=0 t=1 order v", measured: 0.99989054217585926, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=0.01 lambda=6.90864 |M - M_check|", measured: 5.7243099149673071e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=1 t=0.01 order u", measured: 0.99984961382014959, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=1 t=0.01 order v", measured: 0.99975330199170775, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=0.1 lambda=6.90864 |M - M_check|", measured: 4.5996539910220235e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=1 t=0.1 order u", measured: 0.9994937639679411, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=1 t=0.1 order v", measured: 0.99950741992279257, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=1 lambda=6.90864 |M - M_check|", measured: 2.3952367866897362e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=1 t=1 order u", measured: 1.0064182598594917, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=1 t=1 order v", measured: 0.99979938032244298, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.155875726359227e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=2 t=0.01 order u", measured: 0.99974621062266977, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=2 t=0.01 order v", measured: 0.99967382916932146, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=0.1 lambda=27.6335 |M - M_check|", measured: 4.1498054992317179e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=2 t=0.1 order u", measured: 1.000256725339697, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=2 t=0.1 order v", measured: 1.0023457210915241, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=1 lambda=27.6335 |M - M_check|", measured: 1.1469365496404038e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=2 t=1 order u", measured: 1.0023279389816562, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=2 t=1 order v", measured: 1.0005711743806962, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=0.01 lambda=110.517 |M - M_check|", measured: 4.9038550997693164e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=4 t=0.01 order u", measured: 0.99939146418376223, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=4 t=0.01 order v", measured: 0.99939566496068677, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=0.1 lambda=110.517 |M - M_check|", measured: 2.1315046082326372e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=4 t=0.1 order u", measured: 1.022955827919082, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=4 t=0.1 order v", measured: 1.0001347375014429, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.5 t=1 lambda=110.517 |M - M_check|", measured: 3.0606063405771815e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.5 m=4 t=1 order u", measured: 1.0018622985780012, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.5 m=4 t=1 order v", measured: 1.0004944627799515, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=0.01 lambda=0 |M - M_check|", measured: 5.5666582454705349e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=0 t=0.01 order u", measured: 0.99979628219743455, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=0 t=0.01 order v", measured: 0.99979616453318931, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=0.1 lambda=0 |M - M_check|", measured: 5.4367621515893916e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=0 t=0.1 order u", measured: 0.99960145762162944, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=0 t=0.1 order v", measured: 0.9996014644069825, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 4.929390229335695e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=0 t=1 order u", measured: 1.0003173508779082, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=0 t=1 order v", measured: 1.0003173835457944, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=0.01 lambda=6.90864 |M - M_check|", measured: 4.8661075169320611e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=1 t=0.01 order u", measured: 0.99987293169044122, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=1 t=0.01 order v", measured: 0.99980905916374607, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=0.1 lambda=6.90864 |M - M_check|", measured: 4.9854564920792654e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=1 t=0.1 order u", measured: 0.99946648605330546, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=1 t=0.1 order v", measured: 0.9994263572790365, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.5804358649850201e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=1 t=1 order u", measured: 1.0043494639980199, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=1 t=1 order v", measured: 0.99992150923492429, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.2635673597478672e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=2 t=0.01 order u", measured: 0.99974665423106901, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=2 t=0.01 order v", measured: 0.9997024940360707, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=0.1 lambda=27.6335 |M - M_check|", measured: 4.0899922337800376e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=2 t=0.1 order u", measured: 1.0003133150123245, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=2 t=0.1 order v", measured: 1.0014934302771259, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=1 lambda=27.6335 |M - M_check|", measured: 1.0633486278999182e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=2 t=1 order u", measured: 1.0022096626915999, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=2 t=1 order v", measured: 1.0006919904854845, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=0.01 lambda=110.517 |M - M_check|", measured: 4.8455683909764957e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=4 t=0.01 order u", measured: 0.99939004513849505, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=4 t=0.01 order v", measured: 0.99938054249414565, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=0.1 lambda=110.517 |M - M_check|", measured: 1.7559342651782273e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=4 t=0.1 order u", measured: 1.0245629205474416, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=4 t=0.1 order v", measured: 0.99964324866416765, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.7 t=1 lambda=110.517 |M - M_check|", measured: 3.1727035278497628e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.7 m=4 t=1 order u", measured: 1.0019109079159922, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.7 m=4 t=1 order v", measured: 1.0006620845484204, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=0.01 lambda=0 |M - M_check|", measured: 5.7598370517553121e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=0 t=0.01 order u", measured: 0.99990372506249214, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=0 t=0.01 order v", measured: 0.99990409296861416, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=0.1 lambda=0 |M - M_check|", measured: 5.6588067565144229e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=0 t=0.1 order u", measured: 0.99958524993438513, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=0 t=0.1 order v", measured: 0.99958524515340508, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=1 lambda=0 |M - M_check|", measured: 4.3709480479492413e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=0 t=1 order u", measured: 1.0017427213629999, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=0 t=1 order v", measured: 1.0017426984465654, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=0.01 lambda=6.90864 |M - M_check|", measured: 5.6721294328099248e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=1 t=0.01 order u", measured: 0.99990262066978197, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=1 t=0.01 order v", measured: 0.99988221424366386, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=0.1 lambda=6.90864 |M - M_check|", measured: 5.2502446834523653e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=1 t=0.1 order u", measured: 0.99943238208771568, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=1 t=0.1 order v", measured: 0.99937159064777659, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=1 lambda=6.90864 |M - M_check|", measured: 2.6215661586004302e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=1 t=1 order u", measured: 1.00228873915768, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=1 t=1 order v", measured: 0.99964006912457026, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.3734794391857577e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=2 t=0.01 order u", measured: 0.99974989262190639, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=2 t=0.01 order v", measured: 0.99973784205928018, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=0.1 lambda=27.6335 |M - M_check|", measured: 4.0309422466577871e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=2 t=0.1 order u", measured: 1.0003324777436953, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=2 t=0.1 order v", measured: 1.000634243287027, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=1 lambda=27.6335 |M - M_check|", measured: 1.1443884034845198e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=2 t=1 order u", measured: 1.001128993303577, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=2 t=1 order v", measured: 1.0005225691946862, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=0.01 lambda=110.517 |M - M_check|", measured: 4.6462833580562801e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=4 t=0.01 order u", measured: 0.99938959303544472, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=4 t=0.01 order v", measured: 0.999385662191135, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=0.1 lambda=110.517 |M - M_check|", measured: 1.924620944386557e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=4 t=0.1 order u", measured: 1.0304425383244329, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=4 t=0.1 order v", measured: 0.99920280181267918, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=0.9 t=1 lambda=110.517 |M - M_check|", measured: 2.7287359519309259e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=0.9 m=4 t=1 order u", measured: 1.0011959586778396, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=0.9 m=4 t=1 order v", measured: 1.0006423887788005, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=0.01 lambda=0 |M - M_check|", measured: 6.1839422471621219e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=0 t=0.01 order u", measured: 0.99995340430996149, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=0 t=0.01 order v", measured: 0.99995392475196065, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=0.1 lambda=0 |M - M_check|", measured: 5.3268500721515011e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=0 t=0.1 order u", measured: 0.99961861516482864, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=0 t=0.1 order v", measured: 0.99961863303434551, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=1 lambda=0 |M - M_check|", measured: 4.4053649617126212e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=0 t=1 order u", measured: 1.0040788894475501, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=0 t=1 order v", measured: 1.0040789276476869, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=0.01 lambda=6.90864 |M - M_check|", measured: 6.0207394625422239e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=1 t=0.01 order u", measured: 0.99991179158317978, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=1 t=0.01 order v", measured: 0.99990775829331069, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=0.1 lambda=6.90864 |M - M_check|", measured: 4.9460435747050724e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=1 t=0.1 order u", measured: 0.99942364546876095, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=1 t=0.1 order v", measured: 0.99937386674915885, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=1 lambda=6.90864 |M - M_check|", measured: 2.4981579305194401e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=1 t=1 order u", measured: 1.001394909797481, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=1 t=1 order v", measured: 0.99933356357778425, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.5300208856579047e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=2 t=0.01 order u", measured: 0.99975106378734135, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=2 t=0.01 order v", measured: 0.99974849105442776, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=0.1 lambda=27.6335 |M - M_check|", measured: 3.9677983121322313e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=2 t=0.1 order u", measured: 1.0003302335019471, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=2 t=0.1 order v", measured: 1.0004149164044529, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=1 lambda=27.6335 |M - M_check|", measured: 1.0003792499241326e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=2 t=1 order u", measured: 1.0001041980779994, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=2 t=1 order v", measured: 1.0001041896908229, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=0.01 lambda=110.517 |M - M_check|", measured: 4.7384318691001681e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=4 t=0.01 order u", measured: 0.99938955201759561, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=4 t=0.01 order v", measured: 0.99938835451732189, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=0.1 lambda=110.517 |M - M_check|", measured: 2.0126912289586407e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=4 t=0.1 order u", measured: 1.0332710389240543, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=4 t=0.1 order v", measured: 0.99883342822313947, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 Laplace inversion gamma=1 t=1 lambda=110.517 |M - M_check|", measured: 2.7753867997207249e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C1 GL gamma=1 m=4 t=1 order u", measured: 1.0002845835004508, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C1 GL gamma=1 m=4 t=1 order v", measured: 1.0002846114115178, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=0.01 lambda=0 |M - M_check|", measured: 6.1839422471621219e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=0 t=0.01", measured: 6.2616578588858829e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=0 t=0.01 order u", measured: 0.99995350155743545, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=0 t=0.01 order v", measured: 0.99995392458492427, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=0.1 lambda=0 |M - M_check|", measured: 5.3268500721515011e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=0 t=0.1", measured: 5.6843418860808015e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=0 t=0.1 order u", measured: 0.99961861654935724, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=0 t=0.1 order v", measured: 0.99961863300459974, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=1 lambda=0 |M - M_check|", measured: 4.4053649617126212e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=0 t=1", measured: 4.829470157119431e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=0 t=1 order u", measured: 1.0040788905064058, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=0 t=1 order v", measured: 1.0040789274505209, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=0.01 lambda=6.90864 |M - M_check|", measured: 6.0207394625422239e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=1 t=0.01", measured: 6.2172489379008766e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=1 t=0.01 order u", measured: 0.99991180344425745, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=1 t=0.01 order v", measured: 0.99990775817893873, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=0.1 lambda=6.90864 |M - M_check|", measured: 4.9460435747050724e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=1 t=0.1", measured: 4.8239190419963052e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=1 t=0.1 order u", measured: 0.99942364568948661, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=1 t=0.1 order v", measured: 0.99937386672778172, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=1 lambda=6.90864 |M - M_check|", measured: 2.4981579305194401e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=1 t=1", measured: 2.9276928104060573e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=1 t=1 order u", measured: 1.0013949104445536, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=1 t=1 order v", measured: 0.99933356363640369, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.5300208856579047e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=2 t=0.01", measured: 6.1839422471621219e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=2 t=0.01 order u", measured: 0.99975106518019818, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=2 t=0.01 order v", measured: 0.99974849114147091, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=0.1 lambda=27.6335 |M - M_check|", measured: 3.9677983121322313e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=2 t=0.1", measured: 4.1050496335515163e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=2 t=0.1 order u", measured: 1.0003302336376096, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=2 t=0.1 order v", measured: 1.0004149164214584, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=1 lambda=27.6335 |M - M_check|", measured: 1.0003792499241326e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=2 t=1", measured: 1.2539014965229356e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=2 t=1 order u", measured: 1.0001042027567446, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=2 t=1 order v", measured: 1.0001041897913694, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=0.01 lambda=110.517 |M - M_check|", measured: 4.7384318691001681e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=4 t=0.01", measured: 5.007105841059456e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=4 t=0.01 order u", measured: 0.99938955219766568, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=4 t=0.01 order v", measured: 0.99938835452143171, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=0.1 lambda=110.517 |M - M_check|", measured: 2.0126912289586407e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=4 t=0.1", measured: 2.3545781210193573e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=4 t=0.1 order u", measured: 1.0332710597665942, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=4 t=0.1 order v", measured: 0.99883342872068293, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 Laplace inversion gamma=1 t=1 lambda=110.517 |M - M_check|", measured: 2.7753867997207249e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 Laplace vs closed form m=4 t=1", measured: 3.9136784633388155e-15, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=4 t=1 order u", measured: 1.0002846088742192, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C2 GL-vs-MIM gamma=1 m=4 t=1 order v", measured: 1.0002846115403097, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=0.01 lambda=0 |M - M_check|", measured: 3.9102054927298013e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 2.1758046391592513e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 5.5790790699284347e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 4.9837833055792066e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 2.1758054069242508e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 5.5790813911050264e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 4.9837855443578703e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=0.1 lambda=0 |M - M_check|", measured: 3.0186964039558006e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 1.223403456160518e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 0.0011755782342385156, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 3.5337960526697585e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 1.2234080598890906e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 0.0011755787072768122, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 3.5337959160433807e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=1 lambda=0 |M - M_check|", measured: 3.549938121238938e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 7.1384582313361801e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=1 u (a) fit deviation / max|e|, corrected", measured: 0.0095026368959679509, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00035534848338237993, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 7.1387652056912494e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=1 v (a) fit deviation / max|e|, corrected", measured: 0.00950261008352918, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=0 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00035534858771046099, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=0.01 lambda=6.90864 |M - M_check|", measured: 4.2454928461665986e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 2.5986471755588899e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 0.00045593858873279773, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 2.2098571925117526e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 2.1245514633331599e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 5.2823392031945019e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 4.7334796575184679e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=0.1 lambda=6.90864 |M - M_check|", measured: 3.0608848788915566e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 2.391931932161232e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 0.0017095455517019272, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00043620566996456999, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 4.0216880407737564e-08, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 0.00020635609507672523, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 1.4537914366764429e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=1 lambda=6.90864 |M - M_check|", measured: 2.4208413051951538e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 3.3836417943970542e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=1 u (a) fit deviation / max|e|, corrected", measured: 0.00057834116356420646, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00023206561448045152, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 1.0596886087588176e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=1 v (a) fit deviation / max|e|, corrected", measured: 0.00032980002885233772, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=1 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 1.4295859549711604e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=0.01 lambda=27.6335 |M - M_check|", measured: 4.2887915441269797e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 4.3090800951420409e-08, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 0.00076221160218889711, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 7.2003729603036944e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 2.0238037249339726e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 4.5992635422048193e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 4.1340672874290658e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=0.1 lambda=27.6335 |M - M_check|", measured: 2.7422508708241367e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 1.0399990218637662e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 0.00053235985553009484, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0028727226122849817, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 1.8610644835889773e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 8.6297196951850849e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 2.5789943626602464e-07, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=1 lambda=27.6335 |M - M_check|", measured: 2.1280199824502688e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 7.551255747666564e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=1 u (a) fit deviation / max|e|, corrected", measured: 2.6384862532021609e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 7.4065272036984785e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 1.0560705102465393e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=1 v (a) fit deviation / max|e|, corrected", measured: 4.4563111419991946e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=2 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 2.4722425175164303e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=0.01 lambda=110.517 |M - M_check|", measured: 4.4375614294267507e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 4.3738421698271289e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 0.00086051829919480901, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00031016484331196538, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 2.0021514966203463e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 3.4090083645099948e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 2.9850276006070863e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=0.1 lambda=110.517 |M - M_check|", measured: 2.911559882079473e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 3.8678146337503904e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 0.0010850396077282385, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00017279914042696472, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 1.4927566588639485e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 1.7512934846069121e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 6.6132663116173921e-07, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.3 t=1 lambda=110.517 |M - M_check|", measured: 1.9861889910544051e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 1.6294277761419298e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=1 u (a) fit deviation / max|e|, corrected", measured: 1.9755052637204616e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 2.070534350885992e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 1.0317381453821278e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=1 v (a) fit deviation / max|e|, corrected", measured: 7.377633929823804e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.3 m=4 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 1.2074835487739014e-07, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.3 planted history-only correction: series failing (b)", measured: 24, expected: 1, tolerance: 0, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=0.01 lambda=0 |M - M_check|", measured: 5.1980642012949829e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 9.0145018711592028e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 2.4427839582549386e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 2.8508767658742172e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 9.0145010606107947e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 2.4427827967533593e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 2.8508778715749444e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=0.1 lambda=0 |M - M_check|", measured: 3.9684922015226221e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 3.3838536433454976e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 0.00021925099228623521, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 7.0873745990471541e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 3.3838581061922126e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 0.00021925106016739077, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 7.0873763365041233e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=1 lambda=0 |M - M_check|", measured: 3.0309088572266774e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 1.3037702882190956e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=1 u (a) fit deviation / max|e|, corrected", measured: 0.002063168375623876, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0012504472639188716, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 1.3037605472057454e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=1 v (a) fit deviation / max|e|, corrected", measured: 0.0020631691465646386, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=0 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0012504476077635402, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=0.01 lambda=6.90864 |M - M_check|", measured: 5.9618976422370906e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 1.1169590602980849e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 5.0963019925568905e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 4.5801261446623463e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 8.8586166501679266e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 2.3802140542559663e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 2.7871343317750383e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=0.1 lambda=6.90864 |M - M_check|", measured: 4.4070302962495589e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 5.0484817662781006e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 0.0002188247762667822, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0006128095510452799, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 1.369213200137235e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 4.6434628211412689e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 2.7136223789717083e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=1 lambda=6.90864 |M - M_check|", measured: 2.7600144392181392e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 6.2359308495207172e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=1 u (a) fit deviation / max|e|, corrected", measured: 2.5057704112235853e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00011979623264603665, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 7.3955402206687982e-08, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=1 v (a) fit deviation / max|e|, corrected", measured: 0.0003775606132073718, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=1 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 9.7840302878473046e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.6077364973816657e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 1.1168221923340839e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 0.00071468527551420971, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 7.9797144737923844e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 8.5258807229212454e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 2.240434711794823e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 2.6465943057212215e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=0.1 lambda=27.6335 |M - M_check|", measured: 4.1106007486746421e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 5.6970720214091805e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 0.0016388019644378938, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0015525268872081362, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 5.7870551429634576e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 1.2129436975518999e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 8.9083174127499994e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=1 lambda=27.6335 |M - M_check|", measured: 2.9262703371557564e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 7.9801236486423246e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=1 u (a) fit deviation / max|e|, corrected", measured: 6.1369438930756421e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 4.143731727643273e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 8.0917469260670713e-08, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=1 v (a) fit deviation / max|e|, corrected", measured: 8.1892309042009412e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=2 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 1.9743378832477223e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=0.01 lambda=110.517 |M - M_check|", measured: 5.4067861299245124e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 5.8408635218933813e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 2.3231505185046209e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 4.5730126886880557e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 8.2485986463586321e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 2.0459659850485909e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 2.47433143924073e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=0.1 lambda=110.517 |M - M_check|", measured: 4.1106007486746421e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 4.7184139619226605e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 0.00048883724666088312, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00018774397056837809, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 4.9220589604317044e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 1.6082485351191006e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 1.0310610197117152e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.5 t=1 lambda=110.517 |M - M_check|", measured: 2.5884849819135525e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 4.6985434474728773e-08, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=1 u (a) fit deviation / max|e|, corrected", measured: 3.0373409498730107e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 1.268028114757257e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 7.6098196499063879e-08, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=1 v (a) fit deviation / max|e|, corrected", measured: 1.5358863679544384e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.5 m=4 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 3.8689096800311986e-06, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.5 planted history-only correction: series failing (b)", measured: 24, expected: 1, tolerance: 0, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=0.01 lambda=0 |M - M_check|", measured: 5.7565063826814367e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 1.8431631378595006e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 9.3154144238120769e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00013150280537938095, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 1.8431612797358701e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 9.3154093980430913e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00013150298526661962, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=0.1 lambda=0 |M - M_check|", measured: 5.2735593669694936e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 1.6252006031109119e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 3.1889528924072806e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00017658752485923544, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 1.6252015793384894e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 3.1889539350972202e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00017658743720892509, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 3.3817393330082268e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 1.5813595817333127e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=1 u (a) fit deviation / max|e|, corrected", measured: 0.00051168850795094937, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0023424843577941508, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 1.5813939104135797e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=1 v (a) fit deviation / max|e|, corrected", measured: 0.00051168785456295592, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=0 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0023424846511377485, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=0.01 lambda=6.90864 |M - M_check|", measured: 5.4800608495497727e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 2.4255150521388565e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 1.4410420552008739e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00018085903769847304, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 1.8133375405996482e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 9.1386387504588803e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00012921583214481198, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=0.1 lambda=6.90864 |M - M_check|", measured: 5.2657878057971175e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 3.7888647796575035e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 2.7636882608557181e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00027915798454106086, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 1.0498241960942354e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 1.3124907283267836e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 9.764512450566674e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.9926061628771095e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 1.052376450614754e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=1 u (a) fit deviation / max|e|, corrected", measured: 9.9843140268755689e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00085157792585655913, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 4.3062352085454495e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=1 v (a) fit deviation / max|e|, corrected", measured: 0.00025745692144529776, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=1 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00036694537365483237, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.4434234897371425e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 3.2711681536225308e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 3.3656462633157753e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00026941236201298048, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 1.7451525853898443e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 8.7339835205956938e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00012403112650616351, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=0.1 lambda=27.6335 |M - M_check|", measured: 5.6632476486129235e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 7.9469877486985208e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 2.5136618350642382e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0010141027766691982, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 1.7728455391488926e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 1.1801482210505852e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00011361853819096858, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=1 lambda=27.6335 |M - M_check|", measured: 2.7255975254547593e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 1.2242296607666333e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=1 u (a) fit deviation / max|e|, corrected", measured: 4.0342034942649903e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00018422013624778974, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 5.7859802458299116e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=1 v (a) fit deviation / max|e|, corrected", measured: 0.00010426674889309658, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=2 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 9.801730406870524e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=0.01 lambda=110.517 |M - M_check|", measured: 5.8597571239715762e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 2.0464302793214192e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 2.0245014780336801e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 6.3431291767260278e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 1.651451792407396e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 8.1295114164180994e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00011693009111108887, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=0.1 lambda=110.517 |M - M_check|", measured: 5.2535753525262407e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 2.2623576744882706e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 2.8297476737379215e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00017376243470842165, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 1.8310499453799565e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 1.3348329795184787e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00012143793526131107, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.7 t=1 lambda=110.517 |M - M_check|", measured: 3.1027957980711562e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 1.5893528977200253e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=1 u (a) fit deviation / max|e|, corrected", measured: 2.8519126486589692e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00011240963651150893, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 5.6001931731677541e-07, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=1 v (a) fit deviation / max|e|, corrected", measured: 4.8345589270536099e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.7 m=4 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 4.4325955164995973e-05, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.7 planted history-only correction: series failing (b)", measured: 24, expected: 1, tolerance: 0, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=0.01 lambda=0 |M - M_check|", measured: 5.5278004396086544e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 1.6116252610172901e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 1.2512496732748455e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00029833357468002998, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 1.6115981210488598e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 1.2512442129421277e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00029833710876727673, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=0.1 lambda=0 |M - M_check|", measured: 5.9141580521782089e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 3.6518452381014889e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 6.3135999899397897e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00095423125200749467, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 3.651860290823988e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 6.3136250793144449e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00095423240247840678, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=1 lambda=0 |M - M_check|", measured: 4.0911718457437019e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 2.4042147401014147e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=1 u (a) fit deviation / max|e|, corrected", measured: 4.3898507874629022e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0035184890282340649, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 2.4039417090983532e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=1 v (a) fit deviation / max|e|, corrected", measured: 4.3899875580936383e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=0 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0035185764818741736, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=0.01 lambda=6.90864 |M - M_check|", measured: 5.532241331707155e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 2.5184436260853423e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 2.2208003327542315e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00049823936740493952, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 1.5725674756960369e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 1.2182143842832391e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00029063042774873807, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=0.1 lambda=6.90864 |M - M_check|", measured: 5.1059156902510949e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 1.8855583669384489e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 4.5323610309293757e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0015356644908067671, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 2.7034261309013518e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 3.7516725311412089e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00064042933930728754, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=1 lambda=6.90864 |M - M_check|", measured: 4.0362158060247566e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 9.3980093996088231e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=1 u (a) fit deviation / max|e|, corrected", measured: 7.4735055663749348e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.003361728638925485, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 1.614735591438945e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=1 v (a) fit deviation / max|e|, corrected", measured: 0.00045180396173112049, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=1 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0020276329231235105, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=0.01 lambda=27.6335 |M - M_check|", measured: 5.6799009939823009e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 4.0150260270956683e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 5.1341473269858511e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00094482321447670659, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 1.4799712344263336e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 1.141011577045389e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00027255393773365112, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=0.1 lambda=27.6335 |M - M_check|", measured: 5.2202686617874861e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 2.732337943694161e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 1.355083838370251e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.011388868848508156, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 3.0772172829585446e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 3.1662069413070782e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00063483886914835169, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=1 lambda=27.6335 |M - M_check|", measured: 3.7100877925411169e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 6.6711376212402757e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=1 u (a) fit deviation / max|e|, corrected", measured: 2.1713713283021877e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0020746977718344318, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 3.7403352724579001e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=1 v (a) fit deviation / max|e|, corrected", measured: 4.7225567569145019e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=2 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0011137494192960582, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=0.01 lambda=110.517 |M - M_check|", measured: 5.9374727356953372e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.01 u (a) fit deviation / max|e|, uncorrected", measured: 1.9291451987406292e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.01 u (a) fit deviation / max|e|, corrected", measured: 3.1596696671450882e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.01 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00093240700312962666, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.01 v (a) fit deviation / max|e|, uncorrected", measured: 1.3232178355788518e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.01 v (a) fit deviation / max|e|, corrected", measured: 1.0100891631900408e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.01 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0002425426279069441, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=0.1 lambda=110.517 |M - M_check|", measured: 5.3912430075797602e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.1 u (a) fit deviation / max|e|, uncorrected", measured: 2.4295874604381967e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.1 u (a) fit deviation / max|e|, corrected", measured: 4.5501545070035951e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00083987059445191428, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.1 v (a) fit deviation / max|e|, uncorrected", measured: 3.3870821389994903e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.1 v (a) fit deviation / max|e|, corrected", measured: 3.5845754537306686e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=0.1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.00070242805372804442, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 Laplace inversion gamma=0.9 t=1 lambda=110.517 |M - M_check|", measured: 4.3282044615011728e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=1 u (a) fit deviation / max|e|, uncorrected", measured: 6.9214576848182101e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=1 u (a) fit deviation / max|e|, corrected", measured: 1.7846305924761091e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=1 u (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0018626640613460636, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=1 v (a) fit deviation / max|e|, uncorrected", measured: 3.9253043976658137e-06, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=1 v (a) fit deviation / max|e|, corrected", measured: 3.0362753554859688e-05, expected: 0, tolerance: 0.02, passed: true}
+  - {name: "C3 gamma=0.9 m=4 t=1 v (b) |Cg corrected| / |Cg uncorrected|", measured: 0.0009204075964352555, expected: 0, tolerance: 0.050000000000000003, passed: true}
+  - {name: "C3 gamma=0.9 planted history-only correction: series failing (b)", measured: 24, expected: 1, tolerance: 0, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=0.01 lambda=0 |M - M_check|", measured: 5.5100368712146519e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=0 t=0.01 order u", measured: 0.99995389557978831, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=0 t=0.01 order v", measured: 0.99995383246143832, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=0 t=0.01 order u", measured: 0.9999596398031636, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=0 t=0.01 order v", measured: 0.99995964142674065, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=0.1 lambda=0 |M - M_check|", measured: 5.1025850211772195e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=0 t=0.1 order u", measured: 0.99961863179770816, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=0 t=0.1 order v", measured: 0.99961862957753922, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=0 t=0.1 order u", measured: 0.99979839366763024, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=0 t=0.1 order v", measured: 0.99979839441133511, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=1 lambda=0 |M - M_check|", measured: 4.1905368064476534e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=0 t=1 order u", measured: 1.0040789277957716, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=0 t=1 order v", measured: 1.0040789098413827, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=0 t=1 order u", measured: 0.99787814859315516, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=0 t=1 order v", measured: 0.99787811860831011, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=0.01 lambda=6.90864 |M - M_check|", measured: 6.0984550742659849e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=1 t=0.01 order u", measured: 0.99990774716193875, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=1 t=0.01 order v", measured: 0.99993057534522667, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=1 t=0.01 order u", measured: 0.99997023806729024, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=1 t=0.01 order v", measured: 0.9999610968182997, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=0.1 lambda=6.90864 |M - M_check|", measured: 6.0296212467392252e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=1 t=0.1 order u", measured: 0.99937386644809734, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=1 t=0.1 order v", measured: 0.99959240723194964, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=1 t=0.1 order u", measured: 1.0074877285365904, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=1 t=0.1 order v", measured: 0.99978616247486085, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=1 lambda=6.90864 |M - M_check|", measured: 4.0420444769040387e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=1 t=1 order u", measured: 0.99933356357427294, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=1 t=1 order v", measured: 0.9996222979659608, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=1 t=1 order u", measured: 1.0100744615755244, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=1 t=1 order v", measured: 1.0107456457735111, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=0.01 lambda=27.6335 |M - M_check|", measured: 6.4048766290625281e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=2 t=0.01 order u", measured: 0.99974848632898605, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=2 t=0.01 order v", measured: 0.99987967496167429, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=2 t=0.01 order u", measured: 1.000085816830844, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=2 t=0.01 order v", measured: 0.99996415577543807, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=0.1 lambda=27.6335 |M - M_check|", measured: 6.3060667798708891e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=2 t=0.1 order u", measured: 1.000414916000576, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=2 t=0.1 order v", measured: 0.99980046330966277, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=2 t=0.1 order u", measured: 0.99654614929385621, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=2 t=0.1 order v", measured: 0.99964604356362508, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=1 lambda=27.6335 |M - M_check|", measured: 4.2756770346485951e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=2 t=1 order u", measured: 1.0001041896940639, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=2 t=1 order v", measured: 1.0001041895336216, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=2 t=1 order u", measured: 0.99728765895169125, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=2 t=1 order v", measured: 0.99728765833507993, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=0.01 lambda=110.517 |M - M_check|", measured: 6.1994853695068741e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=4 t=0.01 order u", measured: 0.99938835236876944, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=4 t=0.01 order v", measured: 0.99985822898018994, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=4 t=0.01 order u", measured: 1.0033104544926563, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=4 t=0.01 order v", measured: 0.99996595713095782, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=0.1 lambda=110.517 |M - M_check|", measured: 5.1547655033346018e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=4 t=0.1 order u", measured: 0.99883343099421262, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=4 t=0.1 order v", measured: 0.99975444805109814, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=4 t=0.1 order u", measured: 0.99969943721425691, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=4 t=0.1 order v", measured: 0.99961861884977621, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 Laplace inversion gamma=1 t=1 lambda=110.517 |M - M_check|", measured: 4.1931735861311381e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C3 GL gamma=1 m=4 t=1 order u", measured: 1.0002846114086832, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL gamma=1 m=4 t=1 order v", measured: 1.0002846114506665, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=4 t=1 order u", measured: 0.99691811671139352, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C3 GL-corrected gamma=1 m=4 t=1 order v", measured: 0.99691811687617038, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C4 gamma=0.3 min u", measured: 2.1937785724242943e-135, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=0.3 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=0.3 mass drift", measured: 1.3699458234484041e-13, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "C4 gamma=0.5 min u", measured: 2.1937785724242943e-135, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=0.5 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=0.5 mass drift", measured: 4.1494585545365226e-15, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "C4 gamma=0.7 min u", measured: 2.1937785724242943e-135, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=0.7 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=0.7 mass drift", measured: 1.3819501099021636e-13, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "C4 gamma=0.9 min u", measured: 2.1937785724242943e-135, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=0.9 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=0.9 mass drift", measured: 5.9861837709007659e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "C4 gamma=1 min u", measured: 2.1937785724242943e-135, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=1 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "C4 gamma=1 mass drift", measured: 7.9748707637605776e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "C5 operation-count exponent (ops ~ n^p)", measured: 1.9998239220061416, expected: 2, tolerance: 0.10000000000000001, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 4.929390229335695e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.5804358649850201e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 control: failed criteria", measured: 0, expected: 0, tolerance: 0.5, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 4.929390229335695e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.5804358649850201e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 planted weights_gamma: failed criteria (detected if >= 1)", measured: 4, expected: 1, tolerance: 0, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 4.929390229335695e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.5804358649850201e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 planted swap_ka_kb: failed criteria (detected if >= 1)", measured: 4, expected: 1, tolerance: 0, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 4.929390229335695e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.5804358649850201e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 planted dt_for_dt_gamma: failed criteria (detected if >= 1)", measured: 4, expected: 1, tolerance: 0, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 4.929390229335695e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.5804358649850201e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 planted omit_D: failed criteria (detected if >= 1)", measured: 2, expected: 1, tolerance: 0, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 4.929390229335695e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.5804358649850201e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 planted truncate_history: failed criteria (detected if >= 1)", measured: 4, expected: 1, tolerance: 0, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=0 |M - M_check|", measured: 4.929390229335695e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 Laplace inversion gamma=0.7 t=1 lambda=6.90864 |M - M_check|", measured: 2.5804358649850201e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "C6 planted no_v_in_balance: failed criteria (detected if >= 1)", measured: 5, expected: 1, tolerance: 0, passed: true}

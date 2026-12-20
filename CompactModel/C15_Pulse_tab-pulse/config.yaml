@@ -1,0 +1,49 @@
+# C15 — Localised-pulse benchmark (manuscript Table tab:pulse, Text/08 §(f)).
+case_id: C15
+latex_label: tab:pulse
+
+common:
+  theta: 1.0
+  beta: 1.0
+  N: 512
+  tau_final: 5.0e-3
+  C: 0.1024                 # dtau_solver from the legacy convention (12800 steps at N = 512)
+  sigma0: 0.04              # Psi0 = Gaussian point values (mu = 0.5), V0 = 0 (fully mobile)
+  mu0: 0.5
+  bc: no-flux               # M_xi = 0 (identical to the legacy reflecting stencil)
+  independence_N: 1024      # mesh/time independence (same C)
+
+# Manuscript cases. Lambda_r = Lambda_c * rho / alpha (as in the legacy inputs).
+cases:
+  P1a: {alpha: 0.25, rho: 0.25, lambda_c: 2.0}
+  P1b: {alpha: 0.50, rho: 0.25, lambda_c: 2.0}
+  P1c: {alpha: 0.75, rho: 0.25, lambda_c: 2.0}
+  P2a: {alpha: 0.50, rho: 0.10, lambda_c: 2.0}
+  P2b: {alpha: 0.50, rho: 0.25, lambda_c: 2.0}
+  P2c: {alpha: 0.50, rho: 0.50, lambda_c: 2.0}
+  P3a: {alpha: 0.75, rho: 0.25, lambda_c: 0.5}
+  P3b: {alpha: 0.75, rho: 0.25, lambda_c: 2.0}
+  P3c: {alpha: 0.75, rho: 0.25, lambda_c: 10.0}
+
+historical:
+  printed:                  # tab:pulse: eps_F, centre ratio
+    P1a: [3.27e-3, 0.014]
+    P1b: [2.25e-3, 0.013]
+    P1c: [1.47e-4, 0.012]
+    P2a: [3.67e-3, 0.013]
+    P2b: [2.25e-3, 0.013]
+    P2c: [1.14e-4, 0.013]
+    P3a: [1.47e-4, 0.003]
+    P3b: [1.47e-4, 0.012]
+    P3c: [1.47e-4, 0.059]
+  legacy_summary: ../programs/newpaper/pulse_results/pulse_summary.csv     # read-only
+  legacy_fick_reference: ../programs/newpaper/pulse_inputs/fickian_reference.csv  # D = 1 - alpha
+
+acceptance:
+  max_rel_mass_drift: 1.0e-10
+  legacy_reproduction_rel: 1.0e-8       # historical_legacy rerun vs legacy CSV (variance, eps_F, centre ratio)
+  q0_sign_independence_rel: 1.0e-8      # revised == legacy where q1 = 0
+  second_moment_identity_rel: 1.0e-3    # revised variance vs unbounded identity (review F3)
+  independence_rel: 1.0e-2              # N=1024 vs N=512 on variance, centre ratio and (q1 != 0 only) eps_F(phi).
+                                        # Changed 2026-10-10: for q1 = 0, eps_F is pure discretisation error (exact
+                                        # solution is Fickian) and its relative change is meaningless (0.75 = 4x drop).

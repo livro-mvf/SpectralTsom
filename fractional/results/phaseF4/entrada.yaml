@@ -1,0 +1,7 @@
+program: frac_phase_f4
+config_file: /home/jflavio/Programas/AnomalousDiffusion/fractional/cases/phaseF4/config.yaml
+input:
+  phase_f_results: ../../results/phaseF
+  cases: [F1, F2]
+  decades_after: [1, 2]
+  window_E_tolerance: 1.0e-9

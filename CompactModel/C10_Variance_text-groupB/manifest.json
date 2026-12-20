@@ -1,0 +1,62 @@
+{
+  "case_id": "C10",
+  "latex_label": "(text) Group B",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true
+  },
+  "manuscript_claims_revised": {
+    "sigma^2(0.1) decreases with alpha": true,
+    "printed sigma^2(0.1) values reproduced to 3 decimals": false,
+    "all cases converge to the uniform variance (1/12) by tau = 5": true
+  },
+  "runs": [
+    {
+      "run_id": "B1",
+      "stop_reason": "completed",
+      "steps_done": 655360,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 21.871627938,
+      "ksp_iterations_total": 655360
+    },
+    {
+      "run_id": "B2",
+      "stop_reason": "completed",
+      "steps_done": 655360,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 22.105005176,
+      "ksp_iterations_total": 655360
+    },
+    {
+      "run_id": "B3",
+      "stop_reason": "completed",
+      "steps_done": 655360,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 21.511755124,
+      "ksp_iterations_total": 655360
+    },
+    {
+      "run_id": "B4",
+      "stop_reason": "completed",
+      "steps_done": 655360,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 19.390006427,
+      "ksp_iterations_total": 655360
+    }
+  ],
+  "command": "python3 C10_Variance_text-groupB/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "3111528f2171dbf7e1db221957a9e04897534e63ffba09eced181982d673919c",
+  "output_sha256": {
+    "data/groupB_revised_production.csv": "27b18ef2563eb1c12f75481d74c9063dc995ca05080461ea8b603b1cc3f023b5",
+    "data/groupB_revised_smoke.csv": "1dfa89332825b758589f2b9a23f3752ecb724e074b8c6273bbb212c4b9fc9b73"
+  },
+  "generated_unix": 1791654131.5184035
+}

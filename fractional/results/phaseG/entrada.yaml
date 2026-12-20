@@ -1,0 +1,61 @@
+program: frac_phase_g
+config_file: /home/jflavio/Programas/AnomalousDiffusion/fractional/cases/phaseG/config.yaml
+input:
+  seed: 20261217
+  threads: 0
+  laplace_nodes: 32
+  bank_particles: 200000
+  chunk_particles: 1000
+  time_points: 20
+  t_start: 0.1
+  L: [2, 3, 4]
+  n: [100, 1000, 10000]
+  quantities: [X, m, Xm]
+  calibration_sets: 1000
+  power_sets: 500
+  false_rejection_sets: 500
+  quantile: 0.95
+  bank_mean_correction: true
+  power_bootstrap: 200
+  z_alpha: 1.6448536269514722
+  bounds:
+    log_rate: [-14, 9]
+    log_D: [-5, 5]
+    log_k: [-14, 9]
+    gamma: [0.05, 1.0]
+  fit:
+    lm_iterations: 100
+    lm_min_relative_gain: 1.0e-10
+    finite_difference_step: 1.0e-6
+    random_starts: 12
+  generators:
+    a: {kind: fractional, gamma: 0.7, ka: 1.0, kb: 1.0, D: 1.0, H0: [rates1, rates2, rates3]}
+    b: {kind: rates, a: [1.0], b: [1.0], D: 1.0, H0: [fractional]}
+    c: {kind: rates, a: [0.5, 0.5], b: [1.0, 0.1], D: 1.0, H0: [rates1, fractional]}
+  G0:
+    particles: 200000
+    L: 4
+    z_max: 4.5
+    extra:
+      ml_kb2: {kind: fractional, gamma: 0.7, ka: 1.0, kb: 2.0, D: 1.0}
+    planted:
+      generator: ml_kb2
+  G1:
+    generator: c
+    H0: fractional
+    L: 2
+    n: 10000
+    quantity: Xm
+    seeds: [20261217, 1, 2, 3]
+    max_spread: 0.10
+  criteria:
+    false_min: 0.01
+    false_max: 0.09
+    false_mean_min: 0.04
+    false_mean_max: 0.06
+    analytic_generator: a
+    analytic_H0: rates1
+    analytic_tolerance: 0.12
+    nested_generator: b
+    nested_H0: fractional
+    nested_max_power: 0.12

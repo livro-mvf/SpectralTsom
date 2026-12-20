@@ -1,0 +1,594 @@
+{
+  "case_id": "V02",
+  "latex_label": "ESM: limit D_theta -> small",
+  "profile": "smoke",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "modes match exact implicit-Euler evolution (all k, all eps)": true,
+    "continuum mode error bounded uniformly in eps (< 1e-3, all k)": true,
+    "continuum mode error saturates as eps -> small (eps = 1e-6 vs 1e-8 within 2x)": true,
+    "MMS spatial order > 1.9 at every eps": true,
+    "no energy growth beyond round-off": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "theta0_eps0.01_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007062406,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.01_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.006585989,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.01_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.009395978,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.01_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.009579657,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.01_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.011501476,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.01_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.014529375,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.01_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.024505086,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta0_eps0.001_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.00767735,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.001_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.009131823,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.001_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007013109,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.001_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.010213887,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.001_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.010781232,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.001_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.013733411,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.001_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.022226424,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta0_eps0.0001_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.008363593,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.0001_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007724635,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.0001_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.009699749,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps0.0001_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.009335095,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.0001_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.010233725,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.0001_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.012873427,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps0.0001_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.021883246,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta0_eps1e-06_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.006965101,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps1e-06_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.008969952,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps1e-06_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007670445,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps1e-06_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.010282315,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps1e-06_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.010484824,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps1e-06_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.013186086,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps1e-06_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.022379429,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta0_eps1e-08_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007201958,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps1e-08_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.00831952,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps1e-08_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.008094447,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta0_eps1e-08_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.009036712,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps1e-08_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.011014862,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps1e-08_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.013037906,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta0_eps1e-08_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.022663078,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta1_eps0.01_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007298524,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.01_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.00732231,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.01_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007224102,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.01_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.009392209,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.01_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.011683759,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.01_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.015133812,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.01_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.022176553,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta1_eps0.001_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007234243,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.001_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.006887539,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.001_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007083489,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.001_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.010722522,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.001_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.010623854,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.001_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.012645214,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.001_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.020290262,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta1_eps0.0001_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.006570729,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.0001_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.006596584,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.0001_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.006620648,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps0.0001_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.011099782,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.0001_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.013574342,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.0001_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.014016791,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps0.0001_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.024474977,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta1_eps1e-06_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007255813,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps1e-06_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.006528692,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps1e-06_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.006339745,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps1e-06_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.01063623,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps1e-06_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.011191138,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps1e-06_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.01217926,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps1e-06_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.021454872,
+      "ksp_iterations_total": 2000
+    },
+    {
+      "run_id": "theta1_eps1e-08_mode1",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.00696399,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps1e-08_mode4",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.007052186,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps1e-08_mode16",
+      "stop_reason": "completed",
+      "steps_done": 500,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.00725015,
+      "ksp_iterations_total": 500
+    },
+    {
+      "run_id": "theta1_eps1e-08_mms_N16",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.00898259,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps1e-08_mms_N32",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.013910713,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps1e-08_mms_N64",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 1e-05,
+      "wall_seconds": 0.012950568,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "theta1_eps1e-08_energy",
+      "stop_reason": "completed",
+      "steps_done": 2000,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.026586299,
+      "ksp_iterations_total": 2000
+    }
+  ],
+  "command": "python3 V02_Limit_D_small/run.py --profile smoke",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "17255d9c1340e7e1f4398dcfc8f18f0f2b2a6b8e220377177550e56561f43687",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "953fbd8d56ef8a2294d2f710da77b8dc7f819cfcd6bcf2834b22580b66662863",
+  "output_sha256": {
+    "data/limit_D_small_smoke.csv": "dcf839f23dfbc76fad64dbfd9cbf121315fd7c7be15c12de8d35716e1b7a6210",
+    "tables/tab_limit_D_small_smoke.csv": "75d9006618f2a2393298710b5ccaa6f3508974cdb31770e535349ebcbe5ea134",
+    "tables/tab_limit_D_small_smoke.tex": "6b801364c29259cb230ef3e778db4201b4d53102c5fe6c33f73ddb033e056c30",
+    "figures/fig_limit_D_small_smoke.pdf": "2120feeb7d9a26ffac1480bb1a6736664bcfffb290ba0a14cf9715f8795926b0",
+    "figures/fig_limit_D_small_smoke.png": "1cc721bb655b7aeedb1e06fefd0ca39fb3a47f9268f50d3891414d01810ada38"
+  },
+  "generated_unix": 1791659565.1367888
+}

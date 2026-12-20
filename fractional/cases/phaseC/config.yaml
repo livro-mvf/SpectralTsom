@@ -1,0 +1,65 @@
+# Phase C: no sources, walls without flux, modes cos(m pi x).
+# Values written as {c, g} mean c + g * gamma.
+coefficients: {D: 0.7, ka: 2.0, kb: 3.0}
+order_tolerance: 0.1               # |order of the last pair - expected| <= this
+mass_residual_tolerance: 1.0e-12   # used by the C6 detection criteria
+laplace:                           # Talbot contour (Weideman & Trefethen 2007)
+  nodes: 32
+  check_nodes: 48                  # |f(nodes) - f(check_nodes)| < tolerance
+  tolerance: 1.0e-10
+
+C1:                                # u(0) = cos(m pi x), v(0) = 0; exact with Q^2 -> (4/h^2) sin^2(Qh/2)
+  gammas: [0.3, 0.5, 0.7, 0.9, 1.0]
+  modes: [0, 1, 2, 4]
+  times: [0.01, 0.1, 1.0]
+  N: 256
+  steps: [64, 128, 256, 512, 1024] # steps to reach each time
+  expected_order: 1.0
+
+C2:                                # gamma = 1 against the closed-form classical MIM
+  modes: [0, 1, 2, 4]
+  times: [0.01, 0.1, 1.0]
+  N: 256
+  steps: [64, 128, 256, 512, 1024]
+  expected_order: 1.0
+  laplace_tolerance: 1.0e-10       # Laplace inversion at gamma = 1 against the closed form
+
+C3:                                # everything retained at t = 0
+  u0: 0.0
+  v0: 1.0
+  gammas: [0.3, 0.5, 0.7, 0.9, 1.0]
+  modes: [0, 1, 2, 4]
+  times: [0.01, 0.1, 1.0]
+  N: 256
+  steps: [64, 128, 256, 512, 1024]
+  expected_order_uncorrected: {c: 0, g: 1}   # checked only at gamma = 1; recorded for gamma < 1
+  expected_order_corrected: 1.0    # v^0 -> v^0/(1+q) in Eq. (4), original v^0 in Eq. (5)
+  # gamma < 1: signed amplitude errors fitted by e(dt) = Cg dt^gamma + C1 dt + C2 dt^(1+gamma)
+  fit_deviation_tolerance: 0.02    # (a) max |e - fit| < this * max |e|, without and with correction
+  corrected_Cg_ratio_tolerance: 0.05   # (b) |Cg corrected| < this * |Cg uncorrected|; must fail for the
+                                   #     planted error (correction in the history sum only)
+
+C4:                                # Gaussian pulse in u, v(0) = 0
+  gammas: [0.3, 0.5, 0.7, 0.9, 1.0]
+  center: 0.5
+  sigma: 0.02
+  N: 256
+  steps: 1024
+  t_end: 1.0
+  mass_tolerance: 1.0e-12          # max_n |mass(t_n) - mass(0)| < this
+
+C5:                                # multiply-adds of the history sum against the number of steps
+  gamma: 0.5                       # (wall time recorded as information only)
+  N: 256
+  t_end: 1.0
+  steps: [1024, 2048, 4096, 8192]
+  expected_exponent: 2.0           # ops ~ n^2: quadruple when n doubles
+  exponent_tolerance: 0.1
+
+C6:                                # planted errors: each must fail at least one criterion of this battery
+  gamma: 0.7                       # not 0.5, where gamma and 1 - gamma coincide
+  modes: [0, 1]                    # m = 0 sees mass errors, m = 1 sees transport errors
+  t_end: 1.0
+  N: 256
+  steps: [64, 128, 256, 512, 1024]
+  expected_order: 1.0              # battery: order of u and v, and mass residual, per mode

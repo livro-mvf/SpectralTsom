@@ -1,0 +1,12 @@
+# V04 — q = 1 - sigma theta -> -/+ eps (near-singular (Psi, V) <-> (Psi, M) map). sigma = 1.25 (alpha = 0.75,
+# rho = 0.5), theta = (1 +/- eps)/sigma, dtau_micro = 0.02. At q = 0, p = phi = 0.4 and M = phi Psi identically, so
+# Psi_t = phi Psi_xx exactly. Check: cos mode of Psi vs the discrete heat equation with D = phi (same scheme) -> O(eps);
+# V from the auxiliary equation stays stable while V = (p Psi - M)/q loses ~1/eps digits; mass and retained mass exact.
+case_id: V04
+latex_label: "ESM: limit q -> small"
+eps: [1.0e-2, 1.0e-3, 1.0e-4, 1.0e-6, 1.0e-8]
+sides: [plus, minus]            # q = -eps (theta = (1 + eps)/sigma) and q = +eps (theta = (1 - eps)/sigma)
+model: {alpha: 0.75, rho: 0.5, dtau_micro: 0.02}
+run: {N: 128, dtau_solver: 1.0e-4, tau_final: 0.1, k: 1, amplitude: 0.1}
+profiles: {smoke: {}, production: {}}
+acceptance: {slope_min: 0.9, slope_max: 1.1}

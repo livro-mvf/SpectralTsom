@@ -1,0 +1,28 @@
+run_id: lattice_ref
+model:
+  alpha: 0.0003662668339140307
+  rho: 0.0002441778892760205
+  theta: 0.5
+  dtau_micro: 3.0517578125e-05
+mesh:
+  N: 1024
+  length: 1.0
+time:
+  dtau_solver: 1.999901317846423e-06
+  steps: 9995
+initial_condition:
+  file: ic.csv
+boundary:
+  west:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+  east:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+output:
+  snapshot_times:
+  - 0.019989013671875
+  diag_stride: 9
+  dump_operator: false

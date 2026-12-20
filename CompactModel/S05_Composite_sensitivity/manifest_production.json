@@ -1,0 +1,45 @@
+{
+  "case_id": "S05",
+  "latex_label": "provisional fig:sensitivity",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "S01_Sensitivity_phi production manifest PASS": true,
+    "S02_Sensitivity_sigma production manifest PASS": true,
+    "S03_Sensitivity_theta production manifest PASS": true,
+    "S04_Sensitivity_exchange_timescale production manifest PASS": true
+  },
+  "sources": {
+    "S01_Sensitivity_phi/data/phi_resolved_timeseries_production.csv": {
+      "sha256": "0b5f2bf8e984faa0a110e17740ddbdc4be627f9e4d13cb2aaadcbf64c9e7ea5d",
+      "source_manifest_status": "PASS"
+    },
+    "S02_Sensitivity_sigma/data/sigma_resolved_timeseries_production.csv": {
+      "sha256": "1eb76a0adb0a383263191d1f555601c677be2fb6bc45d3309c01d05560089fd9",
+      "source_manifest_status": "PASS"
+    },
+    "S03_Sensitivity_theta/data/theta_resolved_profiles_production.csv": {
+      "sha256": "803ec4d9adb6549e83e348077d2a552dcb433d833cd6e52c0cb31ccc4e7c4ac8",
+      "source_manifest_status": "PASS"
+    },
+    "S04_Sensitivity_exchange_timescale/data/dtau_micro_resolved_timeseries_production.csv": {
+      "sha256": "ca33f4ef8f5ab5f87856d0b59bcc66dfa7790b294dc593078d18d66a3dd16bf4",
+      "source_manifest_status": "PASS"
+    }
+  },
+  "command": "python3 S05_Composite_sensitivity/run.py",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "cc51c580153ef0e8d6c67a735c9c860d3bed2b2e801ce07a47eaa27680353cd0",
+  "output_sha256": {
+    "data/plotted_values.csv": "06d10418e68132c02435a00213dad8b64710fe1519e371785bf66a5c02f34458",
+    "figures/fig_sensitivity_composite.pdf": "ee8c8a22bc524401a12fc8b80dc97bbe84a93255d8a68571bc3960eda1509182",
+    "figures/fig_sensitivity_composite.png": "6d32e703498108f584fd809269255d153285dd9d050f94dff7ec362a9e71c1e0"
+  },
+  "generated_unix": 1791658377.4919648
+}

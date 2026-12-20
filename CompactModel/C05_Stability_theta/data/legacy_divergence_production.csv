@@ -1,0 +1,3 @@
+variant,theta,C,dtau_solver,N,alpha,rho,Lambda_c,Lambda_r,first_energy_increase_step,first_energy_increase_tau,divergence_step,divergence_tau,last_finite_mass
+historical_legacy (+q),0.5,0.1,1.52587890625e-06,256,0.2,0.3,2.0,3.0,604,0.0009216308593750001,5703,0.008702087402343751,1.4678391142336458e+108
+historical_legacy (+q),0.5,0.025,3.814697265625e-07,256,0.2,0.3,2.0,3.0,2413,0.0009204864501953125,23278,0.008879852294921876,2.56871844990888e+108

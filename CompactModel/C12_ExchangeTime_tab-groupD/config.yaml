@@ -1,0 +1,15 @@
+# C12 — Group D, Table tab:groupD: exchange timescale. alpha = rho = 0.3 (equilibrium fraction 1/2),
+# Lambda_c = Lambda_r in {0.25, 1, 5, 25}, Psi0 = sin^2, V0 = 0.
+# t95 = first time at which V/Psi at the centre (cell N/2) reaches 0.95 x 0.5 (legacy definition).
+# Text: tau_f = 5. Legacy code: tau_f = 10, C = 0.5 (this is why the printed D1 has t95 = 5.97 > 5).
+# Revised: legacy settings (tau_f = 10, C = 0.5), plus the centre ratio at tau = 5 for the text's claim.
+case_id: C12
+latex_label: tab:groupD
+common: {theta: 1.0, alpha: 0.3, rho: 0.3, tau_final: 10.0, C: 0.5, target_fraction: 0.95, text_tau_f: 5.0}
+lambdas: {D1: 0.25, D2: 1.0, D3: 5.0, D4: 25.0}
+profiles:
+  smoke: {N: 64, tau_final: 2.0, text_tau_f: 1.0}
+  production: {N: 256}
+historical:
+  legacy_csv: ../programs/newpaper/Saida/GroupD_t95_summary.csv
+  printed: {D1: [5.97, 0.497], D2: [1.48, 0.500], D3: [0.248, 0.500], D4: [0.035, 0.500]}   # t95, final ratio

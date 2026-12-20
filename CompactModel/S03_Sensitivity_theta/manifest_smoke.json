@@ -1,0 +1,179 @@
+{
+  "case_id": "S03",
+  "latex_label": "provisional fig:sens_theta",
+  "profile": "smoke",
+  "status": "PASS",
+  "checks": {
+    "narrow: all_runs_completed": true,
+    "narrow: mass_conserved": true,
+    "narrow: retained_mass_matches_exact_discrete_solution": true,
+    "narrow: early_second_moment_matches_identity_F3": true,
+    "narrow: mesh_time_independence": true,
+    "narrow: positivity_sign_of_V_matches_criterion": true,
+    "narrow: complementary_pairs_share_C_D_Lambda": true,
+    "resolved: all_runs_completed": true,
+    "resolved: mass_conserved": true,
+    "resolved: retained_mass_matches_exact_discrete_solution": true,
+    "resolved: early_second_moment_matches_identity_F3": true,
+    "resolved: mesh_time_independence": true,
+    "resolved: positivity_sign_of_V_matches_criterion": true,
+    "resolved: complementary_pairs_share_C_D_Lambda": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "theta_0",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.107594728,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "theta_0.25",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.106535481,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "theta_0.5",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.106883528,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "theta_0.75",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.114152166,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "theta_1",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.109343617,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "theta_0_N256",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.682494628,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "resolved_theta_0",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.107451989,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "resolved_theta_0.25",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.104148685,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "resolved_theta_0.5",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.105337083,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "resolved_theta_0.75",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.104020973,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "resolved_theta_1",
+      "stop_reason": "completed",
+      "steps_done": 8000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.102029747,
+      "ksp_iterations_total": 8000
+    },
+    {
+      "run_id": "resolved_theta_0_N256",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.673848591,
+      "ksp_iterations_total": 32000
+    }
+  ],
+  "command": "python3 S03_Sensitivity_theta/run.py --profile smoke",
+  "study": "theta",
+  "base": {
+    "sigma": 0.6,
+    "phi": 0.5,
+    "theta": 0.5,
+    "dtau_micro": 0.01,
+    "beta": 1.0
+  },
+  "values": [
+    0.0,
+    0.25,
+    0.5,
+    0.75,
+    1.0
+  ],
+  "ic_variants": [
+    {
+      "name": "narrow",
+      "sigma0": 0.04
+    },
+    {
+      "name": "resolved",
+      "sigma0": 0.12
+    }
+  ],
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "e3f3c6fd2c8d82eed19c448c3b50e1a8e0d6b5fe3145dcb4a8bae0e9eb49fb4b",
+  "output_sha256": {
+    "data/complementary_pairs_production.csv": "5fbe03e8b266a01ddf736fb765f71bde0fd442587a4da5bc401bb0107dc81b9f",
+    "data/theta_complementary_pairs_smoke.csv": "15bda2f2d62f0ca6305fec4e263dd2e36a1f3f959463c88932a1ef0f89f15f6a",
+    "data/theta_independence_production.csv": "a994b783a2aa22446be1c75f9980eb35cd065bc9e2cf6bac4c0bf970b95f0b79",
+    "data/theta_independence_smoke.csv": "e0ec3bebd8070b53635916b28d75d88a9ccaae3fe97e5eaeae8d1792630bd424",
+    "data/theta_profiles_production.csv": "b428eddfb5f9274fdc431304ce4288cec15dd12b10fccfea5a24031e6c8f6d38",
+    "data/theta_profiles_smoke.csv": "0e26eb62f98fb47dfdde2f39c6efb25aac8bebf1ecb6c288b0ebad98fbafa909",
+    "data/theta_resolved_complementary_pairs_smoke.csv": "4abe02fbbd14888618b719c1afc1307b602f5014bf69b81cf3ca6635776a5a00",
+    "data/theta_resolved_independence_smoke.csv": "cc3bd1474cd5cceef782de5f218ca7937a283f5c6a7f5757b831abe9e6029436",
+    "data/theta_resolved_profiles_smoke.csv": "24604095a9ce4540fe2b5b51997d0e893afc11fb3401975cb66089f7a5e435f6",
+    "data/theta_resolved_runs_smoke.csv": "93cea62881a6f0dfc7f994cf17f17a35a2929b9e6a7d5e0d790f6961c323c536",
+    "data/theta_resolved_timeseries_smoke.csv": "1ad409c7fe42210aa58c4184a367d26285eee30ae65afc1755ce99f630ba07a2",
+    "data/theta_runs_production.csv": "ca21e62ac90e8242c63a266787696dd49d5065d41409c62204aee6f502316825",
+    "data/theta_runs_smoke.csv": "38b72e4be31db6162492dd83c3d68cfa257c6620ac1e05098726c3c527bba7b8",
+    "data/theta_timeseries_production.csv": "4303b4846fbe3e46aec827af958888a19eb003b6ed38e356bde7d7bb5921c8fa",
+    "data/theta_timeseries_smoke.csv": "7cedcf232c1af187dc2a6ad6d4646435bc62434839f58961b0e5c69d09a5ca9c",
+    "figures/fig_sensitivity_theta_production.pdf": "ca2479542e2a0e7b5dbbf13704c8aba24776788efcf1e881d1bd6a6a3356cac8",
+    "figures/fig_sensitivity_theta_production.png": "98f3145441fdf2c727a069f72e814585e70ed78c6dfd6b029218eb6a778358b8",
+    "figures/fig_sensitivity_theta_resolved_smoke.pdf": "8b7b30cefe152f830137caa4345f3af3561eac1018b95b19cfaf4b797ab445f4",
+    "figures/fig_sensitivity_theta_resolved_smoke.png": "e785014302dd5af332de93a4250df95a6c19344bcb143832c4aa8d24cb3f128a",
+    "figures/fig_sensitivity_theta_smoke.pdf": "ad12814ae2bc779afd63424e21958260509b7a340ffcd6d407d19eb1d094d871",
+    "figures/fig_sensitivity_theta_smoke.png": "af86cc9851fb24302b7e6a011d99b96e85b42f70d3adf1676c8f9ee73e445631"
+  },
+  "generated_unix": 1791654238.8238554
+}

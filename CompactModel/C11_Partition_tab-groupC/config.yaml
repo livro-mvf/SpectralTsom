@@ -1,0 +1,14 @@
+# C11 — Group C, Table tab:groupC: equilibrium retained fraction V/Psi at the centre, alpha + rho = 0.6.
+# Text: Lambda_c = 2, Lambda_r = Lambda_c rho/alpha, tau_f = 10. Legacy code: N = 256, C = 0.5 (text default 0.1024).
+# Centre = cell N/2 (x = 0.502), as in the legacy code. Revised uses the legacy settings and corrected equations.
+case_id: C11
+latex_label: tab:groupC
+common: {theta: 1.0, lambda_c: 2.0, tau_final: 10.0, C: 0.5}
+alphas: {C1: 0.1, C2: 0.2, C3: 0.3, C4: 0.4, C5: 0.5}
+sum_alpha_rho: 0.6
+profiles:
+  smoke: {N: 64, tau_final: 2.0}
+  production: {N: 256}
+historical:
+  legacy_csv: ../programs/newpaper/Saida/GroupC_center_ratio.csv
+  printed: {C1: 0.16667, C2: 0.33333, C3: 0.50000, C4: 0.66667, C5: 0.83333}

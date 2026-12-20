@@ -1,0 +1,119 @@
+{
+  "case_id": "V05",
+  "latex_label": "ESM: limits phi -> 0 and phi -> 1",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "mass conserved": true,
+    "retained mass equals exact discrete solution": true,
+    "early second moment matches F3 (walls >= 5 sigma)": true,
+    "sign of min V predicted by the positivity criterion": true,
+    "phi = 1 - eps: distance to heat equation (D = 1) is O(eps)": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "phi_small_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 6.312518792,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_small_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 6.096955534,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_small_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 5.258406759,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_small_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 5.185023023,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_small_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 5.284348501,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_near_one_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 5.251173304,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_near_one_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 5.558908128,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_near_one_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 5.311303144,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_near_one_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 5.195691321,
+      "ksp_iterations_total": 128000
+    },
+    {
+      "run_id": "phi_near_one_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 128000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 5.227169154,
+      "ksp_iterations_total": 128000
+    }
+  ],
+  "command": "python3 V05_Limit_phi_extremes/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "17255d9c1340e7e1f4398dcfc8f18f0f2b2a6b8e220377177550e56561f43687",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "d000453cf975f35e66074ad60fd02137696fa3d00fe973f3445dffd2a18988d8",
+  "output_sha256": {
+    "data/limit_phi_extremes_production.csv": "6e056e7788f794497bb9b3e20ca9cfd0f6629ac29b8b27df36fd6a478b04f26c",
+    "data/limit_phi_extremes_smoke.csv": "e9827f004de7f7a5c22520a3afab083fac1a77c70dd614fd06f4a5b06456dbc2",
+    "tables/tab_limit_phi_extremes_production.csv": "cf9a2454e2a8d74e9d5a501c7f7978ace2b7c3b8becc76af47a9255705b7842f",
+    "tables/tab_limit_phi_extremes_production.tex": "211b4407490d3e5eb4dd720799b0fa732f813156b93ad604fc55949fa69303fd",
+    "tables/tab_limit_phi_extremes_smoke.csv": "0e7da19fcdc33e9e3eaa607547cb42bab1982a7d538f74e4bc6fad5dff23c0a7",
+    "tables/tab_limit_phi_extremes_smoke.tex": "fc35d8e6a8bed7e5b2d2781d7a927a83b1fc4b0250a8519dfae019a3cf8ae948",
+    "figures/fig_limit_phi_extremes_production.pdf": "90132c131d234eae569ee876cfab951ef0144515d9c85aab1fae75dbd7e8ddbe",
+    "figures/fig_limit_phi_extremes_production.png": "2c72402bbf5d5dc68be1e7c8893f9c5c08639803cbf8cd82dca01e9f30c84b0f",
+    "figures/fig_limit_phi_extremes_smoke.pdf": "7f29fd8273a96ee687f6d6be09a198ed12adb6f56bfedc0702eee14e65bcdadf",
+    "figures/fig_limit_phi_extremes_smoke.png": "1b90aec270114c791842773cc292e53b6a6e59d01db882f6228b1c9604486b7d"
+  },
+  "generated_unix": 1791659755.9227774
+}

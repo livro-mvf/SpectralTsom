@@ -1,0 +1,25 @@
+# C05 — Stability for theta != 1 (text claims Text/07 §(e), Text/08 §(d), Group G3).
+# Manuscript claim: theta = 1/2 diverges (energy rises from step 544, mass O(1e135) by tau ~ 0.010),
+# so "theta = 1 is the only stable splitting". Audit: the divergence comes from the legacy +q sign.
+#
+# Parameters (Text/08 §(d)): alpha = 0.2, rho = 0.3, Lambda_c = 2 (Lambda_r = 3), N = 256, C = 0.1,
+# Psi0 = sin^2(pi xi), V0 = 0, no-flux, tau_f = 5.
+# Revised theta sweep: dtau_micro fixed at alpha / Lambda_c = 0.1 (the theta = 1 value), so that
+# Lambda_theta = sigma C_theta / dtau_micro follows the ordering (physically consistent).
+case_id: C05
+latex_label: "(text) Stability for theta != 1"
+model: {alpha: 0.2, rho: 0.3, dtau_micro: 0.1, lambda_c_legacy: 2.0}
+thetas: [0.0, 0.25, 0.5, 0.75, 1.0]
+common: {C: 0.1}
+profiles:
+  smoke: {N: 64, tau_final: 0.5}
+  production: {N: 256, tau_final: 5.0}
+legacy_run:                 # +q reproduction (independent Python solver), stops at the first non-finite value
+  thetas: [0.5]
+  C_values: [0.1, 0.025]    # text: "reducing dtau by a factor of four delays onset"
+  max_tau: 0.05
+spectral:
+  theta_grid_points: 41
+acceptance:
+  energy_ratio_tol: 1.0e-8           # revised F(tau_f)/F(0) vs (2/3) phi at tau_f = 5
+  max_rel_mass_drift: 1.0e-10

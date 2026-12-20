@@ -1,0 +1,31 @@
+# Campaign case registry. status: planned | pilot | implemented | blocked
+# See _inventory/article_case_inventory.csv for the full description of every item.
+cases:
+  C01: {folder: C01_MMS_tab-mms-P1, label: tab:mms_P1, status: implemented}
+  C02: {folder: C02_MMS_tab-mms-P2, label: tab:mms_P2, status: implemented}
+  C03: {folder: C03_MMS_tab-mms-P3, label: tab:mms_P3, status: implemented}
+  C04: {folder: C04_Conservation_tab-mass-conservation-sec7, label: tab:mass_conservation (sec 7), status: implemented}
+  C05: {folder: C05_Stability_theta, label: "(text) stability theta != 1", status: implemented}
+  C06: {folder: C06_MMS_tab-conv-A1, label: tab:conv_A1, status: implemented}
+  C07: {folder: C07_MMS_tab-conv-A2, label: tab:conv_A2, status: implemented}
+  C08: {folder: C08_Conservation_tab-mass-conservation-sec8, label: tab:mass_conservation (sec 8), status: implemented}
+  C09: {folder: C09_SecondMoment_tab-groupE, label: tab:groupE, status: implemented}
+  C10: {folder: C10_Variance_text-groupB, label: "(text) Group B", status: implemented}
+  C11: {folder: C11_Partition_tab-groupC, label: tab:groupC, status: implemented}
+  C12: {folder: C12_ExchangeTime_tab-groupD, label: tab:groupD, status: implemented}
+  C13: {folder: C13_Relaxation_tab-groupF, label: tab:groupF, status: implemented}
+  C14: {folder: C14_Energy_tab-groupG, label: tab:groupG, status: implemented}
+  C15: {folder: C15_Pulse_tab-pulse, label: tab:pulse, status: implemented}
+  S01: {folder: S01_Sensitivity_phi, label: "provisional fig:sens_phi", status: implemented}
+  S02: {folder: S02_Sensitivity_sigma, label: "provisional fig:sens_sigma", status: implemented}
+  S03: {folder: S03_Sensitivity_theta, label: "provisional fig:sens_theta", status: implemented}
+  S04: {folder: S04_Sensitivity_exchange_timescale, label: "provisional fig:sens_exchange", status: implemented}
+  S05: {folder: S05_Composite_sensitivity, label: "provisional fig:sensitivity (main text)", status: implemented}
+  F01: {folder: F01_Verification, label: "provisional fig:verification (main text)", status: implemented}
+  V01: {folder: V01_MMS_boundary_flux, label: "verification: MMS_boundary_flux", status: implemented}
+  V02: {folder: V02_Limit_D_small, label: "verification: Limit_D_small", status: implemented}
+  V03: {folder: V03_Limit_sigma_small, label: "verification: Limit_sigma_small", status: implemented}
+  V04: {folder: V04_Limit_q_small, label: "verification: Limit_q_small", status: implemented}
+  V05: {folder: V05_Limit_phi_extremes, label: "verification: Limit_phi_extremes", status: implemented}
+  V06: {folder: V06_Limit_fast_exchange, label: "verification: Limit_fast_exchange", status: implemented}
+  V07: {folder: V07_Limit_theta_endpoints, label: "verification: Limit_theta_endpoints", status: implemented}

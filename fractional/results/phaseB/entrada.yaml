@@ -1,0 +1,49 @@
+program: frac_phase_b
+config_file: /home/jflavio/Programas/AnomalousDiffusion/fractional/cases/phaseB/config.yaml
+input:
+  coefficients: {D: 0.7, ka: 2.0, kb: 3.0}
+  gammas: [0.3, 0.5, 0.7, 0.9, 1.0]
+  t_end: 1.0
+  order_tolerance: 0.1
+  mass_residual_tolerance: 1.0e-12
+  time_study:
+    N: 256
+    steps: [64, 128, 256, 512, 1024]
+    expected_order: 1.0
+  space_study:
+    N: [8, 16, 32, 64]
+    steps_exponent: 2
+    expected_order: 2.0
+  U_B2: &1 [{coef: 1, power: 0}, {coef: 1, power: {c: 1, g: 1}}]
+  W_B2: &2 [{coef: 1, power: 1}, {coef: 1, power: {c: 1, g: 1}}]
+  cases:
+    B1:
+      U: [{coef: 1, power: 0}, {coef: 1, power: 1}]
+      W: [{coef: 1, power: 2}]
+      X: {kind: cosine, c0: 2, c1: 1, m: 1}
+      west: {a: 0, b: 1}
+      east: {a: 0, b: 1}
+    B2:
+      U: *1
+      W: *2
+      X: {kind: cosine, c0: 2, c1: 1, m: 1}
+      west: {a: 0, b: 1}
+      east: {a: 0, b: 1}
+    B3:
+      U: *1
+      W: *2
+      X: {kind: exp}
+      west: {a: 0, b: 1}
+      east: {a: 0, b: 1}
+    B4:
+      U: *1
+      W: *2
+      X: {kind: exp}
+      west: {a: 1, b: 0}
+      east: {a: 0, b: 1}
+    B5:
+      U: *1
+      W: *2
+      X: {kind: exp}
+      west: {a: 1, b: -0.5}
+      east: {a: 2, b: 0.25}

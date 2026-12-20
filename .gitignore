@@ -1,0 +1,30 @@
+# Build trees and compiler output
+build/
+build-*/
+exec/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+CTestTestfile.cmake
+*.o
+*.a
+*.so
+__pycache__/
+*.pyc
+
+# Separate repository (github.com/livro-mvf/tsom, v1.0.0): not tracked here
+tsom/
+
+# Claude Code local state
+.claude/
+
+# Outputs of earlier work and archives: kept on disk, not tracked
+Saida*/
+runs/
+logs/
+pulse_results/
+*.zip
+*.rar
+
+# Raw files of external solvers written by the fractional phases
+fractional/results/*/work/

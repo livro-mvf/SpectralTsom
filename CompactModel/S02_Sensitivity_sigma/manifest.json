@@ -1,0 +1,168 @@
+{
+  "case_id": "S02",
+  "latex_label": "provisional fig:sens_sigma",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "narrow: all_runs_completed": true,
+    "narrow: mass_conserved": true,
+    "narrow: retained_mass_matches_exact_discrete_solution": true,
+    "narrow: early_second_moment_matches_identity_F3": true,
+    "narrow: mesh_time_independence": true,
+    "narrow: positivity_sign_of_V_matches_criterion": true,
+    "resolved: all_runs_completed": true,
+    "resolved: mass_conserved": true,
+    "resolved: retained_mass_matches_exact_discrete_solution": true,
+    "resolved: early_second_moment_matches_identity_F3": true,
+    "resolved: mesh_time_independence": true,
+    "resolved: positivity_sign_of_V_matches_criterion": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "sigma_0.2",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 59.078153141,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "sigma_0.6",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 57.045896577,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "sigma_1",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 57.728125928,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "sigma_1.4",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 56.476569329,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "sigma_1.8",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 57.744954567,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "sigma_1.8_N1024",
+      "stop_reason": "completed",
+      "steps_done": 512000,
+      "dtau_solver": 9.765625e-08,
+      "wall_seconds": 43.846354091,
+      "ksp_iterations_total": 512000
+    },
+    {
+      "run_id": "resolved_sigma_0.2",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 58.917931333,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_sigma_0.6",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 59.106665898,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_sigma_1",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 59.031325369,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_sigma_1.4",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 58.271279792,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_sigma_1.8",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 58.480225542,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_sigma_1.8_N1024",
+      "stop_reason": "completed",
+      "steps_done": 512000,
+      "dtau_solver": 9.765625e-08,
+      "wall_seconds": 45.24856158,
+      "ksp_iterations_total": 512000
+    }
+  ],
+  "command": "python3 S02_Sensitivity_sigma/run.py --profile production",
+  "study": "sigma",
+  "base": {
+    "sigma": 0.6,
+    "phi": 0.5,
+    "theta": 0.5,
+    "dtau_micro": 0.01,
+    "beta": 1.0
+  },
+  "values": [
+    0.2,
+    0.6,
+    1.0,
+    1.4,
+    1.8
+  ],
+  "ic_variants": [
+    {
+      "name": "narrow",
+      "sigma0": 0.04
+    },
+    {
+      "name": "resolved",
+      "sigma0": 0.12
+    }
+  ],
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "dfa296d9b63877744ceeedb0900a5aeaa001e21d00467e14f13f4c24af120961",
+  "output_sha256": {
+    "data/sigma_independence_production.csv": "28a5a7edc5df92af1a8e390d3a8c2ba4fc4a82dc5f3afa376d5c19fcb7ef3644",
+    "data/sigma_profiles_production.csv": "b76ff755cc2ecd6b5961327a014efacc47f3b7ba845b4b4286aec7d19ac5802d",
+    "data/sigma_resolved_independence_production.csv": "590233f1df92aeb94fa5140721ef653508572085ff8d3cb0c280952231de4229",
+    "data/sigma_resolved_profiles_production.csv": "7dea8aface45f4d089c81f999bfcdbde62c435e0ca59d8a56eeb38442b0b323b",
+    "data/sigma_resolved_runs_production.csv": "c1c163cbb4a64c5e9e785a6d6d01fe4e4065dd65917b809a06045cfd6600daa6",
+    "data/sigma_resolved_timeseries_production.csv": "1eb76a0adb0a383263191d1f555601c677be2fb6bc45d3309c01d05560089fd9",
+    "data/sigma_runs_production.csv": "efbe9111668cd0fb9488b3fd2ca6ce22f6b8452136837ddb2bee28390e5d5a68",
+    "data/sigma_timeseries_production.csv": "747074dbf1ce0263a6912328a63ea1a2aa28eb48cd41ec01d94fb75b727cb584",
+    "figures/fig_sensitivity_sigma_production.pdf": "827ce19cf3d1267c473ec691951f8f7bcfe1592da5c1685fa664d2b8d8e962d6",
+    "figures/fig_sensitivity_sigma_production.png": "0096f5586d5b0a2e4c9ff2a42ce695acef70423db87a6041e1dd95f1e2ad52be",
+    "figures/fig_sensitivity_sigma_resolved_production.pdf": "1adbe35722a85120140293d6af7d23c3bb6ed584667dd7cb9fa6d96c7189830c",
+    "figures/fig_sensitivity_sigma_resolved_production.png": "8ab14a22efd309fe1fabeaf19eb85a44162576d49770e2e999af27303385f57a"
+  },
+  "generated_unix": 1791654589.2018664
+}

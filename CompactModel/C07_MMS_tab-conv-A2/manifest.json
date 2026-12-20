@@ -1,0 +1,48 @@
+{
+  "case_id": "C07",
+  "latex_label": "tab:conv_A2",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "observed_L2_orders_gt_1.9": true
+  },
+  "manuscript_claims_revised": {
+    "second-order convergence for Psi, U, V (p ~ 2 from N = 16)": true,
+    "printed L2 errors reproduced (rel. diff < 1%)": false
+  },
+  "runs": [],
+  "command": "python3 C07_MMS_tab-conv-A2/run.py --profile production",
+  "model": {
+    "theta": 1.0,
+    "alpha": 0.3,
+    "rho": 0.4,
+    "beta": 1.0,
+    "phi": 0.5714285714285715,
+    "sigma": 0.7,
+    "C_theta": 1.0,
+    "D_theta": 0.7,
+    "Lambda_theta": 2.3333333333333335,
+    "Lambda_c": 0.9999999999999999,
+    "Lambda_r": 1.3333333333333337,
+    "p": 0.7,
+    "q": 0.30000000000000004,
+    "dtau_micro": 0.3,
+    "h_micro_over_L": 0.7745966692414834
+  },
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "184fc75a0c4dc0f397c42ef03962aff0ba71d430dc76de2224a3993101cc566d",
+  "output_sha256": {
+    "data/convergence_revised_production.csv": "22813056214354ecef39d7e55492896c3c836e36e8efd3c264cbc02add3a07b4",
+    "data/reconciliation_production.csv": "843d9a64929c9a3ca5b2faf8f50b8552e0b5a849f6fa4b4f7bf318d11b02b84b",
+    "tables/tab_conv_A2_revised_production.csv": "a1c8f0f843b80234926abe1b9a8af5003045d62227fc1c7b6d57c1cf54512df7",
+    "tables/tab_conv_A2_revised_production.tex": "22fb5db8a80adfd302ee3840efc79b35a72b23e992307bbb477987325bf539e7"
+  },
+  "generated_unix": 1791654130.6157327
+}

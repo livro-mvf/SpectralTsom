@@ -1,0 +1,5 @@
+# Phase F4: prediction outside the window, from the fits recorded by Phase F (none is redone).
+phase_f_results: ../../results/phaseF   # relative to this file: resultado.csv and entrada.yaml of Phase F
+cases: [F1, F2]
+decades_after: [1, 2]                   # t = tf 10^d, tf = end of the window
+window_E_tolerance: 1.0e-9              # E recomputed from the recorded parameters vs recorded E (relative)

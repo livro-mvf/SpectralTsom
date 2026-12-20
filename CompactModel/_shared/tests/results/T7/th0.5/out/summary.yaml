@@ -1,0 +1,36 @@
+stop_reason: completed
+steps_requested: 10000
+steps_done: 10000
+tau_final: 10
+dtau_solver: 0.001
+N: 64
+h: 0.015625
+alpha: 0.29999999999999999
+rho: 0.40000000000000002
+theta: 0.5
+sigma: 0.69999999999999996
+phi: 0.57142857142857151
+C_theta: 0.82499999999999996
+D_theta: 0.75250000000000006
+Lambda_theta: 5
+Lambda_c: 2.1428571428571423
+Lambda_r: 2.8571428571428577
+dtau_micro: 0.11549999999999998
+p: 0.84999999999999998
+q: 0.65000000000000002
+mass0: 0.5
+max_abs_mass_drift: 3.2529534621517087e-14
+global_min_psi: 0.00060227189741380368
+global_min_u: 0.00060227189741380368
+global_min_v: -0.0015549256619949421
+max_energy_increase: 8.3266726846886741e-17
+positive_energy_steps: 2154
+max_v_identity_gap: 1.2800871473928055e-13
+centre_ratio_first_crossing_tau: -1
+ksp_reason: 4
+ksp_iterations_total: 10000
+solver: KSPPREONLY+PCLU (serial)
+compiler: "GNU 15.2.0"
+cxx_flags: " -O3 -DNDEBUG -O3"
+petsc_version: "3.24.4"
+wall_seconds: 0.087337869999999998

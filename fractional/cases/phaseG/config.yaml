@@ -1,0 +1,66 @@
+# Phase G: pilot with noise (finite number of particles only; no measurement error).
+seed: 20261217                     # std::mt19937_64; one sequence per task, derived from this seed
+threads: 0                         # 0: all hardware threads (the result does not depend on it)
+laplace_nodes: 32                  # Talbot contour, Eq. (12)
+bank_particles: 200000             # banks of the generator and of H0
+chunk_particles: 1000              # one random sequence per chunk of a bank
+time_points: 20                    # instants equally spaced in log t from t_start, L decades
+t_start: 0.1
+L: [2, 3, 4]
+n: [100, 1000, 10000]              # particles per set
+quantities: [X, m, Xm]             # X = mean of x^2, m = mobile fraction, both together
+calibration_sets: 1000             # from the H0 bank: critical value = quantile of T
+power_sets: 500                    # from the generator bank
+false_rejection_sets: 500          # other sets from the H0 bank
+quantile: 0.95
+bank_mean_correction: true         # each set: y = set mean - bank mean + exact mean (12) of the bank's model
+power_bootstrap: 200               # SD of the power: calibration T and power T resampled with replacement
+z_alpha: 1.6448536269514722        # Eq. (14): predicted power = Phi(sqrt(n d2) - z_alpha)
+
+bounds:                            # natural logarithms, as in Phase F
+  log_rate: [-14, 9]
+  log_D: [-5, 5]
+  log_k: [-14, 9]
+  gamma: [0.05, 1.0]
+
+fit:
+  lm_iterations: 100               # Levenberg-Marquardt, parameters in log (gamma without log)
+  lm_min_relative_gain: 1.0e-10
+  finite_difference_step: 1.0e-6
+  random_starts: 12                # theta0 (and d2, and the H1 start) from 12 starting points
+
+generators:                        # D = 1
+  a: {kind: fractional, gamma: 0.7, ka: 1.0, kb: 1.0, D: 1.0, H0: [rates1, rates2, rates3]}
+  b: {kind: rates, a: [1.0], b: [1.0], D: 1.0, H0: [fractional]}
+  c: {kind: rates, a: [0.5, 0.5], b: [1.0, 0.1], D: 1.0, H0: [rates1, fractional]}
+
+G0:                                # means of many particles against Eq. (12), X and m at the instants
+  particles: 200000
+  L: 4
+  z_max: 4.5                       # |mean - exact| < z_max standard errors at every instant
+  extra:
+    ml_kb2: {kind: fractional, gamma: 0.7, ka: 1.0, kb: 2.0, D: 1.0}
+  planted:                         # kb^(-1) in place of kb^(-1/gamma) in Eq. (13): must be detected
+    generator: ml_kb2
+
+G1:                                # one point, several seeds (permanent test of the bank-mean correction)
+  generator: c
+  H0: fractional
+  L: 2
+  n: 10000
+  quantity: Xm
+  seeds: [20261217, 1, 2, 3]
+  max_spread: 0.10                 # corrected: every power within 0.10 of the mean of the seeds;
+                                   # planted (uncorrected): at least one farther than 0.10
+
+criteria:
+  false_min: 0.01                  # false rejections in [1%, 9%] at every point
+  false_max: 0.09
+  false_mean_min: 0.04             # and mean over all points in [4%, 6%]
+  false_mean_max: 0.06
+  analytic_generator: a            # |power - predicted (14)| <= 0.12 for H0 = N = 1 with generator (a)
+  analytic_H0: rates1
+  analytic_tolerance: 0.12
+  nested_generator: b              # generator (b), H0 = fractional: power <= 12%
+  nested_H0: fractional
+  nested_max_power: 0.12

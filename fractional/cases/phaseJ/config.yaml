@@ -1,0 +1,61 @@
+# Phase J, part 1: TSOM lattice with one mobile and N retained states (J1 to J6).
+seed: 20261221                     # J4 particles (std::mt19937_64, one sequence per theta and chunk)
+threads: 0                         # 0: all hardware threads (the result does not depend on it)
+laplace_nodes: 32
+
+base:                              # base case
+  alpha: [0.12, 0.06, 0.03]
+  rho: [0.3, 0.03, 0.003]
+thetas: [0.0, 0.5, 1.0]
+
+J1:                                # mass and positivity, lattice in space
+  steps: 600
+  tolerance: 1.0e-12
+
+J2:                                # N = 1 against the TSOM rule of Phase F5; three equal states with alpha/3
+  alpha: 0.3
+  rho: 0.05
+  thetas: [0.0, 0.3, 1.0]
+  steps: 400
+  tolerance: 1.0e-13
+
+J3:                                # return to Fick, totals only
+  steps: 20000
+  stated: 0.0746268657             # 1/(1 + sum alpha/rho)
+  stated_tolerance: 1.0e-9
+  tolerance: 1.0e-9
+
+J4:                                # S(k) of item 2 against particles
+  particles: 400000
+  chunk: 10000
+  k: [1, 10, 100]
+  z_max: 4.5
+  planted_theta: 0.5               # s_i = 1 - rho_i must be detected
+  planted_k: 1
+
+J5:                                # equation with N rates: alpha_i = a_i Dt, rho_i = b_i Dt
+  a: [0.6, 0.3, 0.15]
+  b: [3.0, 0.3, 0.03]
+  t: 5.0
+  m_exact: 0.3014876547            # by Laplace (stated); the program inverts it again
+  X_over_D_exact: 4.6421543277
+  laplace_tolerance: 1.0e-9
+  Dt: [0.1, 0.05, 0.025, 0.0125, 0.00625]
+  order_min: 0.9
+  order_max: 1.1
+
+J6:                                # fractional limit: geometric ladder of x_i from 1/L to L
+  gamma: 0.5
+  ka: 1.0
+  kb: 1.0
+  t: 10.0
+  theta: 0.0
+  Dt: 0.005
+  m_exact: 0.18691682880
+  X_over_D_exact: 6.7828848198
+  laplace_tolerance: 1.0e-9
+  cases:
+    - {N: 80, L: 1.0e13, max_relative_error: 5.0e-4}
+    - {N: 10, L: 1.0e5, min_relative_error_m: 0.01}
+    - {N: 20, L: 1.0e7}
+    - {N: 40, L: 1.0e9}

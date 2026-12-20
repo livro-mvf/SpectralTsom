@@ -1,0 +1,16 @@
+item_id,latex_label,legacy_program,legacy_function_or_group,legacy_model,legacy_d12,legacy_bc,legacy_output,revised_folder,revised_solver,variant_plan,delta_tau_micro_revised,status
+V7-T2,tab:mms_P1,programs/MMS/MMSPsiV/MMSPsiV.cpp,runR1 R1a,"bgclib tsompsiv (Psi,V)",+q,noFluxBoundaries (paper/TSOMPsiV/common),Saida/R1_mms_convergence.csv,C01_MMS_tab-mms-P1,"_shared compact (Psi,M)+aux V",historical_legacy (reconciliation only) + revised,alpha*C/Lc = 0.04,model_mismatch
+V7-T3,tab:mms_P2,MMSPsiV.cpp,runR1 R1b,tsompsiv,+q,no-flux,R1_mms_convergence.csv,C02_MMS_tab-mms-P2,compact+aux V,historical_legacy + revised,0.04,model_mismatch
+V7-T4,tab:mms_P3,MMSPsiV.cpp,runR1 R1c,tsompsiv,+q,no-flux,R1_mms_convergence.csv,C03_MMS_tab-mms-P3,compact+aux V,historical_legacy + revised,0.15,model_mismatch
+V7-T5,tab:mass_conservation (sec 7),MMSPsiV.cpp,R2_fast_exchange / R2_slow_exchange,tsompsiv,+q,no-flux,R2_mass_conservation.csv,C04_Conservation_tab-mass-conservation-sec7,compact+aux V,historical_legacy (Lr=20 as coded) + revised (Lr=Lc rho/alpha),"alpha/Lc = 0.01 (fast), 0.4 (slow)",model_mismatch
+V7-X1/V8-X1,(text),MMSPsiV.cpp R5; NewPaperPsiV G3,R5_theta_half; G3,tsompsiv,+q,no-flux,R5_*.csv; GroupG_energy_summary.csv,C05_Stability_theta,compact+aux V; eigen-analysis,historical_legacy (expected divergence) + revised (expected stable),alpha*C_{1/2}/Lc,needs_mathematical_review
+V8-T2,tab:conv_A1,programs/newpaper/NewPaperPsiV.cpp,Group A A1,"own (Psi,V) block solver",+q,own no-flux,Saida/GroupA_MMS_convergence.csv,C06_MMS_tab-conv-A1,compact+aux V (q=0),historical_legacy + revised,0.75,reproducible
+V8-T3,tab:conv_A2,NewPaperPsiV.cpp,Group A A2,own,+q,own no-flux,GroupA_MMS_convergence.csv,C07_MMS_tab-conv-A2,compact+aux V,historical_legacy + revised,0.30,model_mismatch
+V8-T4,tab:mass_conservation (sec 8),NewPaperPsiV.cpp,Group A mass,own,+q,own no-flux,GroupA_mass_conservation.csv,C08_Conservation_tab-mass-conservation-sec8,compact+aux V,historical_legacy + revised,0.75 / 0.30,model_mismatch
+R8-T1,tab:groupE,NewPaperPsiV.cpp,Group E,own,+q,own no-flux,GroupE_variance.csv,C09_SecondMoment_tab-groupE,compact+aux V,historical_legacy + revised,alpha/2,model_mismatch
+R8-X1,(text Group B),NewPaperPsiV.cpp,Group B,own,+q,own no-flux,GroupB_*.csv,C10_Variance_text-groupB,compact+aux V,historical_legacy + revised,alpha/2,model_mismatch
+R8-T2,tab:groupC,NewPaperPsiV.cpp,Group C,own,+q,own no-flux,GroupC_center_ratio.csv,C11_Partition_tab-groupC,compact+aux V,historical_legacy + revised,alpha/2,model_mismatch
+R8-T3,tab:groupD,NewPaperPsiV.cpp,Group D,own,+q,own no-flux,GroupD_*.csv,C12_ExchangeTime_tab-groupD,compact+aux V,historical_legacy + revised,0.3/Lc,model_mismatch
+R8-T4,tab:groupF,NewPaperPsiV.cpp,Group F (alpha=.42 rho=.28 Lc=2),own,+q,own no-flux,GroupF_initial_partitions.csv,C13_Relaxation_tab-groupF,compact+aux V,historical_legacy + revised,0.21,missing_configuration
+R8-T5,tab:groupG,NewPaperPsiV.cpp,"Group G (G1,G2,G3)",own,+q,own no-flux,GroupG_*.csv,C14_Energy_tab-groupG,compact+aux V,historical_legacy + revised,alpha/2,model_mismatch
+R8-T6,tab:pulse,programs/newpaper/pulse_runner/pulse_runner.cpp,pulse_inputs/P*.yaml,"own (Psi,V)",+q,own no-flux,pulse_results/*,C15_Pulse_tab-pulse,compact+aux V,historical_legacy + revised,alpha/Lc,model_mismatch

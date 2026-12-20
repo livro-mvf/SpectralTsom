@@ -1,0 +1,28 @@
+run_id: xcheck
+model:
+  alpha: 0.3
+  rho: 0.4
+  theta: 0.0
+  lambda: 10.0
+mesh:
+  N: 128
+  length: 1.0
+time:
+  dtau_solver: 2.0e-05
+  steps: 2000
+initial_condition:
+  file: ic.csv
+boundary:
+  west:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+  east:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+output:
+  snapshot_times:
+  - 0.04
+  diag_stride: 2
+  dump_operator: false

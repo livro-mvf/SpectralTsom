@@ -1,0 +1,174 @@
+{
+  "case_id": "S01",
+  "latex_label": "provisional fig:sens_phi",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "narrow: all_runs_completed": true,
+    "narrow: mass_conserved": true,
+    "narrow: retained_mass_matches_exact_discrete_solution": true,
+    "narrow: early_second_moment_matches_identity_F3": true,
+    "narrow: mesh_time_independence": true,
+    "narrow: positivity_sign_of_V_matches_criterion": true,
+    "resolved: all_runs_completed": true,
+    "resolved: mass_conserved": true,
+    "resolved: retained_mass_matches_exact_discrete_solution": true,
+    "resolved: early_second_moment_matches_identity_F3": true,
+    "resolved: mesh_time_independence": true,
+    "resolved: positivity_sign_of_V_matches_criterion": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "phi_0.1",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 58.813714936,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "phi_0.25",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 57.488984588,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "phi_0.5",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 57.079853462,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "phi_0.75",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 57.480290451,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "phi_0.9",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 57.120851711,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "phi_0.1_N1024",
+      "stop_reason": "completed",
+      "steps_done": 512000,
+      "dtau_solver": 9.765625e-08,
+      "wall_seconds": 43.127150533,
+      "ksp_iterations_total": 512000
+    },
+    {
+      "run_id": "resolved_phi_0.1",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 59.378696526,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_phi_0.25",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 58.859852629,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_phi_0.5",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 58.28383731,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_phi_0.75",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 58.528147103,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_phi_0.9",
+      "stop_reason": "completed",
+      "steps_done": 1280000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 58.347782506,
+      "ksp_iterations_total": 1280000
+    },
+    {
+      "run_id": "resolved_phi_0.1_N1024",
+      "stop_reason": "completed",
+      "steps_done": 512000,
+      "dtau_solver": 9.765625e-08,
+      "wall_seconds": 45.222395267,
+      "ksp_iterations_total": 512000
+    }
+  ],
+  "command": "python3 S01_Sensitivity_phi/run.py --profile production",
+  "study": "phi",
+  "base": {
+    "sigma": 0.6,
+    "phi": 0.5,
+    "theta": 0.5,
+    "dtau_micro": 0.01,
+    "beta": 1.0
+  },
+  "values": [
+    0.1,
+    0.25,
+    0.5,
+    0.75,
+    0.9
+  ],
+  "ic_variants": [
+    {
+      "name": "narrow",
+      "sigma0": 0.04
+    },
+    {
+      "name": "resolved",
+      "sigma0": 0.12
+    }
+  ],
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "81d9d17fb6f61c6c2ff7121353ef22f2a3ce0ad5c62a67cb58f67e993fdb0c26",
+  "output_sha256": {
+    "data/phi_independence_production.csv": "ba01aa197774ac809de169f119d9e851adf05879c1077ef537be45c02fdf6714",
+    "data/phi_independence_smoke.csv": "66bd536bda8a4a43927194caeafd016e1009cd566cbf153527d898f8ab66de54",
+    "data/phi_profiles_production.csv": "da46d831931131aee769fa3c865f026ad80b433c97093c11c82fe1d86acb0c66",
+    "data/phi_profiles_smoke.csv": "715bdae3aff43236732bd3cd6b38d3fb3c3b9b7169d34bf834cc6122a25b2f6b",
+    "data/phi_resolved_independence_production.csv": "608445946c2808f3ac17fa2499be38618329c79dc3b709b618cafd5d280ca159",
+    "data/phi_resolved_profiles_production.csv": "6b5c2e9bb18f23521a5e300ae0f627db056e720f9ba8368d999aa07ffd5fd2de",
+    "data/phi_resolved_runs_production.csv": "e4c0f093e9cedc06efe73f8420fa3b0f7f46200f98025afe5fca0cc8dda023d8",
+    "data/phi_resolved_timeseries_production.csv": "0b5f2bf8e984faa0a110e17740ddbdc4be627f9e4d13cb2aaadcbf64c9e7ea5d",
+    "data/phi_runs_production.csv": "7028239768079180bb6bf194dfd7956317f0c689acced9b68753b739c7eab8a6",
+    "data/phi_runs_smoke.csv": "09688e64f6c8c95f590210c1652d2a3816b6946056ab3a54c785616d9a8a6f67",
+    "data/phi_timeseries_production.csv": "e58046ef4e36dd18e9cde44ca7232ae1bdf8c6551a1ae48c0c808d3c70874e08",
+    "data/phi_timeseries_smoke.csv": "b7c1c6363a198cdc985c2af624e6e2ff48ae685772867dec663e7323cd28402d",
+    "figures/fig_sensitivity_phi_production.pdf": "1ee132c12c5fb07b2bc705eb15a9e6df05e37cf77a387568d18a2168a3cb83d1",
+    "figures/fig_sensitivity_phi_production.png": "d35f466d8e5d2a2a01458d487e744c88179b70c9700160c662516ebdc595f892",
+    "figures/fig_sensitivity_phi_resolved_production.pdf": "21d73691389456f05f7070ab927932acb30bbe080b5929accf1c1df0f748c57a",
+    "figures/fig_sensitivity_phi_resolved_production.png": "0758a713b4dcec789784fe111b3a4b420d1dd9a9716b98179de3206657cd3305",
+    "figures/fig_sensitivity_phi_smoke.pdf": "5f9c62d0bb3994008b532a2dd7a95fcb0b3fd8d27a5577634a1bd964629c2cb2",
+    "figures/fig_sensitivity_phi_smoke.png": "bf2e37f4cc1bdffe49e82c89e078bd9c334c4870c944ed01adc12ddae8fb5ee7"
+  },
+  "generated_unix": 1791654588.6540475
+}

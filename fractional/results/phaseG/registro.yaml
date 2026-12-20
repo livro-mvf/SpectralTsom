@@ -1,0 +1,402 @@
+program: frac_phase_g
+commit: "0e226607a0dc74251fcea21fe63f3bccc4df95a8"
+compiler: "g++ 15.2.0"
+compiler_flags: " -O3 -DNDEBUG -O3"
+seed: 20261217
+threads: "24"
+bank_mean_correction: "true"
+particle_periods_drawn: "1688799513"
+wall_time_s: 568.63844121600005
+status: passed
+checks:
+  - {name: "G0 a: fractional ka=1;kb=1;gamma=0.69999999999999996;D=1: max |z| of X", measured: 1.4721795746561681, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "G0 a: fractional ka=1;kb=1;gamma=0.69999999999999996;D=1: max |z| of m", measured: 1.9551273131699545, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "G0 b: N=1 a1=1;b1=1;D=1: max |z| of X", measured: 2.2956991692336226, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "G0 b: N=1 a1=1;b1=1;D=1: max |z| of m", measured: 2.4865398089696478, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "G0 c: N=2 a1=0.5;b1=1;a2=0.5;b2=0.10000000000000002;D=1: max |z| of X", measured: 1.0634805973253352, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "G0 c: N=2 a1=0.5;b1=1;a2=0.5;b2=0.10000000000000002;D=1: max |z| of m", measured: 1.8911180567476338, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "G0 ml_kb2: fractional ka=1;kb=2;gamma=0.69999999999999996;D=1: max |z| of X", measured: 2.3788280551703691, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "G0 ml_kb2: fractional ka=1;kb=2;gamma=0.69999999999999996;D=1: max |z| of m", measured: 2.5112750741067513, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "G0 ml_kb2: fractional ka=1;kb=2;gamma=0.69999999999999996;D=1 [planted kb^(-1)]: planted error detected, max |z| over X and m", measured: 47.462308044936293, expected: 4.5, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=100: false rejections >= min", measured: 0.062, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=100: false rejections <= max", measured: 0.062, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=100: |power - predicted (14)|", measured: 0.01984427868023525, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=1000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=1000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=1000: |power - predicted (14)|", measured: 0.033688976059776443, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=10000: false rejections >= min", measured: 0.037999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=10000: false rejections <= max", measured: 0.037999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 X n=10000: |power - predicted (14)|", measured: 0.0038055794867575266, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=100: false rejections >= min", measured: 0.066000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=100: false rejections <= max", measured: 0.066000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=100: |power - predicted (14)|", measured: 0.048679514276224856, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=1000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=1000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=1000: |power - predicted (14)|", measured: 1.3010329775409168e-05, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=10000: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=10000: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 m n=10000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=100: false rejections >= min", measured: 0.050000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=100: false rejections <= max", measured: 0.050000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=100: |power - predicted (14)|", measured: 0.050353935631026747, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=1000: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=1000: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=1000: |power - predicted (14)|", measured: 1.2537241637411434e-05, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=10000: false rejections >= min", measured: 0.042000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=10000: false rejections <= max", measured: 0.042000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=1 X+m n=10000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=2 H0=N=2 X n=100: false rejections >= min", measured: 0.029999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 X n=100: false rejections <= max", measured: 0.029999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=2 X n=1000: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 X n=1000: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=2 X n=10000: false rejections >= min", measured: 0.029999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 X n=10000: false rejections <= max", measured: 0.029999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=2 m n=100: false rejections >= min", measured: 0.068000000000000005, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 m n=100: false rejections <= max", measured: 0.068000000000000005, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=2 m n=1000: false rejections >= min", measured: 0.042000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 m n=1000: false rejections <= max", measured: 0.042000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=2 m n=10000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 m n=10000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=2 X+m n=100: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 X+m n=100: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=2 X+m n=1000: false rejections >= min", measured: 0.062, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 X+m n=1000: false rejections <= max", measured: 0.062, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=2 X+m n=10000: false rejections >= min", measured: 0.024, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=2 X+m n=10000: false rejections <= max", measured: 0.024, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 X n=100: false rejections >= min", measured: 0.059999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 X n=100: false rejections <= max", measured: 0.059999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 X n=1000: false rejections >= min", measured: 0.050000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 X n=1000: false rejections <= max", measured: 0.050000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 X n=10000: false rejections >= min", measured: 0.070000000000000007, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 X n=10000: false rejections <= max", measured: 0.070000000000000007, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 m n=100: false rejections >= min", measured: 0.037999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 m n=100: false rejections <= max", measured: 0.037999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 m n=1000: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 m n=1000: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 m n=10000: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 m n=10000: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 X+m n=100: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 X+m n=100: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 X+m n=1000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 X+m n=1000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=2 H0=N=3 X+m n=10000: false rejections >= min", measured: 0.068000000000000005, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=2 H0=N=3 X+m n=10000: false rejections <= max", measured: 0.068000000000000005, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=100: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=100: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=100: |power - predicted (14)|", measured: 0.093307960715996063, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=1000: false rejections >= min", measured: 0.048000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=1000: false rejections <= max", measured: 0.048000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=1000: |power - predicted (14)|", measured: 0.0017982170881358783, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=10000: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=10000: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 X n=10000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=100: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=100: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=100: |power - predicted (14)|", measured: 0.0002112014255114536, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=1000: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=1000: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=1000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=10000: false rejections >= min", measured: 0.064000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=10000: false rejections <= max", measured: 0.064000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 m n=10000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=100: false rejections >= min", measured: 0.050000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=100: false rejections <= max", measured: 0.050000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=100: |power - predicted (14)|", measured: 0.0026970273962325653, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=1000: false rejections >= min", measured: 0.050000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=1000: false rejections <= max", measured: 0.050000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=1000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=10000: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=10000: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=1 X+m n=10000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=3 H0=N=2 X n=100: false rejections >= min", measured: 0.059999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 X n=100: false rejections <= max", measured: 0.059999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=2 X n=1000: false rejections >= min", measured: 0.071999999999999995, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 X n=1000: false rejections <= max", measured: 0.071999999999999995, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=2 X n=10000: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 X n=10000: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=2 m n=100: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 m n=100: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=2 m n=1000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 m n=1000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=2 m n=10000: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 m n=10000: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=2 X+m n=100: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 X+m n=100: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=2 X+m n=1000: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 X+m n=1000: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=2 X+m n=10000: false rejections >= min", measured: 0.056000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=2 X+m n=10000: false rejections <= max", measured: 0.056000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 X n=100: false rejections >= min", measured: 0.070000000000000007, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 X n=100: false rejections <= max", measured: 0.070000000000000007, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 X n=1000: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 X n=1000: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 X n=10000: false rejections >= min", measured: 0.029999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 X n=10000: false rejections <= max", measured: 0.029999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 m n=100: false rejections >= min", measured: 0.034000000000000002, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 m n=100: false rejections <= max", measured: 0.034000000000000002, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 m n=1000: false rejections >= min", measured: 0.071999999999999995, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 m n=1000: false rejections <= max", measured: 0.071999999999999995, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 m n=10000: false rejections >= min", measured: 0.062, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 m n=10000: false rejections <= max", measured: 0.062, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 X+m n=100: false rejections >= min", measured: 0.066000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 X+m n=100: false rejections <= max", measured: 0.066000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 X+m n=1000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 X+m n=1000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=3 H0=N=3 X+m n=10000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=3 H0=N=3 X+m n=10000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=100: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=100: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=100: |power - predicted (14)|", measured: 0.087989105686366531, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=1000: false rejections >= min", measured: 0.048000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=1000: false rejections <= max", measured: 0.048000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=1000: |power - predicted (14)|", measured: 3.3306690738754696e-16, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=10000: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=10000: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 X n=10000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=100: false rejections >= min", measured: 0.059999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=100: false rejections <= max", measured: 0.059999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=100: |power - predicted (14)|", measured: 1.0499052405243958e-08, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=1000: false rejections >= min", measured: 0.064000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=1000: false rejections <= max", measured: 0.064000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=1000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=10000: false rejections >= min", measured: 0.062, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=10000: false rejections <= max", measured: 0.062, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 m n=10000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=100: false rejections >= min", measured: 0.056000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=100: false rejections <= max", measured: 0.056000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=100: |power - predicted (14)|", measured: 3.7141090203363092e-10, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=1000: false rejections >= min", measured: 0.064000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=1000: false rejections <= max", measured: 0.064000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=1000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=10000: false rejections >= min", measured: 0.032000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=10000: false rejections <= max", measured: 0.032000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=1 X+m n=10000: |power - predicted (14)|", measured: 0, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen a L=4 H0=N=2 X n=100: false rejections >= min", measured: 0.050000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 X n=100: false rejections <= max", measured: 0.050000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=2 X n=1000: false rejections >= min", measured: 0.068000000000000005, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 X n=1000: false rejections <= max", measured: 0.068000000000000005, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=2 X n=10000: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 X n=10000: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=2 m n=100: false rejections >= min", measured: 0.070000000000000007, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 m n=100: false rejections <= max", measured: 0.070000000000000007, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=2 m n=1000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 m n=1000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=2 m n=10000: false rejections >= min", measured: 0.075999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 m n=10000: false rejections <= max", measured: 0.075999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=2 X+m n=100: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 X+m n=100: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=2 X+m n=1000: false rejections >= min", measured: 0.066000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 X+m n=1000: false rejections <= max", measured: 0.066000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=2 X+m n=10000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=2 X+m n=10000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 X n=100: false rejections >= min", measured: 0.037999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 X n=100: false rejections <= max", measured: 0.037999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 X n=1000: false rejections >= min", measured: 0.048000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 X n=1000: false rejections <= max", measured: 0.048000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 X n=10000: false rejections >= min", measured: 0.032000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 X n=10000: false rejections <= max", measured: 0.032000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 m n=100: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 m n=100: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 m n=1000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 m n=1000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 m n=10000: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 m n=10000: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 X+m n=100: false rejections >= min", measured: 0.082000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 X+m n=100: false rejections <= max", measured: 0.082000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 X+m n=1000: false rejections >= min", measured: 0.058000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 X+m n=1000: false rejections <= max", measured: 0.058000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen a L=4 H0=N=3 X+m n=10000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen a L=4 H0=N=3 X+m n=10000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=100: false rejections >= min", measured: 0.056000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=100: false rejections <= max", measured: 0.056000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=100: power (H0 contains the generator)", measured: 0.064000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=1000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=1000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=1000: power (H0 contains the generator)", measured: 0.056000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=10000: false rejections >= min", measured: 0.070000000000000007, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=10000: false rejections <= max", measured: 0.070000000000000007, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional X n=10000: power (H0 contains the generator)", measured: 0.056000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=100: false rejections >= min", measured: 0.042000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=100: false rejections <= max", measured: 0.042000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=100: power (H0 contains the generator)", measured: 0.037999999999999999, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=1000: false rejections >= min", measured: 0.037999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=1000: false rejections <= max", measured: 0.037999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=1000: power (H0 contains the generator)", measured: 0.056000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=10000: false rejections >= min", measured: 0.073999999999999996, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=10000: false rejections <= max", measured: 0.073999999999999996, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional m n=10000: power (H0 contains the generator)", measured: 0.045999999999999999, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=100: false rejections >= min", measured: 0.062, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=100: false rejections <= max", measured: 0.062, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=100: power (H0 contains the generator)", measured: 0.034000000000000002, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=1000: false rejections >= min", measured: 0.037999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=1000: false rejections <= max", measured: 0.037999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=1000: power (H0 contains the generator)", measured: 0.032000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=10000: false rejections >= min", measured: 0.058000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=10000: false rejections <= max", measured: 0.058000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=2 H0=fractional X+m n=10000: power (H0 contains the generator)", measured: 0.040000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=100: false rejections >= min", measured: 0.056000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=100: false rejections <= max", measured: 0.056000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=100: power (H0 contains the generator)", measured: 0.070000000000000007, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=1000: false rejections >= min", measured: 0.068000000000000005, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=1000: false rejections <= max", measured: 0.068000000000000005, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=1000: power (H0 contains the generator)", measured: 0.058000000000000003, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=10000: false rejections >= min", measured: 0.034000000000000002, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=10000: false rejections <= max", measured: 0.034000000000000002, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional X n=10000: power (H0 contains the generator)", measured: 0.048000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=100: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=100: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=100: power (H0 contains the generator)", measured: 0.064000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=1000: false rejections >= min", measured: 0.059999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=1000: false rejections <= max", measured: 0.059999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=1000: power (H0 contains the generator)", measured: 0.056000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=10000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=10000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional m n=10000: power (H0 contains the generator)", measured: 0.051999999999999998, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=100: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=100: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=100: power (H0 contains the generator)", measured: 0.048000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=1000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=1000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=1000: power (H0 contains the generator)", measured: 0.048000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=10000: false rejections >= min", measured: 0.059999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=10000: false rejections <= max", measured: 0.059999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=3 H0=fractional X+m n=10000: power (H0 contains the generator)", measured: 0.043999999999999997, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=100: false rejections >= min", measured: 0.050000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=100: false rejections <= max", measured: 0.050000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=100: power (H0 contains the generator)", measured: 0.051999999999999998, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=1000: false rejections >= min", measured: 0.062, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=1000: false rejections <= max", measured: 0.062, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=1000: power (H0 contains the generator)", measured: 0.050000000000000003, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=10000: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=10000: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional X n=10000: power (H0 contains the generator)", measured: 0.034000000000000002, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=100: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=100: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=100: power (H0 contains the generator)", measured: 0.053999999999999999, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=1000: false rejections >= min", measured: 0.066000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=1000: false rejections <= max", measured: 0.066000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=1000: power (H0 contains the generator)", measured: 0.050000000000000003, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=10000: false rejections >= min", measured: 0.032000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=10000: false rejections <= max", measured: 0.032000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional m n=10000: power (H0 contains the generator)", measured: 0.043999999999999997, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=100: false rejections >= min", measured: 0.064000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=100: false rejections <= max", measured: 0.064000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=100: power (H0 contains the generator)", measured: 0.064000000000000001, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=1000: false rejections >= min", measured: 0.048000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=1000: false rejections <= max", measured: 0.048000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=1000: power (H0 contains the generator)", measured: 0.021999999999999999, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=10000: false rejections >= min", measured: 0.058000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=10000: false rejections <= max", measured: 0.058000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen b L=4 H0=fractional X+m n=10000: power (H0 contains the generator)", measured: 0.066000000000000003, expected: 0, tolerance: 0.120000000001, passed: true}
+  - {name: "gen c L=2 H0=N=1 X n=100: false rejections >= min", measured: 0.056000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 X n=100: false rejections <= max", measured: 0.056000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=N=1 X n=1000: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 X n=1000: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=N=1 X n=10000: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 X n=10000: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=N=1 m n=100: false rejections >= min", measured: 0.064000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 m n=100: false rejections <= max", measured: 0.064000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=N=1 m n=1000: false rejections >= min", measured: 0.056000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 m n=1000: false rejections <= max", measured: 0.056000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=N=1 m n=10000: false rejections >= min", measured: 0.035999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 m n=10000: false rejections <= max", measured: 0.035999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=N=1 X+m n=100: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 X+m n=100: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=N=1 X+m n=1000: false rejections >= min", measured: 0.032000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 X+m n=1000: false rejections <= max", measured: 0.032000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=N=1 X+m n=10000: false rejections >= min", measured: 0.025999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=N=1 X+m n=10000: false rejections <= max", measured: 0.025999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional X n=100: false rejections >= min", measured: 0.037999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional X n=100: false rejections <= max", measured: 0.037999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional X n=1000: false rejections >= min", measured: 0.058000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional X n=1000: false rejections <= max", measured: 0.058000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional X n=10000: false rejections >= min", measured: 0.064000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional X n=10000: false rejections <= max", measured: 0.064000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional m n=100: false rejections >= min", measured: 0.035999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional m n=100: false rejections <= max", measured: 0.035999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional m n=1000: false rejections >= min", measured: 0.084000000000000005, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional m n=1000: false rejections <= max", measured: 0.084000000000000005, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional m n=10000: false rejections >= min", measured: 0.035999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional m n=10000: false rejections <= max", measured: 0.035999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional X+m n=100: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional X+m n=100: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional X+m n=1000: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional X+m n=1000: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=2 H0=fractional X+m n=10000: false rejections >= min", measured: 0.032000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=2 H0=fractional X+m n=10000: false rejections <= max", measured: 0.032000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 X n=100: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 X n=100: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 X n=1000: false rejections >= min", measured: 0.058000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 X n=1000: false rejections <= max", measured: 0.058000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 X n=10000: false rejections >= min", measured: 0.058000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 X n=10000: false rejections <= max", measured: 0.058000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 m n=100: false rejections >= min", measured: 0.071999999999999995, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 m n=100: false rejections <= max", measured: 0.071999999999999995, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 m n=1000: false rejections >= min", measured: 0.064000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 m n=1000: false rejections <= max", measured: 0.064000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 m n=10000: false rejections >= min", measured: 0.048000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 m n=10000: false rejections <= max", measured: 0.048000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 X+m n=100: false rejections >= min", measured: 0.084000000000000005, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 X+m n=100: false rejections <= max", measured: 0.084000000000000005, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 X+m n=1000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 X+m n=1000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=N=1 X+m n=10000: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=N=1 X+m n=10000: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional X n=100: false rejections >= min", measured: 0.062, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional X n=100: false rejections <= max", measured: 0.062, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional X n=1000: false rejections >= min", measured: 0.028000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional X n=1000: false rejections <= max", measured: 0.028000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional X n=10000: false rejections >= min", measured: 0.035999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional X n=10000: false rejections <= max", measured: 0.035999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional m n=100: false rejections >= min", measured: 0.045999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional m n=100: false rejections <= max", measured: 0.045999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional m n=1000: false rejections >= min", measured: 0.056000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional m n=1000: false rejections <= max", measured: 0.056000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional m n=10000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional m n=10000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional X+m n=100: false rejections >= min", measured: 0.043999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional X+m n=100: false rejections <= max", measured: 0.043999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional X+m n=1000: false rejections >= min", measured: 0.058000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional X+m n=1000: false rejections <= max", measured: 0.058000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=3 H0=fractional X+m n=10000: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=3 H0=fractional X+m n=10000: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 X n=100: false rejections >= min", measured: 0.050000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 X n=100: false rejections <= max", measured: 0.050000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 X n=1000: false rejections >= min", measured: 0.034000000000000002, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 X n=1000: false rejections <= max", measured: 0.034000000000000002, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 X n=10000: false rejections >= min", measured: 0.062, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 X n=10000: false rejections <= max", measured: 0.062, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 m n=100: false rejections >= min", measured: 0.025999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 m n=100: false rejections <= max", measured: 0.025999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 m n=1000: false rejections >= min", measured: 0.037999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 m n=1000: false rejections <= max", measured: 0.037999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 m n=10000: false rejections >= min", measured: 0.034000000000000002, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 m n=10000: false rejections <= max", measured: 0.034000000000000002, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 X+m n=100: false rejections >= min", measured: 0.035999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 X+m n=100: false rejections <= max", measured: 0.035999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 X+m n=1000: false rejections >= min", measured: 0.048000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 X+m n=1000: false rejections <= max", measured: 0.048000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=N=1 X+m n=10000: false rejections >= min", measured: 0.042000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=N=1 X+m n=10000: false rejections <= max", measured: 0.042000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional X n=100: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional X n=100: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional X n=1000: false rejections >= min", measured: 0.050000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional X n=1000: false rejections <= max", measured: 0.050000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional X n=10000: false rejections >= min", measured: 0.035999999999999997, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional X n=10000: false rejections <= max", measured: 0.035999999999999997, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional m n=100: false rejections >= min", measured: 0.040000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional m n=100: false rejections <= max", measured: 0.040000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional m n=1000: false rejections >= min", measured: 0.037999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional m n=1000: false rejections <= max", measured: 0.037999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional m n=10000: false rejections >= min", measured: 0.058000000000000003, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional m n=10000: false rejections <= max", measured: 0.058000000000000003, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional X+m n=100: false rejections >= min", measured: 0.064000000000000001, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional X+m n=100: false rejections <= max", measured: 0.064000000000000001, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional X+m n=1000: false rejections >= min", measured: 0.053999999999999999, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional X+m n=1000: false rejections <= max", measured: 0.053999999999999999, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "gen c L=4 H0=fractional X+m n=10000: false rejections >= min", measured: 0.051999999999999998, expected: 0.01, tolerance: 0, passed: true}
+  - {name: "gen c L=4 H0=fractional X+m n=10000: false rejections <= max", measured: 0.051999999999999998, expected: 0, tolerance: 0.090000000001000002, passed: true}
+  - {name: "G1 gen c L=2 H0=fractional X+m n=10000: max |power - mean of seeds|, corrected", measured: 0.02200000000000002, expected: 0, tolerance: 0.10000000000100001, passed: true}
+  - {name: "G1 gen c L=2 H0=fractional X+m n=10000: planted (no correction) max |power - mean of seeds| > 0.1", measured: 0.17999999999999999, expected: 0.10000000000100001, tolerance: 0, passed: true}
+  - {name: "mean false rejection rate >= min", measured: 0.050530864197530834, expected: 0.040000000000000001, tolerance: 0, passed: true}
+  - {name: "mean false rejection rate <= max", measured: 0.050530864197530834, expected: 0, tolerance: 0.060000000000999996, passed: true}

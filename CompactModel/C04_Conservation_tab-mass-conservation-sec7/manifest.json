@@ -1,0 +1,116 @@
+{
+  "case_id": "C04",
+  "latex_label": "tab:mass_conservation (Text/07)",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "mass_drift_within_steps_x_eps": true
+  },
+  "manuscript_claims_revised": {
+    "per-step drift at most 0.3 eps_mach": true,
+    "max drift grows with N (more steps)": false
+  },
+  "runs": [
+    {
+      "run_id": "fast_N32",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.102188912,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "fast_N64",
+      "stop_reason": "completed",
+      "steps_done": 40000,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.509313581,
+      "ksp_iterations_total": 40000
+    },
+    {
+      "run_id": "fast_N128",
+      "stop_reason": "completed",
+      "steps_done": 160000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 2.319839753,
+      "ksp_iterations_total": 160000
+    },
+    {
+      "run_id": "fast_N256",
+      "stop_reason": "completed",
+      "steps_done": 640000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 16.250098229,
+      "ksp_iterations_total": 640000
+    },
+    {
+      "run_id": "fast_N512",
+      "stop_reason": "completed",
+      "steps_done": 2560000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 112.991554299,
+      "ksp_iterations_total": 2560000
+    },
+    {
+      "run_id": "slow_N32",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.07630218,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "slow_N64",
+      "stop_reason": "completed",
+      "steps_done": 40000,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.381314198,
+      "ksp_iterations_total": 40000
+    },
+    {
+      "run_id": "slow_N128",
+      "stop_reason": "completed",
+      "steps_done": 160000,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 2.362969335,
+      "ksp_iterations_total": 160000
+    },
+    {
+      "run_id": "slow_N256",
+      "stop_reason": "completed",
+      "steps_done": 640000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 16.000265057,
+      "ksp_iterations_total": 640000
+    },
+    {
+      "run_id": "slow_N512",
+      "stop_reason": "completed",
+      "steps_done": 2560000,
+      "dtau_solver": 3.90625e-07,
+      "wall_seconds": 138.090234802,
+      "ksp_iterations_total": 2560000
+    }
+  ],
+  "command": "python3 C04_Conservation_tab-mass-conservation-sec7/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "9f1500724d41026f67a6a293ecc077263e7c5f94e3662e7803efc6cba117a49b",
+  "output_sha256": {
+    "data/mass_conservation_revised_production.csv": "fe85ce822610db8a7b3a9cfce26f6e585f7c684e499637739e269b9a962f2580",
+    "data/mass_conservation_revised_smoke.csv": "6e7298c8600a84e0dbd60b720189fc3b5f33b818416469073a01326ad0e55a0f",
+    "data/reconciliation_production.csv": "6f5038c578e795d69608b324e7682730d2db5dea4fdbdf0e3d0d7e09d9f75db7",
+    "data/reconciliation_smoke.csv": "57becb3f6199197c108f7d512c02bf08693082b7d72378cfa1bfeb8274789e5f",
+    "tables/tab_mass_conservation_sec7_revised_production.csv": "e8cdda0c1f37b7d929eaa5fa72162fb2aae1bdc11c3c27241faa2c70a321a488",
+    "tables/tab_mass_conservation_sec7_revised_production.tex": "4bc3fe47971d087d9f1fd7a59dcf77a7dbaf29603b54b8a2fb9f2c8da69a2ba6",
+    "tables/tab_mass_conservation_sec7_revised_smoke.csv": "70790349fb9fba3f706ed3233f11cbac6eedfe3c4271266b7e43b3b8a955cd75",
+    "tables/tab_mass_conservation_sec7_revised_smoke.tex": "e8475366caa7e0e82f4f0038d490988fdf9774d51020d36138eabf28b4243cc4"
+  },
+  "generated_unix": 1791654125.6814027
+}

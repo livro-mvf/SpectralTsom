@@ -1,0 +1,11 @@
+# V06 — fast exchange: dtau_micro -> small (Lambda = sigma C / dtau_micro up to ~5e5). sigma = 0.6, phi = 0.5, theta = 0.5.
+# IC Psi0 = 1 + 0.1 cos(pi xi) at local equilibrium (V0 = (1 - phi) Psi0, so M0 = phi Psi0). Prediction: Psi -> Fick(phi)
+# with deviation O(1/Lambda) = O(dtau_micro) (D != phi: local equilibrium is not invariant). The reference is the discrete
+# heat equation with D = phi (same scheme), so there is no discretisation floor. Stiffness: no oscillation, bounded cond.
+case_id: V06
+latex_label: "ESM: fast-exchange limit"
+dtau_micro: [1.0e-2, 1.0e-3, 1.0e-4, 1.0e-5, 1.0e-6]
+model: {sigma: 0.6, phi: 0.5, theta: 0.5, beta: 1.0}
+run: {N: 64, dtau_solver: 1.0e-4, tau_final: 0.1, snapshots: 10, amplitude: 0.1}
+profiles: {smoke: {}, production: {}}
+acceptance: {slope_min: 0.9, slope_max: 1.1}

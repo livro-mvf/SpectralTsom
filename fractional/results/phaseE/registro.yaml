@@ -1,0 +1,84 @@
+program: frac_phase_e
+commit: "94048d78b2fd5e0682424795a416f1b75df4ef38"
+compiler: "g++ 15.2.0"
+compiler_flags: " -O3 -DNDEBUG -O3"
+seed: none
+wall_time_s: 0.11916916299999999
+status: passed
+checks:
+  - {name: "E1 max|u_multirate - u_fractional|", measured: 7.5495165674510645e-15, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "E1 max|v_multirate - v_fractional|", measured: 3.7747582837255322e-15, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "E1 multirate mass drift", measured: 9.1038288019262836e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E1 multirate min u", measured: 0.00064639752377899505, expected: 0, tolerance: 0, passed: true}
+  - {name: "E1 multirate min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E1 fractional mass drift", measured: 8.3932860661661834e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E1 fractional min u", measured: 0.00064639752377899505, expected: 0, tolerance: 0, passed: true}
+  - {name: "E1 fractional min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E2 max|u_3 - u_1|", measured: 1.2212453270876722e-15, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "E2 max|v_3 - v_1|", measured: 7.7715611723760958e-16, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "E2 three rates mass drift", measured: 1.1501910535116622e-13, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E2 three rates min u", measured: 0.00064639752377899505, expected: 0, tolerance: 0, passed: true}
+  - {name: "E2 three rates min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E2 one rate mass drift", measured: 1.1501910535116622e-13, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E2 one rate min u", measured: 0.00064639752377899505, expected: 0, tolerance: 0, passed: true}
+  - {name: "E2 one rate min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3a t=1 |expm - Talbot(11)|", measured: 5.1736392947532295e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "E3a t=1 order", measured: 0.99945707022024344, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E3a t=1 mass drift", measured: 3.3750779948604759e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E3a t=1 min u", measured: 0.47760944997788918, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3a t=1 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3a t=10 |expm - Talbot(11)|", measured: 2.9087843245179101e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "E3a t=10 order", measured: 1.0014629593027848, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E3a t=10 mass drift", measured: 1.4988010832439613e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E3a t=10 min u", measured: 0.16171725223441086, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3a t=10 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3b t=1 |expm - Talbot(11)|", measured: 5.5455640080026569e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "E3b t=1 order", measured: 0.99943310195624224, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E3b t=1 mass drift", measured: 7.6161299489285739e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E3b t=1 min u", measured: 0.44330697772983829, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3b t=1 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3b t=10 |expm - Talbot(11)|", measured: 3.0198066269804258e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "E3b t=10 order", measured: 1.0048502324959898, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E3b t=10 mass drift", measured: 2.19824158875781e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E3b t=10 min u", measured: 0.12237406414781128, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3b t=10 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E3b planted b swapped: failed order criteria (detected if >= 1)", measured: 2, expected: 1, tolerance: 0, passed: true}
+  - {name: "E3b planted second rate omitted: failed order criteria (detected if >= 1)", measured: 2, expected: 1, tolerance: 0, passed: true}
+  - {name: "E4 r=2 max relative error", measured: 0.0062043919002347904, expected: 0, tolerance: 0.01, passed: true}
+  - {name: "E4 r=4 max relative error", measured: 0.0070518014548113491, expected: 0, tolerance: 0.01, passed: true}
+  - {name: "E5 nu=0.7 capacity vs closed form (relative)", measured: 7.6782210969219183e-16, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=0.7 retention vs quadrature (max relative)", measured: 0.00053594641737016928, expected: 0, tolerance: 0.01, passed: true}
+  - {name: "E5 nu=0.7 planted exponent nu: failed criteria (detected if >= 1)", measured: 2, expected: 1, tolerance: 0, passed: true}
+  - {name: "E5 nu=0.7 mobile fraction change r=8 -> 16 (max relative)", measured: 0.00047594797698703283, expected: 0, tolerance: 0.001, passed: true}
+  - {name: "E5 nu=0.7 t=1 scheme order", measured: 1.0001869534638563, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E5 nu=0.7 t=1 mass drift", measured: 8.3488771451811772e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=0.7 t=1 min u", measured: 0.71382526641005895, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=0.7 t=1 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=0.7 t=10 scheme order", measured: 1.0002564312800661, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E5 nu=0.7 t=10 mass drift", measured: 5.6843418860808015e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=0.7 t=10 min u", measured: 0.4874751974944202, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=0.7 t=10 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=1 capacity vs closed form (relative)", measured: 0, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=1 retention vs quadrature (max relative)", measured: 0.00086301207664077882, expected: 0, tolerance: 0.01, passed: true}
+  - {name: "E5 nu=1 planted exponent nu: failed criteria (detected if >= 1)", measured: 2, expected: 1, tolerance: 0, passed: true}
+  - {name: "E5 nu=1 mobile fraction change r=8 -> 16 (max relative)", measured: 0.00022014653840587154, expected: 0, tolerance: 0.001, passed: true}
+  - {name: "E5 nu=1 t=1 scheme order", measured: 1.0004627490066658, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E5 nu=1 t=1 mass drift", measured: 5.0626169922907138e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=1 t=1 min u", measured: 0.76890517444677731, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=1 t=1 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=1 t=10 scheme order", measured: 1.0003607317988676, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E5 nu=1 t=10 mass drift", measured: 2.2204460492503131e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=1 t=10 min u", measured: 0.65404773846305764, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=1 t=10 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=1.5 capacity vs closed form (relative)", measured: 1.3083423233695157e-15, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=1.5 retention vs quadrature (max relative)", measured: 0.0015846370671301088, expected: 0, tolerance: 0.01, passed: true}
+  - {name: "E5 nu=1.5 planted exponent nu: failed criteria (detected if >= 1)", measured: 2, expected: 1, tolerance: 0, passed: true}
+  - {name: "E5 nu=1.5 mobile fraction change r=8 -> 16 (max relative)", measured: 0.00019668966763433348, expected: 0, tolerance: 0.001, passed: true}
+  - {name: "E5 nu=1.5 t=1 scheme order", measured: 1.0009728587383444, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E5 nu=1.5 t=1 mass drift", measured: 3.4527936065842368e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=1.5 t=1 min u", measured: 0.81988697414027278, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=1.5 t=1 min v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=1.5 t=10 scheme order", measured: 1.000747634538308, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "E5 nu=1.5 t=10 mass drift", measured: 7.9158901655773661e-14, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "E5 nu=1.5 t=10 min u", measured: 0.78499060481108607, expected: 0, tolerance: 0, passed: true}
+  - {name: "E5 nu=1.5 t=10 min v", measured: 0, expected: 0, tolerance: 0, passed: true}

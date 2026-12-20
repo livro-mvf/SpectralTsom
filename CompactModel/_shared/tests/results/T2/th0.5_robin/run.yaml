@@ -1,0 +1,27 @@
+run_id: op
+model:
+  alpha: 0.3
+  rho: 0.4
+  theta: 0.5
+  lambda: 5.0
+mesh:
+  N: 6
+  length: 1.0
+time:
+  dtau_solver: 0.001
+  steps: 1
+initial_condition:
+  file: ic.csv
+boundary:
+  west:
+    a: 1.0
+    b: 1.0
+    gamma: 0.0
+  east:
+    a: 2.0
+    b: 0.5
+    gamma: 0.0
+output:
+  snapshot_times: []
+  diag_stride: 1
+  dump_operator: true

@@ -1,0 +1,138 @@
+{
+  "case_id": "V07",
+  "latex_label": "ESM: theta endpoints",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "theta0 psi: difference O(eps)": true,
+    "theta0 u: difference O(eps)": true,
+    "theta0 v: difference O(eps)": true,
+    "theta1 psi: difference O(eps)": true,
+    "theta1 u: difference O(eps)": true,
+    "theta1 v: difference O(eps)": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "ref_theta0",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.796799831,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "ref_theta1",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.829146931,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta0_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.781905513,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta0_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.754942798,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta0_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.993962346,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta0_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.860389728,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta0_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.881977453,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta1_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.792418376,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta1_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.862298562,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta1_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.7941158,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta1_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.760231511,
+      "ksp_iterations_total": 32000
+    },
+    {
+      "run_id": "theta1_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 32000,
+      "dtau_solver": 1.5625e-06,
+      "wall_seconds": 0.777170109,
+      "ksp_iterations_total": 32000
+    }
+  ],
+  "command": "python3 V07_Limit_theta_endpoints/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "17255d9c1340e7e1f4398dcfc8f18f0f2b2a6b8e220377177550e56561f43687",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "710f301c1fdb63cf50858b49a8c47ca59cc9213ac08a2186fb11564c063479bb",
+  "output_sha256": {
+    "data/limit_theta_endpoints_production.csv": "2a4c229a044c53405b222139d9f3202a5b2cd01f7b45e6dbf397955176e54191",
+    "data/limit_theta_endpoints_smoke.csv": "d65dd7b4b4c2e53b5507813e0061068015693f88c48e6c31d91488a4e3c6deff",
+    "data/slopes_production.csv": "e01c36d5f6a13e9ccc7f4049f7c618133b949027487cd55bd4523131587dfd03",
+    "data/slopes_smoke.csv": "27207796c3c89f0ff3c6415214ea4a3cb11bc2b3d901944709e5d9ad8ef1bcb4",
+    "tables/tab_limit_theta_endpoints_production.csv": "e01c36d5f6a13e9ccc7f4049f7c618133b949027487cd55bd4523131587dfd03",
+    "tables/tab_limit_theta_endpoints_production.tex": "f9233222c69185b228cc1f9987f4605f8ef63509c1ddc84d36bc7706b5cdb5c7",
+    "tables/tab_limit_theta_endpoints_smoke.csv": "27207796c3c89f0ff3c6415214ea4a3cb11bc2b3d901944709e5d9ad8ef1bcb4",
+    "tables/tab_limit_theta_endpoints_smoke.tex": "82e8a4e89dd7bc5effeea7b86bfa52b92ece0e30568f585fdc65d745a6691357",
+    "figures/fig_limit_theta_endpoints_production.pdf": "d4567bb27337cc14226c7676d6b3ca88ad6ad77a27547a4dccd510b5b7d2dc83",
+    "figures/fig_limit_theta_endpoints_production.png": "4fc9d6d4aeb828a81ac3e697b818d8167e1a5027d14b1982606d6d048de8d073",
+    "figures/fig_limit_theta_endpoints_smoke.pdf": "861c187de0f49137893ede89f9927909004415a53ae1b24b321ccf65fe04f11e",
+    "figures/fig_limit_theta_endpoints_smoke.png": "a8e87fd95adf9feabd2bfc3ea3c56c8cffe6c739356c7ec5bc1d3684e724ec82"
+  },
+  "generated_unix": 1791659710.810723
+}

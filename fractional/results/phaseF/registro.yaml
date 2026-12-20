@@ -1,0 +1,453 @@
+program: frac_phase_f
+commit: "29b3915e95df265716bc221f78f1c39b235ed8ac"
+compiler: "g++ 15.2.0"
+compiler_flags: " -O3 -DNDEBUG -O3"
+seed: 20261216
+nlopt_version: "2.7.1"
+threads: "24"
+wall_time_s: 2762.395330245
+status: passed
+checks:
+  - {name: "F0 m of Eq. (12) vs closed form (max relative)", measured: 1.1746159600534156e-13, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "F0 X of Eq. (12) vs closed form (max relative)", measured: 1.4210854715202004e-14, expected: 0, tolerance: 1e-10, passed: true}
+  - {name: "F0 variance of u+v vs X of Eq. (12): order", measured: 0.99959226930274703, expected: 1, tolerance: 0.10000000000000001, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=1 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=1 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=1 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=1 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=1 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=3 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=4 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.01 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.01 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 7, expected: 7, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.01 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=1 L=2 N=3: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=1 fractional: |gamma - 1|", measured: 1.3322676295501878e-15, expected: 0, tolerance: 9.9999999999999995e-07, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=1 N=1: generator fitted by itself", measured: 3.1086244689504383e-15, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=2 fractional: |gamma - 1|", measured: 1.1102230246251565e-16, expected: 0, tolerance: 9.9999999999999995e-07, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=2 N=1: generator fitted by itself", measured: 0, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=3 fractional: |gamma - 1|", measured: 0, expected: 0, tolerance: 9.9999999999999995e-07, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=3 N=1: generator fitted by itself", measured: 3.9968028886505635e-15, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=4 fractional: |gamma - 1|", measured: 0, expected: 0, tolerance: 9.9999999999999995e-07, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=4 fractional: planted kb x 1.01 detected (E recomputed)", measured: 0.0049504950495130595, expected: 0.0001, tolerance: 0, passed: true}
+  - {name: "F3 [a: a=1 b=1] m t0=0.1 L=4 N=1: generator fitted by itself", measured: 5.5511151231257827e-15, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=1 fractional: |gamma - 1|", measured: 1.3322676295501878e-15, expected: 0, tolerance: 9.9999999999999995e-07, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=1 N=1: generator fitted by itself", measured: 0, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=2 fractional: |gamma - 1|", measured: 1.1102230246251565e-16, expected: 0, tolerance: 9.9999999999999995e-07, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=2 N=1: generator fitted by itself", measured: 0, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=3 fractional: |gamma - 1|", measured: 4.4408920985006262e-16, expected: 0, tolerance: 9.9999999999999995e-07, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=3 N=1: generator fitted by itself", measured: 0, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=4 fractional: |gamma - 1|", measured: 0, expected: 0, tolerance: 9.9999999999999995e-07, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=4 fractional: planted kb x 1.01 detected (E recomputed)", measured: 0.0049431219536214543, expected: 0.0001, tolerance: 0, passed: true}
+  - {name: "F3 [a: a=1 b=1] X t0=0.1 L=4 N=1: generator fitted by itself", measured: 0, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=1 N=2: generator fitted by itself", measured: 7.9936057773011271e-15, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=2 N=2: generator fitted by itself", measured: 1.0658141036401503e-14, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=3 N=2: generator fitted by itself", measured: 1.1768364061026659e-14, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=4 N=2: generator fitted by itself", measured: 1.0880185641326534e-14, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=1 N=2: generator fitted by itself", measured: 1.3322676295501878e-15, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=2 N=2: generator fitted by itself", measured: 1.5543122344752192e-15, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=3 N=2: generator fitted by itself", measured: 1.4432899320127035e-15, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=4 N=2: generator fitted by itself", measured: 1.5543122344752192e-15, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=1 N=2: generator fitted by itself", measured: 6.8833827526759706e-15, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=2 N=2: generator fitted by itself", measured: 1.787459069646502e-14, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=3 N=2: generator fitted by itself", measured: 4.674038933671909e-14, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=4 N=2: generator fitted by itself", measured: 2.9531932455029164e-14, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=1 N=2: generator fitted by itself", measured: 1.5543122344752192e-15, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=2 N=2: generator fitted by itself", measured: 1.3322676295501878e-15, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=3 N=2: generator fitted by itself", measured: 1.7763568394002505e-15, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=4 N=2: generator fitted by itself", measured: 1.9984014443252818e-15, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=1 N=3: generator fitted by itself", measured: 1.1451881665180963e-09, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=2 N=3: generator fitted by itself", measured: 1.7985612998927536e-14, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=3 N=3: generator fitted by itself", measured: 2.042810365310288e-14, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 3, expected: 3, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 5, expected: 5, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=4 N=3: generator fitted by itself", measured: 2.2426505097428162e-14, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=1 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=1 N=3: generator fitted by itself", measured: 1.5148020615640689e-09, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=2 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=2 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=2 N=3: generator fitted by itself", measured: 1.6653345369377348e-15, expected: 0, tolerance: 1.0000000000000001e-05, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=3 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=3 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=3 N=3: generator fitted by itself", measured: 1.9984014443252818e-15, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=4 N=1: certified (alternations >= free parameters + 1)", measured: 4, expected: 4, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=4 N=2: certified (alternations >= free parameters + 1)", measured: 6, expected: 6, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=4 N=3: generator fitted by itself", measured: 1.9984014443252818e-15, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.97925373796684512, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.9328483890116106, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.90981523277317233, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.87638849242458106, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.84400568848882385, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.80543102588541227, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.77569777211320468, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.96325180067029692, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96187017424358712, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.90517222773205086, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.8690019071673738, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.85539239716347948, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.80233643229481377, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.76862768186609742, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=0.3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.73385381449016363, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.97881335118861723, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.82861686574096138, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.92705623494474132, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.90480755695916137, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.85541319272050198, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.82716090171059442, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.78337695269151608, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.75472662191317585, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.96176840764661853, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96138619302716943, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.89798438809100256, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.859975679643321, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.81554804431754135, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.77639800940422332, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.70238187242582384, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=1 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.69991652219878664, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.97740145822449731, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96966641507346396, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.91238616750760837, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.89325128253336539, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.8360400040443019, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.80982197415168211, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.76745670902292185, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.74093883117517967, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.9580337768523749, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.95966033531860695, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.87322681629991317, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.83838251474143344, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.76173988962916972, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.74809387802602911, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.63199636099999779, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.5 ka=3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.662783533512455, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.98273356878221041, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.94182863505056447, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.91597008514265843, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.88258497305004535, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.85083202916829492, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.80944468452078688, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.7881631878220523, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.9684958213362973, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96492005878701714, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.91903556726543556, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.87654531518028844, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.85465608652068814, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.80417454025653323, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.77462458285519253, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=0.3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.73687404063560336, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.98238171516811079, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.97327662677654814, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.93614218786847281, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.91166656494449583, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.87031433159730709, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.83774080525539485, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.79640389404997447, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.77318480072340401, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.96763405165329752, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96420516683572077, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.90912317736479142, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.86739959238427611, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.82511542431401863, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.78815576299614842, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.73717947168337927, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.71226735396483609, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.98127652246842079, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.9722726069318115, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.92433433187552161, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.89969804505441986, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.85445283053769217, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.82616202166748687, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.78564213985623355, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.75923940254661892, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.96517428448842912, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96227084542849983, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.88587036542492203, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.85068753584975476, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.78775059675868675, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.76471221246371157, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.69478394566585955, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.7 ka=3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.68851964853438763, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.98655833365651202, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.95337825903298001, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.92398258038017012, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.89829909027807031, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.85814988871735909, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.83807769237532992, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.80046230314082245, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.97513645902711654, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96810862163654854, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.93346334787429563, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.88885526860062614, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.85550203137592029, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.8148264585758408, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.78528666272672387, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=0.3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.74393811926955788, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.9863398142415909, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.94759814722151814, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.9193073861613279, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.88895354934248538, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.85108537970556974, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.82942571957795108, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.79252305019376623, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.97475275306437925, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96757249246296873, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.92200625829622918, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.87943806246566569, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.83914304479503632, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.80195517869739408, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.76791134355249513, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=1 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.72933168414089655, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.98549326338088661, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.94386969778300922, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.93846926478352177, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.90845974691686715, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.8789203408484515, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.84190998896573788, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.8214397803848329, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.77904639725683278, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 0.97346574250530138, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=1: 1.001 - E(N=3)/E(N=2)", measured: 0.96585804747106652, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.90217191125685647, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.86427962499816946, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.81796477017117597, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 0.78375329938847793, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.74946161755756879, expected: 0, tolerance: 0, passed: true}
+  - {name: "F1 [fractional gamma=0.9 ka=3 kb=1 D=1] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 0.71247495328070043, expected: 0, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.01 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.95876608378356942, expected: 0, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=0.01 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.92664666135601759, expected: 0, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.89674027666354217, expected: 0, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] X t0=1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.8813769421186648, expected: 0, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.01 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.94890723609629601, expected: 0, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=0.01 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.89396582062798524, expected: 0, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.84359052468074913, expected: 0, tolerance: 0, passed: true}
+  - {name: "F2 [fractional gamma=0.7 ka=1 kb=1 D=1] m t0=1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 0.8376196814393857, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999921551, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999999319, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999999648, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999999633, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999943007, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999999017, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 1.000999999999902, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [b: a=0.5;0.5 b=1;0.1] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999999082, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999926047, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999999615, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999999766, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 1.000999999999975, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999960639, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 1.000999999999922, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 1.0009999999998553, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [c: a=0.5;0.5 b=1;0.01] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 1.000999999999908, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 1.0009854199610351, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.9905177954594917, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 1.0009999999930808, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.82762005396940608, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 1.0009999999998689, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.84906028342753925, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] X t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 1.0009999999998918, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=1: 1.001 - E(N=2)/E(N=1)", measured: 1.0009766260633095, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=2: 1.001 - E(N=2)/E(N=1)", measured: 0.97106147328455994, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=2: 1.001 - E(N=3)/E(N=2)", measured: 1.0009999999959458, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=3: 1.001 - E(N=2)/E(N=1)", measured: 0.77080133283033825, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=3: 1.001 - E(N=3)/E(N=2)", measured: 1.0009999999997652, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=4: 1.001 - E(N=2)/E(N=1)", measured: 0.77192586968585386, expected: 0, tolerance: 0, passed: true}
+  - {name: "F3 [d: a=0.333333;0.333333;0.333333 b=1;0.1;0.01] m t0=0.1 L=4: 1.001 - E(N=3)/E(N=2)", measured: 1.0009999999997419, expected: 0, tolerance: 0, passed: true}
+  - {name: "F-SLSQP stage 3 from the round-1 point: E", measured: 0.00090412546460072463, expected: 0, tolerance: 0.00090499999999999999, passed: true}
+  - {name: "F-SLSQP stage 3 from the round-1 point: certified (alternations >= free parameters + 1)", measured: 8, expected: 8, tolerance: 0, passed: true}

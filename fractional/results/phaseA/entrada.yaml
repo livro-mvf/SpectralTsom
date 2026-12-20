@@ -1,0 +1,28 @@
+program: frac_phase_a
+config_file: /home/jflavio/Programas/AnomalousDiffusion/fractional/cases/phaseA/config.yaml
+input:
+  gammas: [0.3, 0.5, 0.7, 0.9]
+  steps: [512, 1024, 2048, 4096]
+  t_end: 1.0
+  order_tolerance: 0.1
+  mittag_leffler_tolerance: 1.0e-20
+  A1:
+    model: GL
+    powers:
+      - {p: 1.0, expected_order: 1.0}
+      - {p: {c: 1, g: 1}, expected_order: 1.0}
+      - {p: 2.0, expected_order: 1.0}
+  A2:
+    model: L1
+    powers:
+      - {p: 1.0, exact_tolerance: 1.0e-12}
+      - {p: {c: 1, g: 1}, expected_order: {c: 1, g: 1}}
+      - {p: 2.0, expected_order: {c: 1, g: 1}}
+  A3:
+    y0: 1.0
+    corrected: false
+    expected_order: {c: 0, g: 1}
+  A4:
+    y0: 1.0
+    corrected: true
+    expected_order: 1.0

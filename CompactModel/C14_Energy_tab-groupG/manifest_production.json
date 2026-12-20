@@ -1,0 +1,61 @@
+{
+  "case_id": "C14",
+  "latex_label": "tab:groupG",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "mass_conserved": true,
+    "energy_ratio_matches_2phi_over_3": true
+  },
+  "manuscript_claims_revised": {
+    "G1, G2: zero steps with Delta F > 0 (strict, as printed)": false,
+    "G1, G2: zero steps with Delta F above the legacy round-off threshold 32 eps max(1,F0)": true,
+    "G1, G2: max energy increase at round-off level": true,
+    "G3 (theta = 1/2) diverges": false
+  },
+  "runs": [
+    {
+      "run_id": "G1",
+      "stop_reason": "completed",
+      "steps_done": 3276800,
+      "dtau_solver": 1.52587890625e-06,
+      "wall_seconds": 101.91691239,
+      "ksp_iterations_total": 3276800
+    },
+    {
+      "run_id": "G2",
+      "stop_reason": "completed",
+      "steps_done": 3276800,
+      "dtau_solver": 1.52587890625e-06,
+      "wall_seconds": 82.494676274,
+      "ksp_iterations_total": 3276800
+    },
+    {
+      "run_id": "G3",
+      "stop_reason": "completed",
+      "steps_done": 3276800,
+      "dtau_solver": 1.52587890625e-06,
+      "wall_seconds": 74.33646965,
+      "ksp_iterations_total": 3276800
+    }
+  ],
+  "command": "python3 C14_Energy_tab-groupG/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "968798720c8f386489d6d5e0f26ba583f5391305269b66e5a3525bae6b7d65e3",
+  "output_sha256": {
+    "data/groupG_revised_production.csv": "f40edc1cfcf2dc0aade9053f5c2cfb18b9a35ffd85a9e0075a35ff431ea028d0",
+    "data/groupG_revised_smoke.csv": "2584647e2886f1c4eaf27bedfb90d9405dacbc64c1f4637dabbe3d0a63be6339",
+    "tables/tab_groupG_revised_production.csv": "3f7b27a3a9aa8ea26588b571f130c90220780155df68641fd63017040a36e058",
+    "tables/tab_groupG_revised_production.tex": "409f78d9f2384fc579ad1b5e685b60892d104ddda7355cd04322bf978c56f1c7",
+    "tables/tab_groupG_revised_smoke.csv": "b0fdbc26efde0ff5fdd114e7a28becfed390e3f024a6ce475c2a0bea867513d3",
+    "tables/tab_groupG_revised_smoke.tex": "89f68cb471aedbcaa67adf84fd0441c9d7d46737a80eed8f23e4974e4dd54ed7"
+  },
+  "generated_unix": 1791654132.400575
+}

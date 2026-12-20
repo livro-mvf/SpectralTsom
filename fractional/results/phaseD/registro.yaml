@@ -1,0 +1,74 @@
+program: frac_phase_d
+commit: "94048d78b2fd5e0682424795a416f1b75df4ef38"
+compiler: "g++ 15.2.0"
+compiler_flags: " -O3 -DNDEBUG -O3"
+seed: none
+tsom_commit: "a74b50d172eef97c37b2e0757d0d7cdd9c83c680"
+tsom_run: "/home/jflavio/Programas/AnomalousDiffusion/build-frac/fractional/tsom_v1-prefix/src/tsom_v1-build/tsom_run"
+petsc_version: "3.24.4"
+wall_time_s: 4.4123915419999999
+status: passed
+checks:
+  - {name: "D1 dtau=0.0001 tau=0.01 max|Psi - (u+v)|", measured: 5.2846615972157451e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=0.0001 tau=0.01 max|M - D u|", measured: 7.460698725481052e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=0.0001 tau=0.05 max|Psi - (u+v)|", measured: 1.0191847366058937e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=0.0001 tau=0.05 max|M - D u|", measured: 9.4035890185750759e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=0.0001 tau=0.1 max|Psi - (u+v)|", measured: 1.4521717162097048e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=0.0001 tau=0.1 max|M - D u|", measured: 1.006972283335017e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=0.0001 planted V_0 = 0 detected (difference >= tolerance)", measured: 0.13694353601219356, expected: 9.9999999999999994e-12, tolerance: 0, passed: true}
+  - {name: "D1 dtau=5e-05 tau=0.01 max|Psi - (u+v)|", measured: 2.1094237467877974e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=5e-05 tau=0.01 max|M - D u|", measured: 1.7319479184152442e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=5e-05 tau=0.05 max|Psi - (u+v)|", measured: 4.8272497110701806e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=5e-05 tau=0.05 max|M - D u|", measured: 1.1579626146840383e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=5e-05 tau=0.1 max|Psi - (u+v)|", measured: 6.3815619455453998e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=5e-05 tau=0.1 max|M - D u|", measured: 2.106093077713922e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D1 dtau=5e-05 planted V_0 = 0 detected (difference >= tolerance)", measured: 0.13667032981647198, expected: 9.9999999999999994e-12, tolerance: 0, passed: true}
+  - {name: "D2 dtau=0.0001 tau=0.01 max|Psi - (u+v)|", measured: 1.1235457009206584e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=0.0001 tau=0.01 max|M - D u|", measured: 2.19824158875781e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=0.0001 tau=0.05 max|Psi - (u+v)|", measured: 2.0006218903745321e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=0.0001 tau=0.05 max|M - D u|", measured: 4.4297898682543746e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=0.0001 tau=0.1 max|Psi - (u+v)|", measured: 1.9562129693895258e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=0.0001 tau=0.1 max|M - D u|", measured: 5.7065463465733046e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=0.0001 planted V_0 = 0 detected (difference >= tolerance)", measured: 0.35690478210679455, expected: 9.9999999999999994e-12, tolerance: 0, passed: true}
+  - {name: "D2 dtau=5e-05 tau=0.01 max|Psi - (u+v)|", measured: 2.4069635173873394e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=5e-05 tau=0.01 max|M - D u|", measured: 1.1191048088221578e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=5e-05 tau=0.05 max|Psi - (u+v)|", measured: 4.7295500849031669e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=5e-05 tau=0.05 max|M - D u|", measured: 2.0083934515469082e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=5e-05 tau=0.1 max|Psi - (u+v)|", measured: 6.2705396430828841e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=5e-05 tau=0.1 max|M - D u|", measured: 2.7744473385382662e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 dtau=5e-05 planted V_0 = 0 detected (difference >= tolerance)", measured: 0.35604325760272015, expected: 9.9999999999999994e-12, tolerance: 0, passed: true}
+  - {name: "D3 dtau=0.0001 tau=0.01 max|Psi - (u+v)|", measured: 1.1768364061026659e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=0.0001 tau=0.01 max|M - D u|", measured: 2.2426505097428162e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=0.0001 tau=0.05 max|Psi - (u+v)|", measured: 2.0206059048177849e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=0.0001 tau=0.05 max|M - D u|", measured: 4.3520742565306136e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=0.0001 tau=0.1 max|Psi - (u+v)|", measured: 1.9295676167985221e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=0.0001 tau=0.1 max|M - D u|", measured: 5.6399329650957952e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=0.0001 planted V_0 = 0 unchanged (R = 0)", measured: 2.0206059048177849e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=5e-05 tau=0.01 max|Psi - (u+v)|", measured: 2.446931546273845e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=5e-05 tau=0.01 max|M - D u|", measured: 1.1191048088221578e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=5e-05 tau=0.05 max|Psi - (u+v)|", measured: 4.7672976677404222e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=5e-05 tau=0.05 max|M - D u|", measured: 1.9995116673499069e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=5e-05 tau=0.1 max|Psi - (u+v)|", measured: 6.290523657526137e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=5e-05 tau=0.1 max|M - D u|", measured: 2.7688962234151404e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D3 dtau=5e-05 planted V_0 = 0 unchanged (R = 0)", measured: 6.290523657526137e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=0.0001 tau=0.01 max|Psi - (u+v)|", measured: 6.3948846218409017e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=0.0001 tau=0.01 max|M - D u|", measured: 1.7541523789077473e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=0.0001 tau=0.05 max|Psi - (u+v)|", measured: 1.3100631690576847e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=0.0001 tau=0.05 max|M - D u|", measured: 2.0733414984874798e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=0.0001 tau=0.1 max|Psi - (u+v)|", measured: 1.5942802633617248e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=0.0001 tau=0.1 max|M - D u|", measured: 1.9734214262712158e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=0.0001 planted V_0 = 0 detected (difference >= tolerance)", measured: 0.28927768817554567, expected: 9.9999999999999994e-12, tolerance: 0, passed: true}
+  - {name: "D4 dtau=5e-05 tau=0.01 max|Psi - (u+v)|", measured: 2.4025226252888388e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=5e-05 tau=0.01 max|M - D u|", measured: 2.2093438190040615e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=5e-05 tau=0.05 max|Psi - (u+v)|", measured: 4.0234482412415673e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=5e-05 tau=0.05 max|M - D u|", measured: 9.5479180117763462e-15, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=5e-05 tau=0.1 max|Psi - (u+v)|", measured: 3.2085445411667024e-13, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=5e-05 tau=0.1 max|M - D u|", measured: 6.8278716014447127e-15, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D4 dtau=5e-05 planted V_0 = 0 detected (difference >= tolerance)", measured: 0.28930465370563563, expected: 9.9999999999999994e-12, tolerance: 0, passed: true}
+  - {name: "D5 refused (ka < 0)", measured: 1, expected: 1, tolerance: 0, passed: true}
+  - {name: "D2 vs D3 dtau=0.0001 tau=0.01 same Psi", measured: 1.2878587085651816e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 vs D3 dtau=0.0001 tau=0.05 same Psi", measured: 1.2434497875801753e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 vs D3 dtau=0.0001 tau=0.1 same Psi", measured: 1.0880185641326534e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 vs D3 dtau=5e-05 tau=0.01 same Psi", measured: 1.2434497875801753e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 vs D3 dtau=5e-05 tau=0.05 same Psi", measured: 1.0658141036401503e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}
+  - {name: "D2 vs D3 dtau=5e-05 tau=0.1 same Psi", measured: 1.021405182655144e-14, expected: 0, tolerance: 9.9999999999999994e-12, passed: true}

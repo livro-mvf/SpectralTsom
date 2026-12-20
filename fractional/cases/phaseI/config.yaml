@@ -1,0 +1,75 @@
+# Phase I: inverse problem with the CDX2 residence times, solved with the GRIPP atlas.
+seeds: [20261222, 20261223, 20261224]      # atlas (item 5): the whole procedure once per seed
+synthetic_seed: 20261225                   # I2 points, I3 particles, I8 data and atlas
+threads: 0                                 # 0: all hardware threads (the result does not depend on it)
+laplace_nodes: 32
+
+data:                                      # Dryad doi 10.5061/dryad.19st68k (not in the repository)
+  zip: /mnt/c/Users/jf_va/Downloads/doi_10_5061_dryad_19st68k__v20200204.zip
+  tracks: /home/jflavio/Programas/dados_cdx2/extracted/Repository_Data_191122/tracks/tracks
+  conditions:                              # dt_c in s; J: observation limit in images
+    - {folder: tl0.05, dt: 0.05, J: 599}
+    - {folder: tl1, dt: 1.0, J: 600}
+    - {folder: tl5, dt: 5.0, J: 600}
+    - {folder: tl9, dt: 9.0, J: 600}
+  duplicate: {folder: tl0.05, remove: NucID34, copy_of: NucID33}
+  expected:                                # I1
+    tracks: [6594, 1197, 1621, 1204]
+    still_bound: [28, 0, 0, 0]
+    residuals: 650
+    lnL_sat: -32589.83273
+    lnL_sat_tolerance: 5.0e-6
+
+boxes:                                     # item 3
+  alpha: [1.0e-4, 1.0]
+  rho: [1.0e-5, 1.0]                       # ln rho
+  theta: [0.0, 1.0]
+  Dtau: [1.0e-3, 60.0]                     # ln Dtau
+  beta: [1.0e-5, 0.999]                    # ln beta
+  gamma: [0.05, 0.999]
+  ln_tau: [-12.0, 8.0]
+  ln_a: [-12.0, 1.0]
+  ln_k_N1: [-9.0, 6.0]
+  ln_k1: [-9.0, 1.0]                       # N >= 2: slowest rate
+  gap_N2: [0.2, 8.0]                       # ln k_(i+1) - ln k_i
+  gap_N3up: [0.2, 4.0]
+  ln_w_ratio: [-5.0, 9.0]                  # ln(w_i/w_1)
+
+models: [TSOM, BGC, fractional, N=1, N=2, N=3, N=4, N=5]
+theta_fixed: [0.0, 0.25, 0.5, 0.75, 1.0]   # TSOM with theta fixed (results, not criteria)
+
+atlas:                                     # item 5
+  initial_points: 200
+  chi2_probability: 0.95
+  stop_drop: 0.02
+  max_rounds: 12
+  live_points: 200                         # GRIPP default
+
+curves:
+  points: 60
+
+criteria:
+  I2: {points: 20, mu_min: 1.0e-200, tolerance: 1.0e-10}
+  I3:
+    particles: 400000
+    chunk: 10000
+    z_max: 4.5
+    cases: [[0.6, 0.3, 0.5], [0.9, 0.5, 0.8], [0.3, 0.7, 0.0], [0.8, 0.4, 1.0]]   # (alpha, rho, theta); planted on the first
+  I4: {betas: [1.0e-5, 0.2, 0.999], steps: 400, tolerance: 1.0e-12}
+  I5: {r_min: 1.0e-3, r_max: 1.0e3, count: 61, tolerance: 1.0e-8}
+  I6: {tolerance: 0.05}
+  I7:
+    tolerance: 0.05
+    python_lnL: {TSOM: -38851.66, BGC: -38851.66, fractional: -33622.01, N=1: -38851.66, N=2: -34077.51,
+                 N=3: -33404.43, N=4: -33218.43, N=5: -33173.30}
+  I8:
+    repetitions: 100
+    chi2_probability: 0.95
+    min_within: 88
+    floor: -0.02
+    truths:
+      TSOM: {alpha: 0.3, rho: 0.05, theta: 0.4, Dtau: 0.5, a: 0.02}
+      BGC: {beta: 0.2, Dtau: 0.5, a: 0.02}
+      fractional: {gamma: 0.64, tau: 0.11, a: 0.004}
+  I9: {min_fraction: 1.0e-4}               # N >= 2: best parameters at least this fraction of the width from the box
+  linearisation: {inset: 1.0e-3}           # check_linearisation at the best point, moved this fraction inside the box

@@ -1,0 +1,16 @@
+# S05 — Composite sensitivity figure for the main text (provisional label fig:sensitivity).
+# Imports ONLY verified outputs of S01-S04 (resolved pulse, sigma0 = 0.12, production profile).
+# No simulation is run here. Each source must have a PASS production manifest; its SHA-256 is recorded.
+case_id: S05
+latex_label: "provisional fig:sensitivity"
+profile_source: production
+panels:
+  a: {case: S01_Sensitivity_phi, file: data/phi_resolved_timeseries_production.csv, quantity: retained_fraction,
+      title: "(a) equilibrium mobile fraction $\\phi$", key: "\\phi"}
+  b: {case: S02_Sensitivity_sigma, file: data/sigma_resolved_timeseries_production.csv, quantity: spreading_rate,
+      title: "(b) total exchange fraction $\\sigma$", key: "\\sigma"}
+  c: {case: S03_Sensitivity_theta, file: data/theta_resolved_profiles_production.csv, quantity: profile, tau: 0.05,
+      title: "(c) operator ordering $\\theta$", key: "\\theta"}
+  d: {case: S04_Sensitivity_exchange_timescale, file: data/dtau_micro_resolved_timeseries_production.csv,
+      quantity: relaxation, title: "(d) lattice step $\\Delta\\tau_{\\mathrm{micro}}$ ($\\Lambda_\\theta=\\sigma C_\\theta/\\Delta\\tau_{\\mathrm{micro}}$)",
+      key: "\\Delta\\tau_{\\mathrm{micro}}"}

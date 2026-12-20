@@ -1,0 +1,53 @@
+# Phase F5: data of the figures. No fit of Phase F is redone.
+seed: 20261218                     # particle check of F5c (std::mt19937_64, one sequence per chunk)
+threads: 0
+phase_f_results: ../../results/phaseF   # relative to this file
+
+F1_fits:                           # the fits of F1 used by F5a and F5c
+  gamma: 0.7
+  ka: 1.0
+  t0: 0.1
+  L: 3
+
+F5a:                               # the true TSOM behind the N = 1 fits (of X and of m; Df = 1 for m)
+  theta: 0.5
+  h_l: 0.1                         # lattice step, units of t
+  t_min: 0.1                       # output instants, log spaced
+  t_max: 10000.0
+  t_count: 200
+  compare_from_t: 0.1
+  tsom:                            # tsom_run v1.0.0 (Phase D)
+    W: 800.0                       # physical domain
+    cells: 800
+    pulse_sd: 2.0                  # central Gaussian pulse, physical units; V0 = alpha (1 - theta) Psi0
+    runs:                          # each from t = 0; step and end in units of t
+      - {step: 2.0e-4, t_end: 1.0}
+      - {step: 0.01, t_end: 100.0}
+      - {step: 0.5, t_end: 10000.0}
+  tsom_tolerance: 0.003            # relative difference to Eq. (12), t >= 0.1
+  lattice_tolerance: 0.02
+  planted:                         # V0 = 0 in tsom_run with theta = 0 and h_l = 1
+    theta: 0.0
+    h_l: 1.0
+    min_difference: 0.02
+
+F5b:                               # prediction outside the window, F3 fractional fits
+  generators: [a, b, c, d]
+  decades_after: [1, 2]
+
+F5c:
+  t_min: 0.1
+  t_max: 10000.0
+  t_count: 200
+  speed_lag: 1.0                   # v = sqrt(X(t + 1) - X(t))
+  models: ["N=1", "N=2", "N=3", truncated]
+  particle_check:                  # mean of x^4 against 12 D^2 <A2>, Eq. (15)
+    particles: 200000
+    chunk_particles: 1000
+    t_start: 0.1
+    L: 3
+    time_points: 20
+    z_max: 4.5
+    generators:                    # (a) and (b) of Phase G
+      a: {kind: fractional, gamma: 0.7, ka: 1.0, kb: 1.0, D: 1.0}
+      b: {kind: rates, a: [1.0], b: [1.0], D: 1.0}

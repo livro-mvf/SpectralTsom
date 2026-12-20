@@ -1,0 +1,406 @@
+  [C01] N=8: completed L2 psi=5.449e-03
+  [C01] N=16: completed L2 psi=1.363e-03
+  [C01] N=32: completed L2 psi=3.408e-04
+  [C01] N=64: completed L2 psi=8.521e-05
+  [C01] N=128: completed L2 psi=2.130e-05
+  [C01] N=256: completed L2 psi=5.325e-06
+{
+ "case": "C01",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "observed_L2_orders_gt_1.9": true
+ },
+ "claims": {
+  "second-order convergence for Psi, U, V (p ~ 2 from N = 16)": true,
+  "printed L2 errors reproduced (rel. diff < 1%)": false
+ }
+}
+  [C02] N=8: completed L2 psi=4.956e-03
+  [C02] N=16: completed L2 psi=1.240e-03
+  [C02] N=32: completed L2 psi=3.100e-04
+  [C02] N=64: completed L2 psi=7.751e-05
+  [C02] N=128: completed L2 psi=1.938e-05
+  [C02] N=256: completed L2 psi=4.844e-06
+{
+ "case": "C02",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "observed_L2_orders_gt_1.9": true
+ },
+ "claims": {
+  "second-order convergence for Psi, U, V (p ~ 2 from N = 16)": true,
+  "printed L2 errors reproduced (rel. diff < 1%)": false
+ }
+}
+  [C03] N=8: completed L2 psi=6.435e-03
+  [C03] N=16: completed L2 psi=1.610e-03
+  [C03] N=32: completed L2 psi=4.025e-04
+  [C03] N=64: completed L2 psi=1.006e-04
+  [C03] N=128: completed L2 psi=2.516e-05
+  [C03] N=256: completed L2 psi=6.290e-06
+{
+ "case": "C03",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "observed_L2_orders_gt_1.9": true
+ },
+ "claims": {
+  "second-order convergence for Psi, U, V (p ~ 2 from N = 16)": true,
+  "printed L2 errors reproduced (rel. diff < 1%)": false
+ }
+}
+  [C04] fast_N32: completed, 10000 steps, 0.1s
+  [C04] fast_N64: completed, 40000 steps, 0.5s
+  [C04] fast_N128: completed, 160000 steps, 2.3s
+  [C04] fast_N256: completed, 640000 steps, 16.3s
+  [C04] fast_N512: completed, 2560000 steps, 113.0s
+  [C04] slow_N32: completed, 10000 steps, 0.1s
+  [C04] slow_N64: completed, 40000 steps, 0.4s
+  [C04] slow_N128: completed, 160000 steps, 2.4s
+  [C04] slow_N256: completed, 640000 steps, 16.0s
+  [C04] slow_N512: completed, 2560000 steps, 138.1s
+{
+ "case": "C04",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "mass_drift_within_steps_x_eps": true
+ },
+ "claims": {
+  "per-step drift at most 0.3 eps_mach": true,
+  "max drift grows with N (more steps)": false
+ }
+}
+  [C05] theta0.0: completed, 3276800 steps, 85.1s
+  [C05] theta0.25: completed, 3276800 steps, 94.7s
+  [C05] theta0.5: completed, 3276800 steps, 92.3s
+  [C05] theta0.75: completed, 3276800 steps, 78.4s
+  [C05] theta1.0: completed, 3276800 steps, 71.9s
+  [C05] legacy +q theta=0.5 C=0.1: first increase (604, 0.0009216308593750001), stop (5703, 0.008702087402343751)
+  [C05] legacy +q theta=0.5 C=0.025: first increase (2413, 0.0009204864501953125), stop (23278, 0.008879852294921876)
+{
+ "case": "C05",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "revised_all_thetas_completed": true,
+  "revised_mass_conserved": true,
+  "spectral_derived_stable_all_theta": true,
+  "legacy_plus_q_energy_increases_theta_half": true,
+  "legacy_plus_q_reproduces_divergence_theta_half": true,
+  "revised_energy_ratio_matches_2phi_over_3": true
+ },
+ "claims": {
+  "theta = 1/2 diverges (energy increase, overflow by tau ~ 0.01)": false,
+  "theta = 1 is the only stable splitting": false,
+  "reducing dtau by 4 delays (does not prevent) the divergence [legacy +q only]": true
+ }
+}
+  [C06] N=8: completed L2 psi=2.495e-03
+  [C06] N=16: completed L2 psi=6.242e-04
+  [C06] N=32: completed L2 psi=1.561e-04
+  [C06] N=64: completed L2 psi=3.902e-05
+  [C06] N=128: completed L2 psi=9.755e-06
+  [C06] N=256: completed L2 psi=2.439e-06
+  [C06] N=512: completed L2 psi=6.097e-07
+{
+ "case": "C06",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "observed_L2_orders_gt_1.9": true
+ },
+ "claims": {
+  "second-order convergence for Psi, U, V (p ~ 2 from N = 16)": true,
+  "printed L2 errors reproduced (rel. diff < 1%)": true
+ }
+}
+  [C07] N=8: completed L2 psi=5.449e-03
+  [C07] N=16: completed L2 psi=1.363e-03
+  [C07] N=32: completed L2 psi=3.408e-04
+  [C07] N=64: completed L2 psi=8.521e-05
+  [C07] N=128: completed L2 psi=2.130e-05
+  [C07] N=256: completed L2 psi=5.326e-06
+  [C07] N=512: completed L2 psi=1.331e-06
+{
+ "case": "C07",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "observed_L2_orders_gt_1.9": true
+ },
+ "claims": {
+  "second-order convergence for Psi, U, V (p ~ 2 from N = 16)": true,
+  "printed L2 errors reproduced (rel. diff < 1%)": false
+ }
+}
+  [C08] A1_N8: completed, 625 steps, 0.0s
+  [C08] A1_N16: completed, 2500 steps, 0.0s
+  [C08] A1_N32: completed, 10000 steps, 0.1s
+  [C08] A1_N64: completed, 40000 steps, 0.4s
+  [C08] A1_N128: completed, 160000 steps, 2.4s
+  [C08] A1_N256: completed, 640000 steps, 16.0s
+  [C08] A1_N512: completed, 2560000 steps, 111.4s
+  [C08] A2_N8: completed, 625 steps, 0.0s
+  [C08] A2_N16: completed, 2500 steps, 0.0s
+  [C08] A2_N32: completed, 10000 steps, 0.1s
+  [C08] A2_N64: completed, 40000 steps, 0.5s
+  [C08] A2_N128: completed, 160000 steps, 2.3s
+  [C08] A2_N256: completed, 640000 steps, 16.0s
+  [C08] A2_N512: completed, 2560000 steps, 135.5s
+{
+ "case": "C08",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "mass_drift_within_steps_x_eps": true
+ },
+ "claims": {
+  "per-step drift at or below O(eps_mach)": true
+ }
+}
+  [C09] E1: completed, 5243 steps, 0.3s
+  [C09] E2: completed, 5243 steps, 0.3s
+  [C09] E3: completed, 5243 steps, 0.4s
+  [C09] E4: completed, 5243 steps, 0.3s
+{
+ "case": "C09",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "variance_matches_identity_F3": true
+ },
+ "claims": {
+  "agreement within 0.5% of sigma0^2 + 2(1-alpha) tau_f": false,
+  "Psi spreads with D_eff = 1 - alpha independently of rho and exchange (rate at tau_f within 1% of 1-alpha)": false
+ }
+}
+  [C10] B1: completed, 655360 steps, 21.9s
+  [C10] B2: completed, 655360 steps, 22.1s
+  [C10] B3: completed, 655360 steps, 21.5s
+  [C10] B4: completed, 655360 steps, 19.4s
+{
+ "case": "C10",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true
+ },
+ "claims": {
+  "sigma^2(0.1) decreases with alpha": true,
+  "printed sigma^2(0.1) values reproduced to 3 decimals": false,
+  "all cases converge to the uniform variance (1/12) by tau = 5": true
+ }
+}
+  [C11] C1: completed, 1310720 steps, 44.1s
+  [C11] C2: completed, 1310720 steps, 41.4s
+  [C11] C3: completed, 1310720 steps, 33.5s
+  [C11] C4: completed, 1310720 steps, 33.8s
+  [C11] C5: completed, 1310720 steps, 31.7s
+{
+ "case": "C11",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true
+ },
+ "claims": {
+  "centre ratio equals alpha/(alpha+rho) to six significant figures": false
+ }
+}
+  [C12] D1: completed, 1310720 steps, 43.8s
+  [C12] D2: completed, 1310720 steps, 41.3s
+  [C12] D3: completed, 1310720 steps, 33.9s
+  [C12] D4: completed, 1310720 steps, 33.7s
+{
+ "case": "C12",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "t95_found_for_all_cases": true
+ },
+ "claims": {
+  "t95 decreases monotonically as Lambda increases": true,
+  "t95 proportional to tau_ex (t95*Lambda within +-20% of its mean)": false,
+  "D1 has not converged by tau = 5 (centre ratio < 0.4995)": true,
+  "printed t95 reproduced within 5%": false
+ }
+}
+  [C13] f0: completed, 655360 steps, 21.9s
+  [C13] f0.3: completed, 655360 steps, 22.2s
+  [C13] f1: completed, 655360 steps, 21.5s
+{
+ "case": "C13",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true
+ },
+ "claims": {
+  "transient overshoot above 0.6 near tau = 1": false,
+  "printed centre ratios reproduced to 3 decimals": false,
+  "centre ratio equals 0.600 at tau = 5 (3 decimals)": true
+ }
+}
+  [C14] G1: completed, 3276800 steps, 101.9s
+  [C14] G2: completed, 3276800 steps, 82.5s
+  [C14] G3: completed, 3276800 steps, 74.3s
+{
+ "case": "C14",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "mass_conserved": true,
+  "energy_ratio_matches_2phi_over_3": true
+ },
+ "claims": {
+  "G1, G2: zero steps with Delta F > 0 (strict, as printed)": false,
+  "G1, G2: zero steps with Delta F above the legacy round-off threshold 32 eps max(1,F0)": true,
+  "G1, G2: max energy increase at round-off level": true,
+  "G3 (theta = 1/2) diverges": false
+ }
+}
+P1a: revised var=0.0090751584 epsF(1-a)=3.458e-03 epsF(phi)=2.450e-01 minU=1.59e-33 ratio=0.0139 | legacy var=0.0091248305
+P1b: revised var=0.0065875613 epsF(1-a)=2.475e-03 epsF(phi)=2.407e-01 minU=1.59e-33 ratio=0.0133 | legacy var=0.0066124387
+P1c: revised var=0.0041000000 epsF(1-a)=1.466e-04 epsF(phi)=1.466e-04 minU=1.59e-33 ratio=0.0122 | legacy var=0.0041000000
+P2a: revised var=0.0065800782 epsF(1-a)=3.900e-03 epsF(phi)=6.088e-01 minU=1.59e-33 ratio=0.0133 | legacy var=0.0066199218
+P2b: revised var=0.0065875613 epsF(1-a)=2.475e-03 epsF(phi)=2.407e-01 minU=1.59e-33 ratio=0.0133 | legacy var=0.0066124387
+P2c: revised var=0.0066000000 epsF(1-a)=1.139e-04 epsF(phi)=1.139e-04 minU=1.59e-33 ratio=0.0133 | legacy var=0.0066000000
+P3a: revised var=0.0041000000 epsF(1-a)=1.466e-04 epsF(phi)=1.466e-04 minU=1.59e-33 ratio=0.0031 | legacy var=0.0041000000
+P3b: revised var=0.0041000000 epsF(1-a)=1.466e-04 epsF(phi)=1.466e-04 minU=1.59e-33 ratio=0.0122 | legacy var=0.0041000000
+P3c: revised var=0.0041000000 epsF(1-a)=1.466e-04 epsF(phi)=1.466e-04 minU=1.59e-33 ratio=0.0594 | legacy var=0.0041000000
+{
+ "case": "C15",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "mass_conserved": true,
+  "second_moment_matches_identity_F3": true,
+  "mesh_time_independence": true,
+  "historical_legacy_reproduces_legacy_csv": true,
+  "q1_zero_cases_sign_independent": true
+ },
+ "claims": {
+  "P2: eps_F(1-alpha) decreases as q1 decreases": true,
+  "positivity min Psi>0, min U>0, min V>=0 over all steps": true,
+  "P3: variance identical across Lambda_c": true,
+  "P3: centre ratio increases with Lambda_c": true,
+  "Psi spreads with D_eff = 1-alpha (variance within 0.5% of Fick 1-alpha)": true
+ }
+}
+  [S01] phi_0.1: completed, 1280000 steps, 58.8s
+  [S01] phi_0.25: completed, 1280000 steps, 57.5s
+  [S01] phi_0.5: completed, 1280000 steps, 57.1s
+  [S01] phi_0.75: completed, 1280000 steps, 57.5s
+  [S01] phi_0.9: completed, 1280000 steps, 57.1s
+  [S01] phi_0.1_N1024: completed, 512000 steps, 43.1s
+{
+ "case": "S01",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "mass_conserved": true,
+  "retained_mass_matches_exact_discrete_solution": true,
+  "early_second_moment_matches_identity_F3": true,
+  "mesh_time_independence": true
+ },
+ "claims": {}
+}
+  [S02] sigma_0.2: completed, 1280000 steps, 59.1s
+  [S02] sigma_0.6: completed, 1280000 steps, 57.0s
+  [S02] sigma_1: completed, 1280000 steps, 57.7s
+  [S02] sigma_1.4: completed, 1280000 steps, 56.5s
+  [S02] sigma_1.8: completed, 1280000 steps, 57.7s
+  [S02] sigma_1.8_N1024: completed, 512000 steps, 43.8s
+{
+ "case": "S02",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "mass_conserved": true,
+  "retained_mass_matches_exact_discrete_solution": true,
+  "early_second_moment_matches_identity_F3": true,
+  "mesh_time_independence": true
+ },
+ "claims": {}
+}
+  [S03] theta_0: completed, 1280000 steps, 58.7s
+  [S03] theta_0.25: completed, 1280000 steps, 56.8s
+  [S03] theta_0.5: completed, 1280000 steps, 57.5s
+  [S03] theta_0.75: completed, 1280000 steps, 57.1s
+  [S03] theta_1: completed, 1280000 steps, 57.6s
+  [S03] theta_0_N1024: completed, 512000 steps, 43.4s
+{
+ "case": "S03",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "mass_conserved": true,
+  "retained_mass_matches_exact_discrete_solution": true,
+  "early_second_moment_matches_identity_F3": true,
+  "mesh_time_independence": true,
+  "complementary_pairs_share_C_D_Lambda": true
+ },
+ "claims": {}
+}
+  [S04] dtau_micro_0.05: completed, 1280000 steps, 58.9s
+  [S04] dtau_micro_0.02: completed, 1280000 steps, 57.2s
+  [S04] dtau_micro_0.01: completed, 1280000 steps, 57.2s
+  [S04] dtau_micro_0.005: completed, 1280000 steps, 57.4s
+  [S04] dtau_micro_0.002: completed, 1280000 steps, 57.2s
+  [S04] dtau_micro_0.002_N1024: completed, 512000 steps, 43.0s
+  [S04] homogeneous_0.05: completed, 2000 steps, 0.0s
+  [S04] homogeneous_0.02: completed, 2000 steps, 0.0s
+  [S04] homogeneous_0.01: completed, 2000 steps, 0.0s
+  [S04] homogeneous_0.005: completed, 2000 steps, 0.0s
+  [S04] homogeneous_0.002: completed, 2000 steps, 0.0s
+{
+ "case": "S04",
+ "profile": "production",
+ "status": "PASS",
+ "checks": {
+  "all_runs_completed": true,
+  "mass_conserved": true,
+  "retained_mass_matches_exact_discrete_solution": true,
+  "early_second_moment_matches_identity_F3": true,
+  "mesh_time_independence": true,
+  "homogeneous_decay_rate_equals_Lambda": true
+ },
+ "claims": {}
+}
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C01_MMS_tab-mms-P1/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C02_MMS_tab-mms-P2/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C03_MMS_tab-mms-P3/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C04_Conservation_tab-mass-conservation-sec7/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C05_Stability_theta/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C06_MMS_tab-conv-A1/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C07_MMS_tab-conv-A2/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C08_Conservation_tab-mass-conservation-sec8/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C09_SecondMoment_tab-groupE/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C10_Variance_text-groupB/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C11_Partition_tab-groupC/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C12_ExchangeTime_tab-groupD/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C13_Relaxation_tab-groupF/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C14_Energy_tab-groupG/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/C15_Pulse_tab-pulse/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/S01_Sensitivity_phi/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/S02_Sensitivity_sigma/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/S03_Sensitivity_theta/run.py --profile production --resume
+$ /usr/bin/python3 /home/jflavio/Programas/AnomalousDiffusion/CompactModel/S04_Sensitivity_exchange_timescale/run.py --profile production --resume

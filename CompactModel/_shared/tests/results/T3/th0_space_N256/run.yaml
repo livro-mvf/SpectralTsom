@@ -1,0 +1,31 @@
+run_id: th0_space_N256
+model:
+  alpha: 0.3
+  rho: 0.4
+  theta: 0.0
+  lambda: 5.0
+mesh:
+  N: 256
+  length: 1.0
+time:
+  dtau_solver: 2.0e-07
+  steps: 250000
+initial_condition:
+  file: ic.csv
+boundary:
+  west:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+  east:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+output:
+  snapshot_times:
+  - 0.049999999999999996
+  diag_stride: 250
+  dump_operator: false
+sources:
+  file: sources.csv
+  time_rate: -1.0

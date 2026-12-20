@@ -1,0 +1,31 @@
+run_id: th05_space_N16
+model:
+  alpha: 0.3
+  rho: 0.4
+  theta: 0.5
+  lambda: 5.0
+mesh:
+  N: 16
+  length: 1.0
+time:
+  dtau_solver: 1.0e-06
+  steps: 50000
+initial_condition:
+  file: ic.csv
+boundary:
+  west:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+  east:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+output:
+  snapshot_times:
+  - 0.049999999999999996
+  diag_stride: 50
+  dump_operator: false
+sources:
+  file: sources.csv
+  time_rate: -1.0

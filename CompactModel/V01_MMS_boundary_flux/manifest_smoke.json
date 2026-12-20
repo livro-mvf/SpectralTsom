@@ -1,0 +1,701 @@
+{
+  "case_id": "V01",
+  "latex_label": "ESM: MMS with boundary flux",
+  "profile": "smoke",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "discrete_mass_balance_closes_with_boundary_fluxes": true,
+    "theta=0.001 robin space: orders > 1.9": true,
+    "theta=0.001 robin time: orders > 0.9": true,
+    "theta=0.001 neumann space: orders > 1.9": true,
+    "theta=0.001 neumann time: orders > 0.9": true,
+    "theta=0.001 dirichlet space: orders > 1.9": true,
+    "theta=0.001 dirichlet time: orders > 0.9": true,
+    "theta=0.5 robin space: orders > 1.9": true,
+    "theta=0.5 robin time: orders > 0.9": true,
+    "theta=0.5 neumann space: orders > 1.9": true,
+    "theta=0.5 neumann time: orders > 0.9": true,
+    "theta=0.5 dirichlet space: orders > 1.9": true,
+    "theta=0.5 dirichlet time: orders > 0.9": true,
+    "theta=0.999 robin space: orders > 1.9": true,
+    "theta=0.999 robin time: orders > 0.9": true,
+    "theta=0.999 neumann space: orders > 1.9": true,
+    "theta=0.999 neumann time: orders > 0.9": true,
+    "theta=0.999 dirichlet space: orders > 1.9": true,
+    "theta=0.999 dirichlet time: orders > 0.9": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "th0.001_robin_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.055609467,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_robin_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.099615693,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_robin_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.06868992,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_robin_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.119899416,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_robin_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.090653441,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_robin_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.165281829,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_robin_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.002635338,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.001_robin_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.003117145,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.001_robin_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.004134591,
+      "ksp_iterations_total": 100
+    },
+    {
+      "run_id": "th0.001_neumann_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.054377777,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_neumann_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.100114002,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_neumann_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.067879224,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_neumann_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.119609271,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_neumann_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.102167616,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_neumann_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.160909592,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_neumann_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.002449439,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.001_neumann_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.003514052,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.001_neumann_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.004214143,
+      "ksp_iterations_total": 100
+    },
+    {
+      "run_id": "th0.001_dirichlet_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.056968437,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_dirichlet_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.098349461,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_dirichlet_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.069758818,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_dirichlet_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.120344548,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_dirichlet_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.094853022,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.001_dirichlet_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.176060597,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.001_dirichlet_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.002325219,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.001_dirichlet_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.003062366,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.001_dirichlet_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.005540247,
+      "ksp_iterations_total": 100
+    },
+    {
+      "run_id": "th0.5_robin_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.056409199,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_robin_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.102768427,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_robin_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.06681833,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_robin_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.124176204,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_robin_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.089747072,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_robin_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.168750878,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_robin_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.002297046,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.5_robin_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.00701563,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.5_robin_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.004381369,
+      "ksp_iterations_total": 100
+    },
+    {
+      "run_id": "th0.5_neumann_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.052513406,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_neumann_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.103564642,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_neumann_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.071422907,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_neumann_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.137174898,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_neumann_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.092880111,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_neumann_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.176501669,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_neumann_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.002104092,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.5_neumann_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.002788436,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.5_neumann_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.004017158,
+      "ksp_iterations_total": 100
+    },
+    {
+      "run_id": "th0.5_dirichlet_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.055521605,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_dirichlet_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.102954339,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_dirichlet_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.070332639,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_dirichlet_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.124761766,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_dirichlet_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.092211642,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.5_dirichlet_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.171898324,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.5_dirichlet_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.0022208,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.5_dirichlet_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.002818092,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.5_dirichlet_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.00482027,
+      "ksp_iterations_total": 100
+    },
+    {
+      "run_id": "th0.999_robin_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.057698511,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_robin_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.102729823,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_robin_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.068305599,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_robin_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.126805221,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_robin_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.092336098,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_robin_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.176369595,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_robin_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.00228726,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.999_robin_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.003153727,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.999_robin_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.005588141,
+      "ksp_iterations_total": 100
+    },
+    {
+      "run_id": "th0.999_neumann_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.053594336,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_neumann_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.103444736,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_neumann_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.066567782,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_neumann_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.124179145,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_neumann_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.091663463,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_neumann_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.177820488,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_neumann_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.002458731,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.999_neumann_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.00307963,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.999_neumann_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.004092329,
+      "ksp_iterations_total": 100
+    },
+    {
+      "run_id": "th0.999_dirichlet_space_N16_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.05440196,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_dirichlet_space_N16_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.105600211,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_dirichlet_space_N32_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.064800807,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_dirichlet_space_N32_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.123550916,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_dirichlet_space_N64_dt1e-06",
+      "stop_reason": "completed",
+      "steps_done": 10000,
+      "dtau_solver": 1e-06,
+      "wall_seconds": 0.093402293,
+      "ksp_iterations_total": 10000
+    },
+    {
+      "run_id": "th0.999_dirichlet_space_N64_dt1e-06_half",
+      "stop_reason": "completed",
+      "steps_done": 20000,
+      "dtau_solver": 5e-07,
+      "wall_seconds": 0.180678332,
+      "ksp_iterations_total": 20000
+    },
+    {
+      "run_id": "th0.999_dirichlet_time_N256_dt0.004",
+      "stop_reason": "completed",
+      "steps_done": 25,
+      "dtau_solver": 0.004,
+      "wall_seconds": 0.002184178,
+      "ksp_iterations_total": 25
+    },
+    {
+      "run_id": "th0.999_dirichlet_time_N256_dt0.002",
+      "stop_reason": "completed",
+      "steps_done": 50,
+      "dtau_solver": 0.002,
+      "wall_seconds": 0.002796644,
+      "ksp_iterations_total": 50
+    },
+    {
+      "run_id": "th0.999_dirichlet_time_N256_dt0.001",
+      "stop_reason": "completed",
+      "steps_done": 100,
+      "dtau_solver": 0.001,
+      "wall_seconds": 0.004730493,
+      "ksp_iterations_total": 100
+    }
+  ],
+  "command": "python3 V01_MMS_boundary_flux/run.py --profile smoke",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "17255d9c1340e7e1f4398dcfc8f18f0f2b2a6b8e220377177550e56561f43687",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "ddab67117e458c4181de1fa44ceb4207b7d2a993e9ae83e6164ccaed31613844",
+  "output_sha256": {
+    "data/mms_boundary_flux_production.csv": "dcda45c54e5305d2b56fe0e165d10e0f72468e5ea1af4634d0501b705cdf47e2",
+    "data/mms_boundary_flux_smoke.csv": "f775224712d8ef794d90eb4ba694c74ff6cc839e652798fb70a0852f2bda1015",
+    "tables/tab_mms_boundary_flux_production.csv": "24c6d7a7938a172f9c1474b497e3d5396897d00c3bcccdfd09f95ef4bcd41f6a",
+    "tables/tab_mms_boundary_flux_production.tex": "3d753cba870e55d5324fdd6f510c7407df275d36023738b25830bc1d5baf0a8d",
+    "tables/tab_mms_boundary_flux_smoke.csv": "98e29777beabe7a2a33986e73b17d2a10e7917ec52c6754d6a6d53d49bdc7cb3",
+    "tables/tab_mms_boundary_flux_smoke.tex": "d041e9f1e5b7b50817feef0dceef422a1098fd84ea818eae4116914581220455",
+    "figures/fig_mms_boundary_flux_production.pdf": "9f5c443e7e600886921a4c1822384ac09e5f7653eadcd237325784c442035f4c",
+    "figures/fig_mms_boundary_flux_production.png": "9eb5718b602c500685f76a11b09feecf8ac725f8fa439823cc1322be9caeac20",
+    "figures/fig_mms_boundary_flux_smoke.pdf": "23b3be0389d0f777fb152ddc426c106cce4576b9cbce7b1fe16d15c923f8712b",
+    "figures/fig_mms_boundary_flux_smoke.png": "83c74832ca1fc1b7a22d1bd25dfd54d64756a79275001be6508b3b237ce5b04f"
+  },
+  "generated_unix": 1791659952.9025416
+}

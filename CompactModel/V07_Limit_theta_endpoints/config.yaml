@@ -1,0 +1,14 @@
+# V07 — theta -> eps and theta -> 1 - eps (continuity at the endpoint orderings, never exactly 0 or 1).
+# References: theta_ref = 1e-12 and 1 - 1e-12. alpha = 0.3, rho = 0.4, dtau_micro = 0.02; normalised Gaussian (sigma0 = 0.12),
+# V0 = 0, no-flux. Expected: relative differences in Psi, U, V are O(eps); C, D, Lambda continuous; R_theta -> 0 at theta -> 1.
+case_id: V07
+latex_label: "ESM: theta endpoints"
+eps: [1.0e-2, 1.0e-3, 1.0e-4, 1.0e-6, 1.0e-8]
+theta_ref: 1.0e-12
+model: {alpha: 0.3, rho: 0.4, dtau_micro: 0.02}
+ic: {sigma0: 0.12}
+common: {C: 0.1024}
+profiles:
+  smoke: {N: 64, tau_final: 0.02}
+  production: {N: 256, tau_final: 0.05}
+acceptance: {slope_min: 0.9, slope_max: 1.1}

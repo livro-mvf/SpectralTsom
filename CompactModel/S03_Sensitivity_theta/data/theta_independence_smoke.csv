@@ -1,0 +1,2 @@
+ic_variant,value,N_coarse,N_fine,tau,rel_L2_diff_psi,variance_coarse,variance_fine,rel_diff_variance
+narrow,0.0,128,256,0.05,0.00018790489993712807,0.05689727650316606,0.05690535396037975,0.00014194547000462665

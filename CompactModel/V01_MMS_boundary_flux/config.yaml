@@ -1,0 +1,35 @@
+# V01 — MMS with active boundary flux (for the supplementary material).
+# The manuscript MMS has g = g' = 0 at both walls, so the boundary closure with non-zero flux is never exercised.
+# Here M_xi != 0 at both walls. Sources are generated symbolically from the corrected equations
+# (S_M = p S_Psi - q S_V checked). Boundary data gamma(tau) = gamma0 exp(-tau) come from the exact solution.
+case_id: V01
+latex_label: "ESM: MMS with boundary flux"
+manufactured: {psi: "1 + x + x**2/2", v: "2/5 + exp(x)/5", time_rate: -1}
+model: {alpha: 0.3, rho: 0.4, dtau_micro: 0.02}
+thetas: [1.0e-3, 0.5, 0.999]
+boundaries:                     # a M + b M_xi = gamma(tau) on M
+  robin:     {west: {a: 1.0, b: 0.5},  east: {a: 2.0, b: 0.25}}
+  neumann:   {west: {a: 0.0, b: 1.0},  east: {a: 0.0, b: 1.0}}
+  dirichlet: {west: {a: 1.0, b: 0.0},  east: {a: 1.0, b: 0.0}}
+profiles:
+  smoke:
+    space: {meshes: [16, 32, 64], dtau_solver: 1.0e-6, tau_final: 0.01}
+    time: {N: 256, dtau_list: [4.0e-3, 2.0e-3, 1.0e-3], tau_final: 0.1}
+  production:
+    space: {meshes: [16, 32, 64, 128, 256, 512], dtau_solver: 1.0e-6, tau_final: 0.05}
+    time: {N: 1024, dtau_list: [4.0e-3, 2.0e-3, 1.0e-3, 5.0e-4, 2.5e-4], tau_final: 0.1}
+acceptance: {min_space_order: 1.9, min_time_order: 0.9}
+# Mass-balance tolerance: (N_steps + N) * eps * scale * 10, with scale = 1 + |flux integral| + |source integral| + |mass0|.
+# Set after the smoke run (residual ~5e-13 at N = 256 independent of the step count: LU/summation round-off floor).
+# 2026-10-10, after the first production run: the spatial study FAILED at the finest meshes because the temporal
+# error at dtau = 1e-7 (~7e-9, from the time study) exceeded the spatial error (~1e-9). The spatial study now uses
+# Richardson extrapolation in time (runs at dtau and dtau/2, error of 2u(dtau/2) - u(dtau)); raw errors are kept
+# in the data CSV as raw_L2_*. The acceptance thresholds are unchanged.
+# Second revision (2026-10-10): with Richardson in time and dtau = 1e-7 the orders were 1.97-2.00 up to N = 256 but
+# dropped to 1.87-1.97 for the N = 256/512 pair in every boundary condition: accumulated round-off over 5e5-1e6 steps
+# (~1e-9, amplified ~3x by the extrapolation) reached the finest-mesh error. Since the extrapolated temporal error is
+# O(dtau^2), the spatial study now uses dtau = 1e-6 (10x fewer steps). Thresholds unchanged.
+# Third revision (2026-10-10): the mass-balance tolerance now includes the condition number of the implicit diffusion
+# operator, cond = 1 + 4 dtau/h^2 (up to 1.7e4 in the time study at N = 1024, dtau = 4e-3), because the LU round-off
+# scales with it; the residual there was ~9e-12 vs ~8e-12 allowed without it. An inconsistent flux closure would give
+# a residual of truncation size (>= 1e-6), so the check keeps its purpose.

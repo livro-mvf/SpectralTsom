@@ -1,0 +1,17 @@
+# C09 — Group E, Table tab:groupE: second moment of Psi for a Gaussian pulse, varying alpha.
+# Text: N = 256, sigma0 = 0.04, V0 = 0, tau_f = 1e-2, compared with sigma0^2 + 2 (1 - alpha) tau_f.
+# Legacy code (NewPaperPsiV Group E) actually used N = 512 and C = 0.5; Lambda_r = 0.857 was rounded for E4.
+# Revised: legacy numerical settings (N = 512, C = 0.5), exact Lambda_r = Lambda_c rho/alpha, corrected equations.
+# References: Fick(1 - alpha) (manuscript), Fick(phi) (equilibrium), and the transient identity F3
+#   sigma^2 = sigma0^2 + 2 phi tau + 2 (p - phi)(1 - exp(-Lambda tau))/Lambda (unbounded domain).
+case_id: C09
+latex_label: tab:groupE
+common: {theta: 1.0, rho: 0.3, lambda_c: 2.0, sigma0: 0.04, tau_final: 0.01, C: 0.5}
+alphas: {E1: 0.1, E2: 0.3, E3: 0.5, E4: 0.7}
+profiles:
+  smoke: {N: 128}
+  production: {N: 512}
+historical:
+  legacy_csv: ../programs/newpaper/Saida/GroupE_variance.csv
+  printed: {E1: 1.9692e-2, E2: 1.5675e-2, E3: 1.1639e-2, E4: 7.600e-3}
+acceptance: {identity_F3_rel: 2.0e-3}

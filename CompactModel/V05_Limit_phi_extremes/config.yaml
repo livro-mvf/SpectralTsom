@@ -1,0 +1,15 @@
+# V05 — phi -> eps (almost all mass retained at equilibrium) and phi -> 1 - eps (almost no retention).
+# sigma = 0.6, theta = 0.5, dtau_micro = 0.02; normalised Gaussian Psi0 (sigma0 = 0.08), V0 = 0, no-flux.
+# Checks: exact retained mass (1 - phi)(1 - (1 + Lambda dt)^-n); early second moment vs identity F3 (walls >= 5 sigma);
+# sign of min V vs the positivity criterion sigma0^2 >= dtau_micro (1 - theta)(1 - alpha theta)/C_theta;
+# for phi = 1 - eps, distance of Psi to the heat equation with D = 1 (same scheme) is O(eps).
+case_id: V05
+latex_label: "ESM: limits phi -> 0 and phi -> 1"
+eps: [1.0e-2, 1.0e-3, 1.0e-4, 1.0e-6, 1.0e-8]
+model: {sigma: 0.6, theta: 0.5, dtau_micro: 0.02}
+ic: {sigma0: 0.08}
+common: {C: 0.1024, f3_tau: 5.0e-4}
+profiles:
+  smoke: {N: 128, tau_final: 0.01}
+  production: {N: 512, tau_final: 0.05}
+acceptance: {f3_rel: 1.0e-3, slope_min: 0.9, slope_max: 1.1}

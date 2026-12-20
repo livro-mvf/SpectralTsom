@@ -1,0 +1,52 @@
+{
+  "case_id": "C06",
+  "latex_label": "tab:conv_A1",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "observed_L2_orders_gt_1.9": true
+  },
+  "manuscript_claims_revised": {
+    "second-order convergence for Psi, U, V (p ~ 2 from N = 16)": true,
+    "printed L2 errors reproduced (rel. diff < 1%)": true
+  },
+  "runs": [],
+  "command": "python3 C06_MMS_tab-conv-A1/run.py --profile production",
+  "model": {
+    "theta": 1.0,
+    "alpha": 0.75,
+    "rho": 0.25,
+    "beta": 1.0,
+    "phi": 0.25,
+    "sigma": 1.0,
+    "C_theta": 1.0,
+    "D_theta": 0.25,
+    "Lambda_theta": 1.3333333333333333,
+    "Lambda_c": 1.0,
+    "Lambda_r": 0.3333333333333333,
+    "p": 0.25,
+    "q": 0.0,
+    "dtau_micro": 0.75,
+    "h_micro_over_L": 1.224744871391589
+  },
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "f562200ee84c8c8b397825257756bb0e776b456272757a2e125220808116a8fd",
+  "output_sha256": {
+    "data/convergence_revised_production.csv": "84d2c24353f99768f3014dd7699d512c7f5c60763ec17861b87e27b22164588b",
+    "data/convergence_revised_smoke.csv": "42f76abdd87db3d0de9b0fe23ba790922bdf4df69fb391c9d780590fdf7298af",
+    "data/reconciliation_production.csv": "ee6ae01f3652686574eca8cd09c28012390388e2d1ba7e6213f8ead108586708",
+    "data/reconciliation_smoke.csv": "603a9260cc9bffa57106dfe0cf22b4c9fb2722ac28cab52bd5361ce4fedbd405",
+    "tables/tab_conv_A1_revised_production.csv": "7fd434b5a136a63455c78abe6b6f842a599da2830879ef4d82f587cec7d9ae77",
+    "tables/tab_conv_A1_revised_production.tex": "917ce7b667f02d766a2bdb2d7566163ee37bf1906be5a445d48876902be3e373",
+    "tables/tab_conv_A1_revised_smoke.csv": "44c31a6ee29008df77ef34ea8fdb6bb7a54d166a51a992bf6cfed8b43b548b59",
+    "tables/tab_conv_A1_revised_smoke.tex": "356aa8a10c09f7c6c795fd61f316b8305b326d8275607add40dce13cbeb5edff"
+  },
+  "generated_unix": 1791654129.985349
+}

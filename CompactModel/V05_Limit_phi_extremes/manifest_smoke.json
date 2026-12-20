@@ -1,0 +1,114 @@
+{
+  "case_id": "V05",
+  "latex_label": "ESM: limits phi -> 0 and phi -> 1",
+  "profile": "smoke",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "mass conserved": true,
+    "retained mass equals exact discrete solution": true,
+    "early second moment matches F3 (walls >= 5 sigma)": true,
+    "sign of min V predicted by the positivity criterion": true,
+    "phi = 1 - eps: distance to heat equation (D = 1) is O(eps)": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "phi_small_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.027189986,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_small_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.026826779,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_small_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.02665058,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_small_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.028865187,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_small_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.026864466,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_near_one_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.026109949,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_near_one_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.026868836,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_near_one_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.028730571,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_near_one_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.026175864,
+      "ksp_iterations_total": 1600
+    },
+    {
+      "run_id": "phi_near_one_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 1600,
+      "dtau_solver": 6.25e-06,
+      "wall_seconds": 0.028675936,
+      "ksp_iterations_total": 1600
+    }
+  ],
+  "command": "python3 V05_Limit_phi_extremes/run.py --profile smoke",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "17255d9c1340e7e1f4398dcfc8f18f0f2b2a6b8e220377177550e56561f43687",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "d000453cf975f35e66074ad60fd02137696fa3d00fe973f3445dffd2a18988d8",
+  "output_sha256": {
+    "data/limit_phi_extremes_smoke.csv": "e9827f004de7f7a5c22520a3afab083fac1a77c70dd614fd06f4a5b06456dbc2",
+    "tables/tab_limit_phi_extremes_smoke.csv": "0e7da19fcdc33e9e3eaa607547cb42bab1982a7d538f74e4bc6fad5dff23c0a7",
+    "tables/tab_limit_phi_extremes_smoke.tex": "fc35d8e6a8bed7e5b2d2781d7a927a83b1fc4b0250a8519dfae019a3cf8ae948",
+    "figures/fig_limit_phi_extremes_smoke.pdf": "7f29fd8273a96ee687f6d6be09a198ed12adb6f56bfedc0702eee14e65bcdadf",
+    "figures/fig_limit_phi_extremes_smoke.png": "1b90aec270114c791842773cc292e53b6a6e59d01db882f6228b1c9604486b7d"
+  },
+  "generated_unix": 1791659684.6250913
+}

@@ -1,0 +1,42 @@
+# MMS1TSOMCompact configuration.
+# Paths are relative to this file. Run with another file:
+#   MMS1TSOMCompact /path/to/other.yaml
+output_dir: Saida
+
+# [2] MMS convergence. dt = cdt * h^2, so implicit Euler is O(h^2) too.
+# Each model takes alpha, rho, theta and exactly one of lambda / dtau.
+mms:
+  tf: 0.1
+  cdt: 0.1024
+  nx_list: [16, 32, 64, 128]
+  min_order: 1.8
+  models:
+    - {name: A_theta0,  alpha: 0.75, rho: 0.25, theta: 0.0, lambda: 2.0}
+    - {name: S_theta05, alpha: 0.30, rho: 0.40, theta: 0.5, lambda: 5.0}
+    - {name: B_theta1,  alpha: 0.50, rho: 0.20, theta: 1.0, dtau: 0.035}
+
+# [3] No-flux Gaussian pulse, fully mobile at t = 0.
+conservation:
+  nx: 128
+  alpha: 0.6
+  rho: 0.3
+  lambda: 10.0
+  thetas: [0.0, 0.5, 1.0]
+  pulse: {center: 0.4, width: 0.05}
+  stage1: {dt: 1.0e-3, steps: 500}    # mass checked after this stage
+  stage2: {dt: 1.0e-2, steps: 1500}   # mass and equilibrium checked at the end
+  mass_tolerance: 1.0e-10             # relative; round-off accumulates over the solves
+  equilibrium_tolerance: 1.0e-8       # relative to the mean
+
+# [4] Fickian limit from local equilibrium, Psi0 = 1 + eps cos(pi x).
+# theta = 1 would repeat theta = 0 (C_0 = C_1).
+fickian:
+  nx: 128
+  dt: 1.0e-5
+  steps: 10000
+  eps: 0.1
+  alpha: 0.5
+  rho: 0.25
+  thetas: [0.0, 0.5]
+  lambdas: [10.0, 100.0, 1000.0]
+  max_ratio: 0.05                     # error(last lambda) < max_ratio * error(first)

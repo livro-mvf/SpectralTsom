@@ -1,0 +1,113 @@
+# Phase F: imitation without noise. Quantities of Eq. (12), everything mobile at t = 0, no walls.
+# m and X are fitted separately; in m, D is not a parameter. E = max_k |model(t_k)/generator(t_k) - 1|.
+seed: 20261216                     # std::mt19937_64; one seed per fit drawn from it in a fixed order
+threads: 0                         # 0: all hardware threads (the result does not depend on it)
+laplace_nodes: 32                  # Talbot contour, as in Phases C and E
+time_points: 40                    # instants equally spaced in log t, L decades from t0
+
+bounds:                            # natural logarithms
+  log_rate: [-14, 9]               # ln a_i, ln b_i
+  log_D: [-5, 5]
+  log_k: [-14, 9]                  # fractional ln ka, ln kb
+  gamma: [0.05, 1.0]
+  log_ka_truncated: [-14, 14]
+  nu: [-2, 3]
+  log_bmin: [-18, 9]
+  log_bmax: [-18, 12]              # with bmax > bmin
+
+fit:
+  starts_batch: 20                 # starting points per batch
+  max_starts: 100                  # more batches while E > certify_above and the certificate fails
+  lm_iterations: 200               # 1. Levenberg-Marquardt on the relative error
+  lawson_iterations: 40            # 2. Lawson: w_k <- w_k (|r_k|/max|r| + lawson_floor), normalised
+  lawson_lm_iterations: 50
+  lawson_floor: 1.0e-3
+  slsqp_repeats: 4                 # 3. SLSQP (NLopt): min e s.t. |r_k|/E <= e, repeated while it improves
+  slsqp_max_evaluations: 200
+  slsqp_constraint_tolerance: 1.0e-9   # in units of the rescaled e
+  slsqp_xtol_rel: 1.0e-9
+  slsqp_ftol_rel: 1.0e-9
+  slsqp_e_max: 10.0                # e in [0, slsqp_e_max], starting at 1
+  slsqp_finite_difference_step: 1.0e-5   # constraint gradients, central differences
+  certify_above: 1.0e-4
+  extreme_fraction: 0.98           # certificate: alternating signs among |r_k| > 0.98 E
+  finite_difference_step: 1.0e-6   # LM Jacobian, central differences, relative to max(1, |p|)
+  truncated_bins: 256              # equal intervals in log b
+
+F0:
+  closed_form:                     # N = 1: m = phi + (1-phi) e^(-lambda t), X = 2D[phi t + (1-phi)(1-e^(-lambda t))/lambda]
+    a: 1.0
+    b: 1.0
+    D: 1.0
+    t_min: 0.01
+    t_max: 1000.0
+    t_count: 41
+    tolerance: 1.0e-10             # max relative error
+  solver:                          # variance of u+v (final - initial) against X of Eq. (12)
+    gamma: 0.7
+    ka: 1.0
+    kb: 1.0
+    D: 1.0e-3
+    N: 256
+    sigma: 0.02
+    center: 0.5
+    t_end: 1.0
+    steps: [64, 128, 256, 512, 1024]
+    expected_order: 1.0
+    order_tolerance: 0.1
+
+F1:                                # fractional generators
+  D: 1.0
+  kb: 1.0
+  gammas: [0.5, 0.7, 0.9]
+  kas: [0.3, 1.0, 3.0]
+  t0: [0.1]
+  L: [1, 2, 3, 4]
+  models: [fick, rates1, rates2, rates3, truncated]
+
+F2:
+  D: 1.0
+  kb: 1.0
+  gammas: [0.7]
+  kas: [1.0]
+  t0: [0.01, 1.0]
+  L: [2]
+  models: [fick, rates1, rates2, rates3, truncated]
+
+F3:                                # N-rate generators
+  D: 1.0
+  generators:
+    a: {a: [1.0], b: [1.0]}
+    b: {a: [0.5, 0.5], b: [1.0, 0.1]}
+    c: {a: [0.5, 0.5], b: [1.0, 0.01]}
+    d: {a: [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], b: [1.0, 0.1, 0.01]}
+  t0: [0.1]
+  L: [1, 2, 3, 4]
+  models: [fractional]
+  models_up_to_generator: true     # plus N = 1 .. N of the generator
+
+criteria:
+  certify_above: 1.0e-4            # N = 1, 2, 3 with E above this: certified
+  monotone_factor: 1.001           # E(N+1) <= 1.001 E(N) whenever E(N) > monotone_above
+  monotone_above: 1.0e-5
+  self_fit: 1.0e-5                 # F3 generator fitted by itself
+  self_fit_strict: 1.0e-9
+  self_fit_strict_from_L: 3
+  gamma_one_generator: "a:"        # fractional fitted to (a): gamma = 1
+  gamma_one_tolerance: 1.0e-6
+  planted_L: 4                     # planted error: generator kb x planted_factor after the fit of (a)
+  planted_factor: 1.01
+  planted_min_E: 1.0e-4
+
+slsqp_test:                        # stage 3 alone from the round-1 parameters (E = 9.339e-4, 2 alternations)
+  gamma: 0.5
+  ka: 0.3
+  kb: 1.0
+  D: 1.0
+  quantity: X
+  t0: 0.1
+  L: 3
+  model: rates3
+  start: [0.061197426108363255, 0.12222021048287254, 0.036941745410534514, 0.0087159014554505903,
+          0.11134475897844204, 1.0123378356373052, 0.99678719229077473]   # a1 b1 a2 b2 a3 b3 D
+  max_E: 9.05e-4                   # and certified

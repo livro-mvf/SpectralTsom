@@ -1,0 +1,59 @@
+program: frac_phase_e
+config_file: /home/jflavio/Programas/AnomalousDiffusion/fractional/cases/phaseE/config.yaml
+input:
+  difference_tolerance: 1.0e-11
+  mass_tolerance: 1.0e-12
+  order_tolerance: 0.1
+  laplace_nodes: 32
+  pulse: {center: 0.5, sigma: 0.12, mass: 1.0}
+  E1:
+    sigma: 0.6
+    phi: 0.5
+    theta: 0.5
+    dtau_l: 0.01
+    N: 128
+    dt: 1.0e-4
+    t_end: 0.1
+  E2:
+    D: 0.7
+    a: [0.2, 0.3, 0.5]
+    b: [1.0, 1.0, 1.0]
+    a_single: [1.0]
+    b_single: [1.0]
+    N: 128
+    dt: 1.0e-3
+    t_end: 1.0
+  E3:
+    b: [1.0, 0.1]
+    E3a: {a: [0.5, 0.5]}
+    E3b: {a: [0.3, 0.7]}
+    times: [1.0, 10.0]
+    steps: [64, 128, 256, 512, 1024]
+    N: 8
+    exact_tolerance: 1.0e-10
+  E4:
+    gamma: 0.7
+    b_min: 1.0e-6
+    b_max: 1.0e5
+    per_decade: [1, 2, 4]
+    checked_per_decade: [2, 4]
+    t_min: 0.1
+    t_max: 1000.0
+    t_count: 41
+    relative_tolerance: 0.01
+  E5:
+    nu: [0.7, 1.0, 1.5]
+    ka: 1.0
+    b_min: 1.0e-3
+    b_max: 10.0
+    per_decade: [8, 16]
+    capacity_tolerance: 1.0e-12
+    t_min: 0.1
+    t_max: 1000.0
+    t_count: 41
+    mobile_change_tolerance: 1.0e-3
+    retention_tolerance: 0.01
+    quadrature_intervals: 20000
+    scheme_times: [1.0, 10.0]
+    steps: [256, 512, 1024]
+    N: 8

@@ -1,0 +1,14 @@
+# C10 — Group B (text claim in Text/08 §(a), no table): variance of Psi for alpha = rho, Psi0 = sin^2, V0 = 0.
+# Text: at tau = 0.1 sigma^2 in {0.0827, 0.0814, 0.0794, 0.0763} for alpha in {0.2, 0.3, 0.4, 0.5};
+# all converge to 1/12 ~ 0.0833. Lambda_c = Lambda_r = 2 (consistent with rho/alpha = 1).
+# Legacy code (NewPaperPsiV Group B): N = 256, tau_f = 5, C = 0.5 (text default says 0.1024). Revised uses legacy settings.
+case_id: C10
+latex_label: "(text) Group B"
+common: {theta: 1.0, lambda_c: 2.0, tau_final: 5.0, C: 0.5, sample_times: [0.1, 0.5, 1.0, 5.0]}
+alphas: {B1: 0.2, B2: 0.3, B3: 0.4, B4: 0.5}
+profiles:
+  smoke: {N: 64, tau_final: 0.5, sample_times: [0.1, 0.5]}
+  production: {N: 256}
+historical:
+  legacy_profiles: ../programs/newpaper/Saida/GroupB_profiles.csv
+  printed_tau_0_1: {B1: 0.0827, B2: 0.0814, B3: 0.0794, B4: 0.0763}

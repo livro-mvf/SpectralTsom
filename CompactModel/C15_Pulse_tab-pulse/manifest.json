@@ -1,0 +1,61 @@
+{
+  "case_id": "C15",
+  "latex_label": "tab:pulse",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "mass_conserved": true,
+    "second_moment_matches_identity_F3": true,
+    "mesh_time_independence": true,
+    "historical_legacy_reproduces_legacy_csv": true,
+    "q1_zero_cases_sign_independent": true
+  },
+  "manuscript_claims_revised": {
+    "P2: eps_F(1-alpha) decreases as q1 decreases": true,
+    "positivity min Psi>0, min U>0, min V>=0 over all steps": true,
+    "P3: variance identical across Lambda_c": true,
+    "P3: centre ratio increases with Lambda_c": true,
+    "Psi spreads with D_eff = 1-alpha (variance within 0.5% of Fick 1-alpha)": true
+  },
+  "command": "python3 C15_Pulse_tab-pulse/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "2f5574ee4ac3054b4195db4ff2bf40aca9dbee6efd37dbf2bab074a8ff5297b6",
+  "output_sha256": {
+    "data/independence_production.csv": "64cbcd37a11b68b3f5924b2264aad7fd8b65defdcef9c0616b161317d0d0f043",
+    "data/independence_smoke.csv": "5f539ba7dcaecf41ef73c91d3d67bc5dbe6f1fdb5f269dabb375ace5279ca556",
+    "data/profile_final_P1a_production.csv": "9534cb8122688c120b140d666471d7dcd52fff53481ebf3f642b30ec3fa2668c",
+    "data/profile_final_P1a_smoke.csv": "a2d21429925ace0a192ac43699e34533bd5942ee47be38fca2fc780713287b02",
+    "data/profile_final_P1b_production.csv": "931f94d715eaeaeca1b779631ea7bb529917b7dea8dcadae18991a109ffc9979",
+    "data/profile_final_P1b_smoke.csv": "df44c30560bd52d762b1b4e0ce179617f9f88e9fdde64b0c098faf8ec648e363",
+    "data/profile_final_P1c_production.csv": "8415a7209973eb3c3060f9e28b6b72ddc4af0b222244c42c492d9eb470918029",
+    "data/profile_final_P1c_smoke.csv": "794520746014c2071dfaa27dbe9d0e65659a72d205bb3eed8322aba500c875f7",
+    "data/profile_final_P2a_production.csv": "7f70b684d13071c1429c054258a138a3bce2522dec71e9e0b774dc4e58fce501",
+    "data/profile_final_P2a_smoke.csv": "b78324cfbc12a3603ed40a8e0a11b29b2d2f6fe4ae02564f30212b2227eb73b6",
+    "data/profile_final_P2b_production.csv": "931f94d715eaeaeca1b779631ea7bb529917b7dea8dcadae18991a109ffc9979",
+    "data/profile_final_P2b_smoke.csv": "df44c30560bd52d762b1b4e0ce179617f9f88e9fdde64b0c098faf8ec648e363",
+    "data/profile_final_P2c_production.csv": "0cc3aca1e0ae4a69112a7d263b5064bd05250993a1c4cfd06b6b714faa62b92c",
+    "data/profile_final_P2c_smoke.csv": "724ce4713b91682045fa9362f013ec63fc3716c39b69f15063348c2af5921490",
+    "data/profile_final_P3a_production.csv": "0def81173c7ea9b7cd62b62a4e704b1fc86c4666f2e1c1f200c9356d82c98b8e",
+    "data/profile_final_P3a_smoke.csv": "098e08211d10404fab6a9411e99246e97cc664b5d8d6551a135b5a069270e222",
+    "data/profile_final_P3b_production.csv": "8415a7209973eb3c3060f9e28b6b72ddc4af0b222244c42c492d9eb470918029",
+    "data/profile_final_P3b_smoke.csv": "794520746014c2071dfaa27dbe9d0e65659a72d205bb3eed8322aba500c875f7",
+    "data/profile_final_P3c_production.csv": "5c7dc510227e0d6c3d695fda82456b4f89b32a7b3c46cf3a9ff4c1ac89a55aee",
+    "data/profile_final_P3c_smoke.csv": "4f9dce0390f96d5d1310db3c6ccb6dec07996ad30070baf078bee7d93ac9b308",
+    "data/pulse_historical_legacy_production.csv": "77276acff83980e0a1c79511e5a1b56a2f7da498ca8fd63148b9106b9e427d61",
+    "data/pulse_historical_legacy_smoke.csv": "850642430a7721cfc6b864f86b82d2c3ac3b94aa89740a9cf7f2167d5ba6eda5",
+    "data/pulse_revised_production.csv": "82f27bda62b0bd1b4ea185fa281e3cf0880102477224ad8a594cebddcc9a29c7",
+    "data/pulse_revised_smoke.csv": "cc4dad22c8f4bd26300a7d7ddede4dfeb1d1a2b98d02ae4a9007b3df6123e40a",
+    "tables/tab_pulse_revised_production.csv": "8357b967cc0d0acb88abe06b6809338493fab8583cd050f56d7de4d3d19f02c9",
+    "tables/tab_pulse_revised_production.tex": "6c8bd3a14b00c9e5a12fa388ed645553a40e086d50047e8bf7b7bdc6e872e11b",
+    "tables/tab_pulse_revised_smoke.csv": "3b3e08ca16937e7fe72ba71b942af2ccb41c16ef88c922f0828301c6ac469a48",
+    "tables/tab_pulse_revised_smoke.tex": "33d877775bf2cf7d25c483985108a384622efd88a1d765332214a8409445f4fa"
+  },
+  "generated_unix": 1791654144.5374622
+}

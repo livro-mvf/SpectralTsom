@@ -1,0 +1,132 @@
+{
+  "case_id": "V07",
+  "latex_label": "ESM: theta endpoints",
+  "profile": "smoke",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "theta0 psi: difference O(eps)": true,
+    "theta0 u: difference O(eps)": true,
+    "theta0 v: difference O(eps)": true,
+    "theta1 psi: difference O(eps)": true,
+    "theta1 u: difference O(eps)": true,
+    "theta1 v: difference O(eps)": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "ref_theta0",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.010503902,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "ref_theta1",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.011894743,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta0_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.010577188,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta0_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.010152102,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta0_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.009935203,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta0_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.010268847,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta0_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.009910248,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta1_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.010679615,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta1_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.01018931,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta1_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.010623118,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta1_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.010068227,
+      "ksp_iterations_total": 800
+    },
+    {
+      "run_id": "theta1_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 800,
+      "dtau_solver": 2.5e-05,
+      "wall_seconds": 0.010233706,
+      "ksp_iterations_total": 800
+    }
+  ],
+  "command": "python3 V07_Limit_theta_endpoints/run.py --profile smoke",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "17255d9c1340e7e1f4398dcfc8f18f0f2b2a6b8e220377177550e56561f43687",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "710f301c1fdb63cf50858b49a8c47ca59cc9213ac08a2186fb11564c063479bb",
+  "output_sha256": {
+    "data/limit_theta_endpoints_smoke.csv": "d65dd7b4b4c2e53b5507813e0061068015693f88c48e6c31d91488a4e3c6deff",
+    "data/slopes_smoke.csv": "27207796c3c89f0ff3c6415214ea4a3cb11bc2b3d901944709e5d9ad8ef1bcb4",
+    "tables/tab_limit_theta_endpoints_smoke.csv": "27207796c3c89f0ff3c6415214ea4a3cb11bc2b3d901944709e5d9ad8ef1bcb4",
+    "tables/tab_limit_theta_endpoints_smoke.tex": "82e8a4e89dd7bc5effeea7b86bfa52b92ece0e30568f585fdc65d745a6691357",
+    "figures/fig_limit_theta_endpoints_smoke.pdf": "861c187de0f49137893ede89f9927909004415a53ae1b24b321ccf65fe04f11e",
+    "figures/fig_limit_theta_endpoints_smoke.png": "a8e87fd95adf9feabd2bfc3ea3c56c8cffe6c739356c7ec5bc1d3684e724ec82"
+  },
+  "generated_unix": 1791659690.7682574
+}

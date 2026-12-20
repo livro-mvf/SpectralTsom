@@ -1,0 +1,59 @@
+program: frac_phase_j
+commit: "d10837af4e4948dc0dcb51b20001aeb6e992188e"
+compiler: "g++ 15.2.0"
+compiler_flags: " -O3 -DNDEBUG -O3"
+seed: 20261221
+threads: "24"
+wall_time_s: 0.050098278000000003
+status: passed
+checks:
+  - {name: "J1 theta=0: max |mass - 1| over 600 steps", measured: 1.6653345369377348e-15, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "J1 theta=0: smallest value of u and v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "J1 theta=0.5: max |mass - 1| over 600 steps", measured: 1.7763568394002505e-15, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "J1 theta=0.5: smallest value of u and v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "J1 theta=1: max |mass - 1| over 600 steps", measured: 1.5543122344752192e-15, expected: 0, tolerance: 9.9999999999999998e-13, passed: true}
+  - {name: "J1 theta=1: smallest value of u and v", measured: 0, expected: 0, tolerance: 0, passed: true}
+  - {name: "J2 theta=0: N = 1 against the F5 rule, max difference per node", measured: 8.1185058675714572e-16, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J2 theta=0: three equal states (alpha/3) against one, max difference per node", measured: 1.6653345369377348e-16, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J2 theta=0.3: N = 1 against the F5 rule, max difference per node", measured: 6.591949208711867e-16, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J2 theta=0.3: three equal states (alpha/3) against one, max difference per node", measured: 1.9428902930940239e-16, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J2 theta=1: N = 1 against the F5 rule, max difference per node", measured: 8.5348395018058909e-16, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J2 theta=1: three equal states (alpha/3) against one, max difference per node", measured: 1.6653345369377348e-16, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J3: 1/(1 + sum alpha/rho) against the stated value, relative", measured: 3.8000014246364344e-10, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "J3 theta=0: MSD growth per step after 20000 steps against 1/(1 + sum alpha/rho), relative", measured: 6.3682392692498979e-13, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "J3 theta=0.5: MSD growth per step after 20000 steps against 1/(1 + sum alpha/rho), relative", measured: 6.3682392692498979e-13, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "J3 theta=1: MSD growth per step after 20000 steps against 1/(1 + sum alpha/rho), relative", measured: 6.3682392692498979e-13, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "J4 theta=0: G = diag(1 - rho_i)", measured: 0, expected: 0, tolerance: 1.0000000000000001e-15, passed: true}
+  - {name: "J4 theta=0: sum of eigenvalues - trace of G", measured: 0, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J4 theta=0 k=1: |z| of S(k) against particles", measured: 0.83291778393216476, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J4 theta=0 k=10: |z| of S(k) against particles", measured: 0.48872865315812519, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J4 theta=0 k=100: |z| of S(k) against particles", measured: 0.044092204763605161, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J4 theta=0.5: sum of eigenvalues - trace of G", measured: 0, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J4 theta=0.5 k=1: |z| of S(k) against particles", measured: 0.70337861725825801, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J4 theta=0.5 k=10: |z| of S(k) against particles", measured: 0.20761358215862974, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J4 theta=0.5 k=100: |z| of S(k) against particles", measured: 0.22610514020266873, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J4 planted s_i = 1 - rho_i, theta=0.5 k=1: |z| detected", measured: 36.16437385130223, expected: 4.5, tolerance: 0, passed: true}
+  - {name: "J4 theta=1: G = diag(1 - rho_i)", measured: 0, expected: 0, tolerance: 1.0000000000000001e-15, passed: true}
+  - {name: "J4 theta=1: sum of eigenvalues - trace of G", measured: 0, expected: 0, tolerance: 1e-13, passed: true}
+  - {name: "J4 theta=1 k=1: |z| of S(k) against particles", measured: 1.6470391157588791, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J4 theta=1 k=10: |z| of S(k) against particles", measured: 0.73596843283216851, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J4 theta=1 k=100: |z| of S(k) against particles", measured: 0.86785025874595345, expected: 0, tolerance: 4.5, passed: true}
+  - {name: "J5: Laplace m against the stated value, relative", measured: 1.588871256785751e-10, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "J5: Laplace X/D against the stated value, relative", measured: 7.4296124807915476e-12, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "J5 theta=0: order of m at the last halving", measured: 0.99962813007609541, expected: 0.90000000000000002, tolerance: 0, passed: true}
+  - {name: "J5 theta=0: order of m at the last halving", measured: 0.99962813007609541, expected: 0, tolerance: 1.1000000000000001, passed: true}
+  - {name: "J5 theta=0: order of X/D at the last halving", measured: 0.99996885503978472, expected: 0.90000000000000002, tolerance: 0, passed: true}
+  - {name: "J5 theta=0: order of X/D at the last halving", measured: 0.99996885503978472, expected: 0, tolerance: 1.1000000000000001, passed: true}
+  - {name: "J5 theta=0.5: order of m at the last halving", measured: 0.9998157938515263, expected: 0.90000000000000002, tolerance: 0, passed: true}
+  - {name: "J5 theta=0.5: order of m at the last halving", measured: 0.9998157938515263, expected: 0, tolerance: 1.1000000000000001, passed: true}
+  - {name: "J5 theta=0.5: order of X/D at the last halving", measured: 1.0042478718248129, expected: 0.90000000000000002, tolerance: 0, passed: true}
+  - {name: "J5 theta=0.5: order of X/D at the last halving", measured: 1.0042478718248129, expected: 0, tolerance: 1.1000000000000001, passed: true}
+  - {name: "J5 theta=1: order of m at the last halving", measured: 0.99962813007609541, expected: 0.90000000000000002, tolerance: 0, passed: true}
+  - {name: "J5 theta=1: order of m at the last halving", measured: 0.99962813007609541, expected: 0, tolerance: 1.1000000000000001, passed: true}
+  - {name: "J5 theta=1: order of X/D at the last halving", measured: 1.0003152027352271, expected: 0.90000000000000002, tolerance: 0, passed: true}
+  - {name: "J5 theta=1: order of X/D at the last halving", measured: 1.0003152027352271, expected: 0, tolerance: 1.1000000000000001, passed: true}
+  - {name: "J6: Laplace m against the stated value, relative", measured: 7.5761619200420682e-13, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "J6: Laplace X/D against the stated value, relative", measured: 1.0133227590358729e-11, expected: 0, tolerance: 1.0000000000000001e-09, passed: true}
+  - {name: "J6 N=80 L=1e+13: |relative error| of m", measured: 0.00025840734381099573, expected: 0, tolerance: 0.00050000000000000001, passed: true}
+  - {name: "J6 N=80 L=1e+13: |relative error| of X/D", measured: 0.00013524124353803124, expected: 0, tolerance: 0.00050000000000000001, passed: true}
+  - {name: "J6 N=10 L=100000: |relative error| of m (few times are not enough)", measured: 0.046675022348325435, expected: 0.01, tolerance: 0, passed: true}

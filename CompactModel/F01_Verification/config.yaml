@@ -1,0 +1,21 @@
+# F01 — Verification and stability figure for the main text (provisional label fig:verification).
+# Panel (a): revised MMS convergence (L2 error of Psi vs N) for the five manuscript sets, imported from
+#            C01-C03 (Text/07: P1-P3) and C06-C07 (Text/08: A1, A2). Replaces the five convergence tables.
+# Panel (b): discrete free energy F^h(tau)/F^h(0) for theta in {0, 1/4, 1/2, 3/4, 1} from C05 (revised model,
+#            alpha = 0.2, rho = 0.3, dtau_micro = 0.1, N = 256), tending to (2/3) phi for every ordering.
+#            Replaces the theta != 1 stability section, Table G and case G3.
+# Only verified production outputs are read (PASS manifests); their SHA-256 are recorded. No simulation here.
+case_id: F01
+latex_label: "provisional fig:verification"
+profile_source: production
+mms_sets:
+  P1: {case: C01_MMS_tab-mms-P1, file: data/convergence_revised_production.csv}
+  P2: {case: C02_MMS_tab-mms-P2, file: data/convergence_revised_production.csv}
+  P3: {case: C03_MMS_tab-mms-P3, file: data/convergence_revised_production.csv}
+  A1: {case: C06_MMS_tab-conv-A1, file: data/convergence_revised_production.csv}
+  A2: {case: C07_MMS_tab-conv-A2, file: data/convergence_revised_production.csv}
+energy:
+  case: C05_Stability_theta
+  thetas: [0.0, 0.25, 0.5, 0.75, 1.0]
+  run_pattern: runs/production_theta{theta}/out/diagnostics.csv
+  phi: 0.6

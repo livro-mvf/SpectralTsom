@@ -1,0 +1,58 @@
+program: frac_phase_c
+config_file: /home/jflavio/Programas/AnomalousDiffusion/fractional/cases/phaseC/config.yaml
+input:
+  coefficients: {D: 0.7, ka: 2.0, kb: 3.0}
+  order_tolerance: 0.1
+  mass_residual_tolerance: 1.0e-12
+  laplace:
+    nodes: 32
+    check_nodes: 48
+    tolerance: 1.0e-10
+  C1:
+    gammas: [0.3, 0.5, 0.7, 0.9, 1.0]
+    modes: [0, 1, 2, 4]
+    times: [0.01, 0.1, 1.0]
+    N: 256
+    steps: [64, 128, 256, 512, 1024]
+    expected_order: 1.0
+  C2:
+    modes: [0, 1, 2, 4]
+    times: [0.01, 0.1, 1.0]
+    N: 256
+    steps: [64, 128, 256, 512, 1024]
+    expected_order: 1.0
+    laplace_tolerance: 1.0e-10
+  C3:
+    u0: 0.0
+    v0: 1.0
+    gammas: [0.3, 0.5, 0.7, 0.9, 1.0]
+    modes: [0, 1, 2, 4]
+    times: [0.01, 0.1, 1.0]
+    N: 256
+    steps: [64, 128, 256, 512, 1024]
+    expected_order_uncorrected: {c: 0, g: 1}
+    expected_order_corrected: 1.0
+    fit_deviation_tolerance: 0.02
+    corrected_Cg_ratio_tolerance: 0.05
+  C4:
+    gammas: [0.3, 0.5, 0.7, 0.9, 1.0]
+    center: 0.5
+    sigma: 0.02
+    N: 256
+    steps: 1024
+    t_end: 1.0
+    mass_tolerance: 1.0e-12
+  C5:
+    gamma: 0.5
+    N: 256
+    t_end: 1.0
+    steps: [1024, 2048, 4096, 8192]
+    expected_exponent: 2.0
+    exponent_tolerance: 0.1
+  C6:
+    gamma: 0.7
+    modes: [0, 1]
+    t_end: 1.0
+    N: 256
+    steps: [64, 128, 256, 512, 1024]
+    expected_order: 1.0

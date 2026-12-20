@@ -1,0 +1,78 @@
+{
+  "case_id": "V06",
+  "latex_label": "ESM: fast-exchange limit",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "mass conserved": true,
+    "deviation from Fick(phi) is O(dtau_micro) (slope)": true,
+    "no oscillation (mode amplitude strictly decreasing)": true,
+    "operator condition number finite and moderate (< 1e8)": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "dtau0.01",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.014059718,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "dtau0.001",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.017815318,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "dtau0.0001",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.015285055,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "dtau1e-05",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.020182882,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "dtau1e-06",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.014179868,
+      "ksp_iterations_total": 1000
+    }
+  ],
+  "command": "python3 V06_Limit_fast_exchange/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "17255d9c1340e7e1f4398dcfc8f18f0f2b2a6b8e220377177550e56561f43687",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "f084f132a9815a9ca0bbda86c9dc58d0e2cfaf027acd4cd3321989bdbe1d4992",
+  "output_sha256": {
+    "data/limit_fast_exchange_production.csv": "b315994078acb60332a71539d5262526885a012ce44cbae5eec4c7c985a0b79c",
+    "data/limit_fast_exchange_smoke.csv": "b315994078acb60332a71539d5262526885a012ce44cbae5eec4c7c985a0b79c",
+    "tables/tab_limit_fast_exchange_production.csv": "9acc532ffcbce950a89110916f8058c41b9d319bf51b3032eb344cad3974af85",
+    "tables/tab_limit_fast_exchange_production.tex": "e6b04a8ebb7f30bea430590f5afdbe095af44e0a603393543e33aeb68e3fed5d",
+    "tables/tab_limit_fast_exchange_smoke.csv": "9acc532ffcbce950a89110916f8058c41b9d319bf51b3032eb344cad3974af85",
+    "tables/tab_limit_fast_exchange_smoke.tex": "70e32ea0980d5d7a734468ab9fe072257328965dd47ccce91f89037fb653e1d9",
+    "figures/fig_limit_fast_exchange_production.pdf": "3a05d04d2ba87f67f5f4b2b5cd8ccc37fe6aae9f92e245a8df58c9986efae4ef",
+    "figures/fig_limit_fast_exchange_production.png": "9ba92dc22e819fec34039d9457fa11cfee87b84f0781bdf9d0ce7208826ee0c5",
+    "figures/fig_limit_fast_exchange_smoke.pdf": "dd42d5a0ab50bbec52be44376a9edaa10d06c57a8b79cffbf6411c4126dd2253",
+    "figures/fig_limit_fast_exchange_smoke.png": "9ba92dc22e819fec34039d9457fa11cfee87b84f0781bdf9d0ce7208826ee0c5"
+  },
+  "generated_unix": 1791659640.1719606
+}

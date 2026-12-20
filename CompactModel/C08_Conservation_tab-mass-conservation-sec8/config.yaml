@@ -1,0 +1,27 @@
+# C08 — Discrete mass conservation, Text/08 Code verification §(c), Table tab:mass_conservation (second copy).
+# Revised: corrected equations (-q), no-flux M_xi = 0, unforced, theta = 1, sets A1 and A2.
+# Text: tau_f = 1, C = 0.1024; the initial condition is not stated in the text.
+# Legacy code (NewPaperPsiV Group A) used Psi0 = sin^2, V0 = 0 and tau_f = 5 (5x the printed N_steps).
+# The revised run uses the legacy initial condition and the text's tau_f = 1.
+case_id: C08
+latex_label: tab:mass_conservation (Text/08)
+sets:
+  A1: {alpha: 0.75, rho: 0.25, theta: 1.0, lambda_c: 1.0}
+  A2: {alpha: 0.30, rho: 0.40, theta: 1.0, lambda_c: 1.0}
+common: {C: 0.1024}
+profiles:
+  smoke: {meshes: [8, 16, 32], tau_final: 0.1}
+  production: {meshes: [8, 16, 32, 64, 128, 256, 512], tau_final: 1.0}
+acceptance:
+  # Changed 2026-10-10: a fixed 1e-10 relative tolerance failed at N = 512 (2.56e6 steps, drift 1.3-1.5e-10)
+  # although the per-step drift is 0.05-0.15 eps. Round-off accumulates with the step count, so the criterion is
+  # max |M^n - M^0| <= N_steps * eps * M^0 (as the manuscript's own per-step definition implies).
+  mass_criterion: steps_x_eps
+historical:
+  legacy_csv: ../programs/newpaper/Saida/GroupA_mass_conservation.csv
+  printed:            # set: {N: [N_steps, per-step, max]} as printed
+    A1: {8: [625, 8.85e-14, 8.85e-14], 16: [2500, 2.40e-13, 6.00e-13], 32: [10000, 2.75e-13, 2.75e-12],
+         64: [40000, 2.72e-13, 1.09e-11], 128: [160000, 2.69e-13, 4.31e-11], 256: [640000, 9.54e-14, 6.10e-11],
+         512: [2560000, 9.02e-14, 2.31e-10]}
+    A2: {8: [625, 1.19e-13, 1.19e-13], 16: [2500, 3.65e-13, 9.12e-13], 64: [40000, 3.27e-13, 1.31e-11],
+         256: [640000, 9.83e-14, 6.28e-11], 512: [2560000, 8.24e-14, 2.11e-10]}

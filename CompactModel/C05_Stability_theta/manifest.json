@@ -1,0 +1,87 @@
+{
+  "case_id": "C05",
+  "latex_label": "(text) Stability for theta != 1",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "revised_all_thetas_completed": true,
+    "revised_mass_conserved": true,
+    "spectral_derived_stable_all_theta": true,
+    "legacy_plus_q_energy_increases_theta_half": true,
+    "legacy_plus_q_reproduces_divergence_theta_half": true,
+    "revised_energy_ratio_matches_2phi_over_3": true
+  },
+  "manuscript_claims_revised": {
+    "theta = 1/2 diverges (energy increase, overflow by tau ~ 0.01)": false,
+    "theta = 1 is the only stable splitting": false,
+    "reducing dtau by 4 delays (does not prevent) the divergence [legacy +q only]": true
+  },
+  "runs": [
+    {
+      "run_id": "theta0.0",
+      "stop_reason": "completed",
+      "steps_done": 3276800,
+      "dtau_solver": 1.52587890625e-06,
+      "wall_seconds": 85.141539088,
+      "ksp_iterations_total": 3276800
+    },
+    {
+      "run_id": "theta0.25",
+      "stop_reason": "completed",
+      "steps_done": 3276800,
+      "dtau_solver": 1.52587890625e-06,
+      "wall_seconds": 94.719237565,
+      "ksp_iterations_total": 3276800
+    },
+    {
+      "run_id": "theta0.5",
+      "stop_reason": "completed",
+      "steps_done": 3276800,
+      "dtau_solver": 1.52587890625e-06,
+      "wall_seconds": 92.304957465,
+      "ksp_iterations_total": 3276800
+    },
+    {
+      "run_id": "theta0.75",
+      "stop_reason": "completed",
+      "steps_done": 3276800,
+      "dtau_solver": 1.52587890625e-06,
+      "wall_seconds": 78.387928586,
+      "ksp_iterations_total": 3276800
+    },
+    {
+      "run_id": "theta1.0",
+      "stop_reason": "completed",
+      "steps_done": 3276800,
+      "dtau_solver": 1.52587890625e-06,
+      "wall_seconds": 71.887826488,
+      "ksp_iterations_total": 3276800
+    }
+  ],
+  "command": "python3 C05_Stability_theta/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "0f780fe43b759382da08a53ab04503723342f470be237be4895d5c895b7e763f",
+  "output_sha256": {
+    "data/legacy_divergence_production.csv": "730687f3edd7f8e8b14725fe7f66d11cee1e2f7b014e50d56b5a6262131b9ff9",
+    "data/legacy_divergence_smoke.csv": "c78e929c6b1fb48ac612f2da34d14c7aa073702c30b87f8920a1d350dce0af42",
+    "data/revised_runs_production.csv": "87984e8e6797ab2d1dc0df9cf66be0509ee8b7adec3d3b35d5d8e3b8642ff6a2",
+    "data/revised_runs_smoke.csv": "0978fa038b09bfe974431777ac547088fb45fdd8fdef907264bb3f2168a626be",
+    "data/spectral_production.csv": "ff3743c6cf857dfb5892a83208aac217ab6a3d3bf1029a94d31732590b994329",
+    "data/spectral_smoke.csv": "309467d7a84e098ffba9da4882983a27890cce5d276ef654499be4781d6e89b3",
+    "tables/tab_stability_revised_production.csv": "92c27cc01880c8222e2ecadceb380bc32128517847f09fb02c691bdba965de01",
+    "tables/tab_stability_revised_production.tex": "54ed90832d7cbf70093944fb67e2db8138a7d723495495abf69479769dadbf2c",
+    "tables/tab_stability_revised_smoke.csv": "f6870237a726965b15accc38e6e2e603748db98fff6768ca6c46086451725d55",
+    "tables/tab_stability_revised_smoke.tex": "872470029cc57cd5b3beead52275ad4bd79d9b1728e3e75e75165657dfd0b633",
+    "figures/fig_stability_production.pdf": "ec253034de7a6baa1e891962da0c132577bf526c517f744f756f3e6d17dbc6ad",
+    "figures/fig_stability_production.png": "27d5e21b51dda53c6fb2219f1c9bf515e31a411746c787b52f050ff973a9e398",
+    "figures/fig_stability_smoke.pdf": "281c905b9ebeb5a98bf4ec5a9f7567f642fcc50dcbf9b6bc9d88f097294383aa",
+    "figures/fig_stability_smoke.png": "7a1c1643d0d0c4e36e472cbc4cf8db68b222c5c174d6c248f23181beacf4cf9d"
+  },
+  "generated_unix": 1791654129.2670822
+}

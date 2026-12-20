@@ -1,0 +1,105 @@
+program: frac_phase_f
+config_file: /home/jflavio/Programas/AnomalousDiffusion/fractional/cases/phaseF/config.yaml
+input:
+  seed: 20261216
+  threads: 0
+  laplace_nodes: 32
+  time_points: 40
+  bounds:
+    log_rate: [-14, 9]
+    log_D: [-5, 5]
+    log_k: [-14, 9]
+    gamma: [0.05, 1.0]
+    log_ka_truncated: [-14, 14]
+    nu: [-2, 3]
+    log_bmin: [-18, 9]
+    log_bmax: [-18, 12]
+  fit:
+    starts_batch: 20
+    max_starts: 100
+    lm_iterations: 200
+    lawson_iterations: 40
+    lawson_lm_iterations: 50
+    lawson_floor: 1.0e-3
+    slsqp_repeats: 4
+    slsqp_max_evaluations: 200
+    slsqp_constraint_tolerance: 1.0e-9
+    slsqp_xtol_rel: 1.0e-9
+    slsqp_ftol_rel: 1.0e-9
+    slsqp_e_max: 10.0
+    slsqp_finite_difference_step: 1.0e-5
+    certify_above: 1.0e-4
+    extreme_fraction: 0.98
+    finite_difference_step: 1.0e-6
+    truncated_bins: 256
+  F0:
+    closed_form:
+      a: 1.0
+      b: 1.0
+      D: 1.0
+      t_min: 0.01
+      t_max: 1000.0
+      t_count: 41
+      tolerance: 1.0e-10
+    solver:
+      gamma: 0.7
+      ka: 1.0
+      kb: 1.0
+      D: 1.0e-3
+      N: 256
+      sigma: 0.02
+      center: 0.5
+      t_end: 1.0
+      steps: [64, 128, 256, 512, 1024]
+      expected_order: 1.0
+      order_tolerance: 0.1
+  F1:
+    D: 1.0
+    kb: 1.0
+    gammas: [0.5, 0.7, 0.9]
+    kas: [0.3, 1.0, 3.0]
+    t0: [0.1]
+    L: [1, 2, 3, 4]
+    models: [fick, rates1, rates2, rates3, truncated]
+  F2:
+    D: 1.0
+    kb: 1.0
+    gammas: [0.7]
+    kas: [1.0]
+    t0: [0.01, 1.0]
+    L: [2]
+    models: [fick, rates1, rates2, rates3, truncated]
+  F3:
+    D: 1.0
+    generators:
+      a: {a: [1.0], b: [1.0]}
+      b: {a: [0.5, 0.5], b: [1.0, 0.1]}
+      c: {a: [0.5, 0.5], b: [1.0, 0.01]}
+      d: {a: [0.3333333333333333, 0.3333333333333333, 0.3333333333333333], b: [1.0, 0.1, 0.01]}
+    t0: [0.1]
+    L: [1, 2, 3, 4]
+    models: [fractional]
+    models_up_to_generator: true
+  criteria:
+    certify_above: 1.0e-4
+    monotone_factor: 1.001
+    monotone_above: 1.0e-5
+    self_fit: 1.0e-5
+    self_fit_strict: 1.0e-9
+    self_fit_strict_from_L: 3
+    gamma_one_generator: "a:"
+    gamma_one_tolerance: 1.0e-6
+    planted_L: 4
+    planted_factor: 1.01
+    planted_min_E: 1.0e-4
+  slsqp_test:
+    gamma: 0.5
+    ka: 0.3
+    kb: 1.0
+    D: 1.0
+    quantity: X
+    t0: 0.1
+    L: 3
+    model: rates3
+    start: [0.061197426108363255, 0.12222021048287254, 0.036941745410534514, 0.0087159014554505903, 0.11134475897844204, 1.0123378356373052, 0.99678719229077473]
+    max_E: 9.05e-4

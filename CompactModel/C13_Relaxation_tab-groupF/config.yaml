@@ -1,0 +1,14 @@
+# C13 — Group F, Table tab:groupF: relaxation of the centre retained fraction from a fully mobile state.
+# The text gives only the equilibrium fraction 0.6; the parameters come from the legacy code:
+# alpha = 0.42, rho = 0.28, Lambda_c = 2, Lambda_r = 4/3, N = 256, tau_f = 5, C = 0.5, Psi0 = sin^2.
+# The legacy code also ran initial fractions V0/Psi0 = 0.3 and 1.0 (not in the manuscript); they are kept here.
+case_id: C13
+latex_label: tab:groupF
+common: {theta: 1.0, alpha: 0.42, rho: 0.28, lambda_c: 2.0, tau_final: 5.0, C: 0.5, sample_times: [1.0, 2.0, 5.0]}
+initial_fractions: [0.0, 0.3, 1.0]
+profiles:
+  smoke: {N: 64}
+  production: {N: 256}
+historical:
+  legacy_csv: ../programs/newpaper/Saida/GroupF_initial_partitions.csv
+  printed: {0.0: 0.000, 1.0: 0.631, 2.0: 0.600, 5.0: 0.600}     # centre ratio at tau, initial fraction 0

@@ -1,0 +1,84 @@
+{
+  "case_id": "F01",
+  "latex_label": "provisional fig:verification",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "C01_MMS_tab-mms-P1 production manifest PASS": true,
+    "C02_MMS_tab-mms-P2 production manifest PASS": true,
+    "C03_MMS_tab-mms-P3 production manifest PASS": true,
+    "C06_MMS_tab-conv-A1 production manifest PASS": true,
+    "C07_MMS_tab-conv-A2 production manifest PASS": true,
+    "C05_Stability_theta production manifest PASS": true,
+    "theta=0: F(tau_f)/F(0) = (2/3) phi within 1e-8": 1.0,
+    "theta=0.25: F(tau_f)/F(0) = (2/3) phi within 1e-8": 1.0,
+    "theta=0.5: F(tau_f)/F(0) = (2/3) phi within 1e-8": 1.0,
+    "theta=0.75: F(tau_f)/F(0) = (2/3) phi within 1e-8": 1.0,
+    "theta=1: F(tau_f)/F(0) = (2/3) phi within 1e-8": 1.0,
+    "all MMS finest-pair orders > 1.99": true
+  },
+  "finest_orders_L2_psi": {
+    "P1": 1.9999962223965508,
+    "P2": 1.99999627487189,
+    "P3": 1.9999963494273485,
+    "A1": 2.000001453666008,
+    "A2": 1.999995755137192
+  },
+  "sources": {
+    "C01_MMS_tab-mms-P1/data/convergence_revised_production.csv": {
+      "sha256": "3b094ca918005d4d40a774ce6673b753ec775c751fb3632ef37b3e25c62f9364",
+      "source_manifest_status": "PASS"
+    },
+    "C02_MMS_tab-mms-P2/data/convergence_revised_production.csv": {
+      "sha256": "861fc4d10e64caabdb27c147a9089804c53b4e9a092c8f8648f9e49713134990",
+      "source_manifest_status": "PASS"
+    },
+    "C03_MMS_tab-mms-P3/data/convergence_revised_production.csv": {
+      "sha256": "fc08c7066a2745bcfe74c5d4b6c3b56606abb4ea64efdb1e38b0976f86d7216d",
+      "source_manifest_status": "PASS"
+    },
+    "C06_MMS_tab-conv-A1/data/convergence_revised_production.csv": {
+      "sha256": "84d2c24353f99768f3014dd7699d512c7f5c60763ec17861b87e27b22164588b",
+      "source_manifest_status": "PASS"
+    },
+    "C07_MMS_tab-conv-A2/data/convergence_revised_production.csv": {
+      "sha256": "22813056214354ecef39d7e55492896c3c836e36e8efd3c264cbc02add3a07b4",
+      "source_manifest_status": "PASS"
+    },
+    "C05_Stability_theta/runs/production_theta0.0/out/diagnostics.csv": {
+      "sha256": "bb1570f23dbd51acb5496718c12aeb8948c88bfb6c4d0ea4f09eb3f450127241",
+      "source_manifest_status": "PASS"
+    },
+    "C05_Stability_theta/runs/production_theta0.25/out/diagnostics.csv": {
+      "sha256": "e44204bd3fef645f82ab86b9912b2372bfcd93c5bf108f82f77a04f05bb7c7a3",
+      "source_manifest_status": "PASS"
+    },
+    "C05_Stability_theta/runs/production_theta0.5/out/diagnostics.csv": {
+      "sha256": "15b777730be6ad656a2ef5c30aa8da5455e0b47a2f92be0c557b0fa70ded41d4",
+      "source_manifest_status": "PASS"
+    },
+    "C05_Stability_theta/runs/production_theta0.75/out/diagnostics.csv": {
+      "sha256": "6c5524af9a6569cddc79f522bce882b46f874d64121dec5a3fdb7f8cb34ba77b",
+      "source_manifest_status": "PASS"
+    },
+    "C05_Stability_theta/runs/production_theta1.0/out/diagnostics.csv": {
+      "sha256": "5923669ac0a7a1eac6b4160c262f4c405466dcd35b727cd261167e9d72026832",
+      "source_manifest_status": "PASS"
+    }
+  },
+  "command": "python3 F01_Verification/run.py",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "bbf9a647a8417ebd85c78e19efaef495a1a555e494a648e4648b9f3edc9e41f1",
+  "output_sha256": {
+    "data/plotted_values.csv": "e36fe72112e854fa0d8e00055fcf1dba58d7d12d3a3df8f7ca1f57e2e767214b",
+    "figures/fig_verification.pdf": "305a5cea4b7472a8c3390c7f42f4d9466ac4e71bf32aa688893b08efef1dc994",
+    "figures/fig_verification.png": "31d9d898b0989c3e90df4dd8a980cbb359e27fef29faa219839e4fbe3cb392de"
+  },
+  "generated_unix": 1791658447.774483
+}

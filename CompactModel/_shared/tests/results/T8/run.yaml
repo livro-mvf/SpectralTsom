@@ -1,0 +1,27 @@
+run_id: positivity
+model:
+  alpha: 0.2
+  rho: 0.3
+  theta: 1.0
+  lambda: 5.0
+mesh:
+  N: 128
+  length: 1.0
+time:
+  dtau_solver: 1.0e-05
+  steps: 200
+initial_condition:
+  file: ic.csv
+boundary:
+  west:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+  east:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+output:
+  snapshot_times: []
+  diag_stride: 1
+  dump_operator: false

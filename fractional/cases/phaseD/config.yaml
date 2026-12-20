@@ -1,0 +1,23 @@
+# Phase D: TSOM (tsom_run, commit a74b50d) against the fractional model with gamma = 1.
+# Conversion and initial states in src/phase_d.cpp: TSOM V_0 = R Psi_0; fractional u_0 = Psi_0, v_0 = 0.
+dtau_l: 0.01
+N: 128
+dtau: [1.0e-4, 5.0e-5]             # same step in both solvers
+tau_end: 0.1
+snapshots: [0.01, 0.05, 0.1]
+pulse: {center: 0.5, sigma: 0.12, mass: 1.0}   # Gaussian, scaled so that h sum Psi_0 = mass
+tolerance: 1.0e-11                 # max|Psi - (u+v)|, max|M - D u|, same-Psi difference
+
+cases:                             # walls without flux
+  D1: {sigma: 0.6, phi: 0.5, theta: 0.5}
+  D2: {sigma: 0.6, phi: 0.5, theta: 0.0}
+  D3: {sigma: 0.6, phi: 0.5, theta: 1.0}
+  D4: {sigma: 0.6, phi: 0.1, theta: 0.5}
+  D5: {sigma: 1.4, phi: 0.5, theta: 0.0, expect_refusal: true}   # ka < 0
+
+same_psi:                          # pairs of cases with the same Psi
+  - [D2, D3]
+
+planted_V0_zero:                   # TSOM started with V_0 = 0 instead of R Psi_0
+  detect: [D1, D2, D4]             # difference must reach the tolerance
+  unchanged: [D3]                  # R = 0: difference must stay below it

@@ -1,0 +1,115 @@
+{
+  "case_id": "V04",
+  "latex_label": "ESM: limit q -> small",
+  "profile": "smoke",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true,
+    "mass conserved (steps x eps criterion)": true,
+    "retained mass equals exact discrete solution": true,
+    "no NaN in V (auxiliary equation stable)": true,
+    "q=-eps: distance to Fick(phi) is O(eps)": true,
+    "q=+eps: distance to Fick(phi) is O(eps)": true
+  },
+  "manuscript_claims_revised": {},
+  "runs": [
+    {
+      "run_id": "plus_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.018724966,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "plus_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.023021213,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "plus_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.017654972,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "plus_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.017456409,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "plus_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.018236687,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "minus_eps0.01",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.018107915,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "minus_eps0.001",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.019889496,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "minus_eps0.0001",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.022893503,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "minus_eps1e-06",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.017130303,
+      "ksp_iterations_total": 1000
+    },
+    {
+      "run_id": "minus_eps1e-08",
+      "stop_reason": "completed",
+      "steps_done": 1000,
+      "dtau_solver": 0.0001,
+      "wall_seconds": 0.018333143,
+      "ksp_iterations_total": 1000
+    }
+  ],
+  "command": "python3 V04_Limit_q_small/run.py --profile smoke",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "17255d9c1340e7e1f4398dcfc8f18f0f2b2a6b8e220377177550e56561f43687",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "7053727ab1a2e5b8fb3b8cc7f47bdae8baa16ccacfcee69f62e23c9b57a37dd9",
+  "output_sha256": {
+    "data/limit_q_small_smoke.csv": "7f05932215cc97c58d82009e5370d88fd61503149f5a5ebc9ab748e20299d5be",
+    "data/slopes_smoke.csv": "01487f1d418238ba44483e62207b2ace61291ebb7875080371fa1f078ca9ac35",
+    "tables/tab_limit_q_small_smoke.csv": "a9a8b75050e4f7fff63e984a7a7069a8e374a08f38d071476988429067d7a119",
+    "tables/tab_limit_q_small_smoke.tex": "04ac31e8525d55e16482db0563736602c29da438978d8036474f0b822786352a",
+    "figures/fig_limit_q_small_smoke.pdf": "411b466f796038aa6f713b73c6954f3cfdadab9dfb2d87bac703bece92319010",
+    "figures/fig_limit_q_small_smoke.png": "c8584612211b77826806d40289db2f6d4135d468a02fee578f12030bbc99b387"
+  },
+  "generated_unix": 1791659621.7119107
+}

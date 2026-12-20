@@ -1,0 +1,20 @@
+# V02 — D_theta -> small (near-hyperbolic regime). alpha = 1 - eps with theta = eps (branch "theta0") or
+# theta = 1 - eps (branch "theta1"); rho = 0.3; dtau_micro = 0.02. Never alpha = 1 nor theta in {0, 1}.
+# Fourier polynomial: lambda^2 + (Lambda + D k^2) lambda + Lambda phi k^2 = 0 (damped telegraph as D -> 0).
+# (a) single Fourier modes vs the exact implicit-Euler mode evolution (implementation, ~round-off) and vs the
+#     exact continuum mode exp(tau A) (discretisation error, must stay bounded as eps -> small);
+# (b) smooth MMS (no-flux) spatial order at each eps; (c) energy -> (2/3) phi F(0), no growth; (d) minima.
+case_id: V02
+latex_label: "ESM: limit D_theta -> small"
+eps: [1.0e-2, 1.0e-3, 1.0e-4, 1.0e-6, 1.0e-8]
+branches: [theta0, theta1]
+model: {rho: 0.3, dtau_micro: 0.02}
+modes: {N: 64, dtau_solver: 1.0e-3, tau_final: 0.5, k_list: [1, 4, 16], amplitude: 0.1}
+mms: {fields: {psi: "2 + cos(pi*x)", v: "4/5 + 3*cos(pi*x)/10"}, time_rate: -1}
+profiles:
+  smoke: {mms_meshes: [16, 32, 64], mms_dtau: 1.0e-5, mms_tau: 0.01, energy_N: 64, energy_tau: 2.0}
+  production: {mms_meshes: [32, 64, 128, 256], mms_dtau: 2.0e-7, mms_tau: 0.02, energy_N: 128, energy_tau: 10.0}
+energy: {dtau_solver: 1.0e-3}
+acceptance: {mode_discrete_tol: 1.0e-12, mms_min_order: 1.9, energy_tol: 1.0e-8}
+# Acceptance (a) revised after the smoke run: continuum mode error must be bounded (< 1e-3) and saturate as eps -> small;
+# the first criterion compared with the almost fully damped k = 16 mode at eps = 1e-2 (~1e-13) and was ill-posed.

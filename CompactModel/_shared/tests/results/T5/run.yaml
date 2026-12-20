@@ -1,0 +1,27 @@
+run_id: relax
+model:
+  alpha: 0.3
+  rho: 0.4
+  theta: 0.5
+  lambda: 7.0
+mesh:
+  N: 16
+  length: 1.0
+time:
+  dtau_solver: 0.001
+  steps: 500
+initial_condition:
+  file: ic.csv
+boundary:
+  west:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+  east:
+    a: 0.0
+    b: 1.0
+    gamma: 0.0
+output:
+  snapshot_times: []
+  diag_stride: 1
+  dump_operator: false

@@ -1,0 +1,32 @@
+# C07 — MMS spatial convergence (tab:conv_A2). Revised model: corrected equations (-q),
+# sources generated symbolically, no-flux M_xi = 0 (exact here: g = g' = 0 at both walls).
+# Lambda_r = Lambda_c * rho / alpha. dtau_solver = tau_f / ceil(tau_f/(C h^2)) (legacy convention).
+# manuscript_table lists the printed L2 errors in the printed column order (printed_order).
+case_id: C07
+latex_label: tab:conv_A2
+variant: revised
+table_name: tab_conv_A2_revised
+model: {alpha: 0.3, rho: 0.4, theta: 1.0, beta: 1.0, lambda_c: 1.0}
+manufactured: {psi: x**2*(1 - x)**2, v: x**2*(1 - x)**2/2, time_rate: -1}
+profiles:
+  smoke:
+    meshes: [8, 16, 32]
+    tau_final: 0.1
+    C: 0.1024
+  production:
+    meshes: [8, 16, 32, 64, 128, 256, 512]
+    tau_final: 1.0
+    C: 0.1024
+acceptance: {min_order_from_N: 16, min_order: 1.9}
+historical:
+  manuscript_table:
+    8: [0.008408, 0.005959, 0.00245]
+    16: [0.002103, 0.001491, 0.000613]
+    32: [0.0005259, 0.0003727, 0.0001533]
+    64: [0.0001315, 9.318e-05, 3.832e-05]
+    128: [3.287e-05, 2.33e-05, 9.58e-06]
+    256: [8.218e-06, 5.824e-06, 2.395e-06]
+    512: [2.054e-06, 1.456e-06, 5.987e-07]
+  printed_order: [psi, u, v]
+  legacy_csv: ../programs/newpaper/Saida/GroupA_MMS_convergence.csv
+  legacy_case: A2

@@ -1,0 +1,72 @@
+{
+  "case_id": "C11",
+  "latex_label": "tab:groupC",
+  "profile": "production",
+  "status": "PASS",
+  "checks": {
+    "all_runs_completed": true
+  },
+  "manuscript_claims_revised": {
+    "centre ratio equals alpha/(alpha+rho) to six significant figures": false
+  },
+  "runs": [
+    {
+      "run_id": "C1",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 44.082039645,
+      "ksp_iterations_total": 1310720
+    },
+    {
+      "run_id": "C2",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 41.426590226,
+      "ksp_iterations_total": 1310720
+    },
+    {
+      "run_id": "C3",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 33.533489701,
+      "ksp_iterations_total": 1310720
+    },
+    {
+      "run_id": "C4",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 33.846550399,
+      "ksp_iterations_total": 1310720
+    },
+    {
+      "run_id": "C5",
+      "stop_reason": "completed",
+      "steps_done": 1310720,
+      "dtau_solver": 7.62939453125e-06,
+      "wall_seconds": 31.686174097,
+      "ksp_iterations_total": 1310720
+    }
+  ],
+  "command": "python3 C11_Partition_tab-groupC/run.py --profile production",
+  "environment": {
+    "python": "3.14.4",
+    "platform": "Linux-6.18.40.1-microsoft-standard-WSL2-x86_64-with-glibc2.43",
+    "executable": "_build/bin/tsomc_run",
+    "executable_sha256": "f7f4ccb25ab7e35a69847f8f54ad697ef02c70ef2d2604549ecb4d1d8cee1c4e",
+    "bgclib_sha256": "0eb43ce67a1283e5f7d05db1736b2303af9184ed30ffe267835d72914bdd483b"
+  },
+  "config_sha256": "bb25af7ee5b5a2cecee2e0a1a9a87f030fd757a750097c5246167ddf9b9ac2a5",
+  "output_sha256": {
+    "data/groupC_revised_production.csv": "ac2b5c8586109d0756065b218c421e0fa7d9de7aaa409ff18d33cf410c43d26e",
+    "data/groupC_revised_smoke.csv": "8ec00221dd1a75812a759fdbadb70739686a6fe1ed28c1ecacd075cf99002770",
+    "tables/tab_groupC_revised_production.csv": "fb218e3b983c990a75854f9e45f70a2626e465c51b914974d42941e06c692b8a",
+    "tables/tab_groupC_revised_production.tex": "b99599f2318e147d9b0b0fd288fcad0dff3973cf2fd188f96826601ffbd17c35",
+    "tables/tab_groupC_revised_smoke.csv": "8a4cd8ac76fa07696491cd608249e48bf20a2935952bf4ebb256b015fa8a2240",
+    "tables/tab_groupC_revised_smoke.tex": "8979d27e7118d813bac4ebac352fd3330b878e1297e30b32dfcdae94025080f9"
+  },
+  "generated_unix": 1791654131.742784
+}

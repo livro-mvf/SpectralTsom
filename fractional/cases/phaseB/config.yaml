@@ -1,0 +1,52 @@
+# Phase B: manufactured solution u = U(t) X(x), v = W(t) X(x), sources from Eq. (8).
+# Values written as {c, g} mean c + g * gamma. Walls: a u + b u_x = g(t), g from the exact solution.
+coefficients: {D: 0.7, ka: 2.0, kb: 3.0}
+gammas: [0.3, 0.5, 0.7, 0.9, 1.0]
+t_end: 1.0
+order_tolerance: 0.1               # |order of the last pair - expected| <= this
+mass_residual_tolerance: 1.0e-12   # max over steps of |mass-balance residual| < this
+
+time_study:
+  N: 256
+  steps: [64, 128, 256, 512, 1024]
+  expected_order: 1.0
+space_study:
+  N: [8, 16, 32, 64]
+  steps_exponent: 2                # steps = N^2
+  expected_order: 2.0
+
+# T(t) = sum coef * t^power
+U_B2: &U_B2 [{coef: 1, power: 0}, {coef: 1, power: {c: 1, g: 1}}]   # 1 + t^(1+gamma)
+W_B2: &W_B2 [{coef: 1, power: 1}, {coef: 1, power: {c: 1, g: 1}}]   # t + t^(1+gamma)
+
+cases:
+  B1:
+    U: [{coef: 1, power: 0}, {coef: 1, power: 1}]   # 1 + t
+    W: [{coef: 1, power: 2}]                        # t^2
+    X: {kind: cosine, c0: 2, c1: 1, m: 1}           # 2 + cos(pi x)
+    west: {a: 0, b: 1}                              # no flux
+    east: {a: 0, b: 1}
+  B2:
+    U: *U_B2
+    W: *W_B2
+    X: {kind: cosine, c0: 2, c1: 1, m: 1}
+    west: {a: 0, b: 1}
+    east: {a: 0, b: 1}
+  B3:
+    U: *U_B2
+    W: *W_B2
+    X: {kind: exp}
+    west: {a: 0, b: 1}                              # given flux
+    east: {a: 0, b: 1}
+  B4:
+    U: *U_B2
+    W: *W_B2
+    X: {kind: exp}
+    west: {a: 1, b: 0}                              # given value
+    east: {a: 0, b: 1}                              # given flux
+  B5:
+    U: *U_B2
+    W: *W_B2
+    X: {kind: exp}
+    west: {a: 1, b: -0.5}                           # u - 0.5 u_x
+    east: {a: 2, b: 0.25}                           # 2u + 0.25 u_x
